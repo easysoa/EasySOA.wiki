@@ -10,7 +10,8 @@ h2. Installing from the prepackaged VM
    * start it, see below
 
 h2. Installing from the archive
-install prerequisites (see also env dev conf)
+
+install prerequisites (see also env dev conf) :
    * Java JDK 6
    * node.js
 
