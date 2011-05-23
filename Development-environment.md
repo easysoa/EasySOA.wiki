@@ -1,4 +1,3 @@
-
 ## System dependencies
 
 * required : git, openssh (for github), ruby (for buildr)
@@ -17,10 +16,10 @@ linux :
 
 * get and build it (requires gcc, autoconf, automake, python) :
 
-git clone --depth 1 https://github.com/joyent/node.git  
-./configure  
-make  
-sudo make install
+    git clone --depth 1 https://github.com/joyent/node.git  
+    ./configure  
+    make  
+    sudo make install
 
 * OR install it as packages
 
@@ -36,11 +35,11 @@ If you don't have one, generate your ssh identity :
 
 linux :  
 do  
-ssh-keygen -t dsa
+    ssh-keygen -t dsa
 
 windows :
 in the cygwin shell do  
-ssh-user-config  
+    ssh-user-config  
 and copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
 http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
 
@@ -65,13 +64,13 @@ FAQ problems compiling frascati (such as blocks on downloading maven dependency 
 (to build the release)
 
 on linux, install rubygems using your favorite package manager, then do
-gem install buildr
+    gem install buildr
 
 on windows (using cygwin with wget, ruby) in the cygwin shell, do  
-wget http://rubyforge.org/frs/download.php/45905/rubygems-1.3.1.tgz  
-tar xfz rubygems-1.3.1.tgz ; cd rubygems*  
-ruby setup.rb  
-gem install buildr  
+    wget http://rubyforge.org/frs/download.php/45905/rubygems-1.3.1.tgz  
+    tar xfz rubygems-1.3.1.tgz ; cd rubygems*  
+    ruby setup.rb  
+    gem install buildr  
 
 more at http://buildr.apache.org/installing.html
 
