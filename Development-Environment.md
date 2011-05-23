@@ -14,9 +14,12 @@ Install JDK 6
 ## node.js
 linux :
 
-* get and build it (requires gcc, autoconf, automake, python)
+* get and build it (requires gcc, autoconf, automake, python)  
+
+    ssh-keygen -t dsa  
 
     git clone --depth 1 ttps://github.com/joyent/node.git  
+    ./configure  
     make  
     sudo make install  
 
