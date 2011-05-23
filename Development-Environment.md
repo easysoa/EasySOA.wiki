@@ -15,8 +15,9 @@ Install JDK 6
 linux :
 
 * get and build it (requires gcc, autoconf, automake, python)  
-  
-    git clone --depth 1 ttps://github.com/joyent/node.git  
+
+as follows :  
+    git clone --depth 1 https://github.com/joyent/node.git  
     ./configure  
     make  
     sudo make install  
