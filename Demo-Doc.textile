@@ -1,15 +1,15 @@
-Here are all the steps required to make it work.
+Here are all the steps required to run the "May Demo".
 
 NB. TODOs are potential improvements, OKs are done improvements, FAQs have to go in the FAQ.
 
 
-h2s. Installing from the prepackaged VM
+h2. Installing from the prepackaged VM
    * install virtual box
    * get the prepackaged demo vm
    * run it on virtualbox
    * start it, see below
 
-h2s. Installing from the archive
+h2. Installing from the archive
 install prerequisites (see also env dev conf)
    * Java JDK 6
    * node.js
@@ -31,7 +31,7 @@ If it is the first time, configure Nuxeo using the online wizard
 nuxeo.wizard.done=true
    * FAQ to restart Nuxeo manually, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
 
-h2s. Running the demo scenario
+h2. Running the demo scenario
 (for auth) connect to Nuxeo
    * TODO SSO
 
@@ -58,7 +58,7 @@ Now click quickly several times on the submit button
    * because the service proxy layer is configured with a "fuse" behaviour protecting from too much use.
 
 
-h2s. More FAQ
+h2. More FAQ
 node.js : if DNS error (in npm, proxy...) such as
 Error: ECONNREFUSED, Could not contact DNS servers
     at IOWatcher.callback (dns.js:74:15)
