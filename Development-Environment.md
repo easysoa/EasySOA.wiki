@@ -17,6 +17,7 @@ linux :
 * get and build it (requires gcc, autoconf, automake, python)  
 
 as follows :  
+
     git clone --depth 1 https://github.com/joyent/node.git  
     ./configure  
     make  
