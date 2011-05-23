@@ -18,23 +18,23 @@ install prerequisites (see also env dev conf) :
 
 get the archive (or build it, see env dev) and untar it
 
-configure the browser to use the web proxy as proxy
+configure the browser to use the web proxy as proxy :
 
 * FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, '
 
-(re)start the demo
+(re)start the demo :
 
 * using the start script (webserver, web proxy ; Nuxeo, service proxy ; Pure Air Flowers demo web service)
 * (to reinit the demo, rather restart the web server, force reload Discovery Client page, delete old & unwanted services in Nuxeo)
 * the demo root is at http://127.0.0.1:8083 (it should open a web page, else go there)
 * Nuxeo is at http://127.0.0.1:8080/nuxeo , the Discovery Client at http://127.0.0.1:8083/client , the Service Scaffolder at http://127.0.0.1:8080/easysoa/light.html
 
-If it is the first time, configure Nuxeo using the online wizard
+If it is the first time, configure Nuxeo using the online wizard :
 
 * select "embedded database"
 * FAQ if restart doesn't work at the end of the wizard, restart manually after setting in bin/nuxeo.conf the property :
 
-nuxeo.wizard.done=true
+    nuxeo.wizard.done=true
 
 * FAQ to restart Nuxeo manually, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
 
@@ -45,7 +45,7 @@ nuxeo.wizard.done=true
 
 From the demo root at http://127.0.0.1:8083, go to the Discovery Client page
 
-There click on the mock intranet home page, and then on the Services page
+There click on the mock intranet home page, and then on the Services page :
 
 * (for cache) force reload the Services page _after having opened it in a dedicated tab_ (http://127.0.0.1:8083/services.html)
 
@@ -53,7 +53,7 @@ The service's descriptor should be detected and shown on the left of the Client.
 
 Select it, change the extracted metadata above, and click on "save" to put it in Nuxeo.
 
-From the demo root, go in nuxeo and from there in the "services" folder, the registered service should be there
+From the demo root, go in nuxeo and from there in the "services" folder, the registered service should be there :
 
 * (if already there) refresh the folder by clicking on the appropriate icon
 
@@ -74,16 +74,16 @@ Now click quickly several times on the submit button :
 ### node.js : if DNS error (in npm, proxy...)
 such as
 
-Error: ECONNREFUSED, Could not contact DNS servers
-    at IOWatcher.callback (dns.js:74:15)
+    Error: ECONNREFUSED, Could not contact DNS servers
+        at IOWatcher.callback (dns.js:74:15)
 
 solution :
 
 * offline, use 127.0.0.1 rather than localhost
 * and online, add (google) nameservers in /etc/resolv.conf :
 
-nameserver 8.8.8.8  
-nameserver 8.8.4.4
+    nameserver 8.8.8.8  
+    nameserver 8.8.4.4
 
 * see also https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
 
