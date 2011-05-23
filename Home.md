@@ -4,7 +4,7 @@ Here are all the steps required to make it work.
 NB. TODOs are potential improvements, OKs are done improvements, FAQs have to go in the FAQ.
 
 
----+++ Installing from the prepackaged VM
+Installing from the prepackaged VM
 * install virtual box
    * get the prepackaged demo vm
    * run it on virtualbox
