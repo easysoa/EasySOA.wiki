@@ -16,10 +16,10 @@ linux :
 
 * get and build it (requires gcc, autoconf, automake, python) :
 
-    git clone --depth 1 https://github.com/joyent/node.git
-    ./configure
-    make
-    sudo make install
+    git clone --depth 1 https://github.com/joyent/node.git  
+    ./configure  
+    make  
+    sudo make install  
 
 * OR install it as packages
 
