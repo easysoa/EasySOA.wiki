@@ -9,6 +9,7 @@ git init
 git remote add origin git@github.com:easysoa/easysoa-myrepo.git  
   
 ### update and commit :  
+'''shell
 git fetch origin  
 git merge origin/master  
 # check whether there is any merge work left to do :  
@@ -16,6 +17,7 @@ git status .
 # commit all (for finer control, use add / remove) and enter a commit message :  
 git commit -a  
 git push origin  
+'''
   
   
 ## More  
