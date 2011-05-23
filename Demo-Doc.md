@@ -101,7 +101,7 @@ Error: ECONNREFUSED, Could not contact DNS servers
    * offline, use 127.0.0.1 rather than localhost
    * and online, add (google) nameservers in /etc/resolv.conf :
 
-nameserver 8.8.8.8
+nameserver 8.8.8.8  
 nameserver 8.8.4.4
 
    * see https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
