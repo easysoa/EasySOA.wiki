@@ -11,8 +11,8 @@ NB. TODOs are potential improvements, OKs are done improvements, FAQs have to go
 * start it, see below
 
 ## Installing from the archive
-
 install prerequisites (see also env dev conf) :
+
 * Java JDK 6
 * node.js
 
