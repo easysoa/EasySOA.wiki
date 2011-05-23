@@ -32,8 +32,7 @@ configure the browser to use the web proxy as proxy :
 If it is the first time, configure Nuxeo using the online wizard :
 
 * select "embedded database"
-* FAQ if restart doesn't work at the end of the wizard,  
-restart manually after setting in bin/nuxeo.conf the property :
+* FAQ if restart doesn't work at the end of the wizard, restart manually after setting in bin/nuxeo.conf the property :
   
     nuxeo.wizard.done=true  
   
