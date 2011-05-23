@@ -3,6 +3,7 @@
   
 ### creating a new repo :  
 Create easysoa-myrepo in github in the easysoa organization, then  
+
     mkdir easysoa-myrepo  
     cd easysoa-myrepo  
     git init  
@@ -22,16 +23,19 @@ Create easysoa-myrepo in github in the easysoa organization, then
   
 ### getting your existing repo :  
 clone it by  
+
     git clone git@github.com:easysoa/easysoa-myrepo.git  
   
 ### forking someone else's repo  
 at the beginning, fork it as your own on github http://help.github.com/fork-a-repo/  
 then clone yours and add the upstream remote :  
+
     git clone git@github.com:easysoa/easysoa-myrepo.git  
     git remote add upstream git@github.com:someoneelse/easysoa-myrepo.git  
 
 when updating, first fetch and merge from the upstream remote :  
-    git fetch upstream  
+
+    git fetch upstream
     git merge upstream/master  
 
 to ask for contributing your commits to the upstream, do a Pull Request on them  
