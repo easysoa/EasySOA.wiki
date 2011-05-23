@@ -1,4 +1,3 @@
-
 ---++ showing the demo
 Here are all the steps required to make it work.
 
@@ -6,7 +5,7 @@ NB. TODOs are potential improvements, OKs are done improvements, FAQs have to go
 
 
 ---+++ Installing from the prepackaged VM
-   * install virtual box
+* install virtual box
    * get the prepackaged demo vm
    * run it on virtualbox
    * start it, see below
