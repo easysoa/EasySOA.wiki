@@ -100,7 +100,7 @@ nameserver 8.8.4.4
 (mdu win) FAQ node.js module relative path :
 
 * pb : doesn't find custom modules
-* solution : use launch scripts (rather than rajouter webserver/ ou proxyserver/ dans les require) OK patched by mdu
+* solution : use launch scripts (rather than require webserver/ or proxyserver/ ) OK patched by mdu
 
 TODO PAF intranet cache :
 
