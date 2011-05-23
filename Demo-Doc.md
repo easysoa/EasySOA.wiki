@@ -19,7 +19,8 @@ install prerequisites (see also env dev conf) :
 get the archive (or build it, see env dev) and untar it
 
 configure the browser to use the web proxy as proxy
-=> FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, '
+
+* FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, '
 
 (re)start the demo
 
@@ -37,6 +38,7 @@ nuxeo.wizard.done=true
 
 ## Running the demo scenario
 (for auth) connect to Nuxeo
+
 * TODO SSO
 
 From the demo root at http://127.0.0.1:8083, go to the Discovery Client page
@@ -66,7 +68,10 @@ Now click quickly several times on the submit button
 
 
 ## More FAQ
-node.js : if DNS error (in npm, proxy...) such as
+
+### node.js : if DNS error (in npm, proxy...)
+such as
+
 Error: ECONNREFUSED, Could not contact DNS servers
     at IOWatcher.callback (dns.js:74:15)
 
@@ -79,8 +84,7 @@ nameserver 8.8.4.4
 * see https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
 
 
-
----++ demo improvements
+## demo improvements
 (mdu win) "error downloading wsdl" -> OK patched by mka
 
 (mdu win) FAQ node.js offline dns :
@@ -89,13 +93,17 @@ nameserver 8.8.4.4
 * TODO replace localhost by 127.0.0.1 in proxied message ??
 * TODO proxy existing proxies ?!
 * FAQ node : DNS error (in npm, proxy...) such as
+
 Error: ECONNREFUSED, Could not contact DNS servers
     at IOWatcher.callback (dns.js:74:15)
+
 * solution :
    * offline, use 127.0.0.1 rather than localhost
    * and online, add (google) nameservers in /etc/resolv.conf :
+
 nameserver 8.8.8.8
 nameserver 8.8.4.4
+
    * see https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
 
 (mdu win) FAQ node.js module relative path :
