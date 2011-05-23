@@ -34,9 +34,9 @@ If it is the first time, configure Nuxeo using the online wizard :
 * select "embedded database"
 * FAQ if restart doesn't work at the end of the wizard,  
 restart manually after setting in bin/nuxeo.conf the property :
-
-    nuxeo.wizard.done=true
-
+  
+    nuxeo.wizard.done=true  
+  
 * FAQ to restart Nuxeo manually, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
 
 ## Running the demo scenario
