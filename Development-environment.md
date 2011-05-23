@@ -35,7 +35,8 @@ If you don't have one, generate your ssh identity :
 
 linux :  
 do  
-    ssh-keygen -t dsa
+
+    ssh-keygen -t dsa  
 
 windows :
 in the cygwin shell do  
