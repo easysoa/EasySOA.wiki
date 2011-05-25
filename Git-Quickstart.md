@@ -27,7 +27,8 @@ clone it by
     git clone git@github.com:easysoa/easysoa-myrepo.git  
   
 ### forking someone else's repo  
-at the beginning, fork it as your own on github http://help.github.com/fork-a-repo/  
+at the beginning, fork it as your own on github (see http://help.github.com/fork-a-repo/  )
+
 then clone yours and add the upstream remote :  
 
     git clone git@github.com:easysoa/easysoa-myrepo.git  
@@ -41,7 +42,8 @@ when updating, first fetch and merge from the upstream remote :
 to ask for contributing your commits to the upstream, do a Pull Request on them  
 
 ### moving a repo
-from your account to the easysoa organization : clone --bare, then push --mirror, see http://help.github.com/moving-a-repo/
+from your account to the easysoa organization : clone --bare, then push --mirror (see http://help.github.com/moving-a-repo/ )
+
 existing clones can be pointed to the new repo using :  
 
     git remote set-url <name> <url>  
