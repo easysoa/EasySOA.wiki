@@ -116,3 +116,7 @@ FAQ frascati :
 
 * build problem : full build requires frascati dependencies download -> can't change that
 * release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
+
+FAQ maven (frascati, nuxeo) :
+
+   * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
