@@ -39,9 +39,14 @@ when updating, first fetch and merge from the upstream remote :
     git merge upstream/master  
 
 to ask for contributing your commits to the upstream, do a Pull Request on them  
+
+### moving a repo
+from your account to the easysoa organization : clone --bare, then push --mirror, see http://help.github.com/moving-a-repo/
+existing clones can be pointed to the new repo using :  
+
+    git remote set-url <name> <url>  
   
   
 ## FAQ  
    * when working less often than others, avoiding big merges for small commits : rebase http://book.git-scm.com/4_rebasing.html  
-   * moving a repo from your account to the easysoa organization : clone --bare, then push --mirror http://help.github.com/moving-a-repo/  
    * git can't work because of an index-lock file in .git/ : with EGit doesn't work, with shell just remove it  
