@@ -4,3 +4,4 @@ To use EasySOA :
 To contribute to EasySOA :
 * [[Development Environment]]
 * [[Git Quickstart]]
+* [[Demo Architecture]]
