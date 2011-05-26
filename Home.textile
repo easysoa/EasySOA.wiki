@@ -1,4 +1,4 @@
-[[logo.png]]
+[[logo.png|height=80px]]
 
 To use EasySOA :
 * [[Demo Doc]]
