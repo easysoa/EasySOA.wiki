@@ -6,8 +6,11 @@
 * windows : install cygwin by getting it from http://www.cygwin.com/install.html and executing setup.exe, and configure it with said dependencies
 
 ## Java
-Install JDK 6
+Install JDK 6 : either
 
+    sudo apt-get install openjdk-6-jdk
+
+* or download it from Oracle,
 * setup the JAVA_HOME environment
 * and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
 
