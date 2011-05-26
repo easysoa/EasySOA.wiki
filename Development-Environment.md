@@ -108,9 +108,9 @@ Once done, the PATH env var should look like :
 * on windows :
 C:\Program Files\PHP\;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;C:\dev\easysoa\node-0.4.7-i686-pc-cygwin\bin;C:\Program Files\Java\jdk1.6.0_14\bin;C:\dev\easysoa\apache-maven-2.2.1\bin
 
+## Building the demo
 
-## building the demo
-see easysoa-demo-distrib readme
+**For complete instructions, see the [README.md](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) from `easysoa-demo-dist`**
 
 FAQ frascati :
 
