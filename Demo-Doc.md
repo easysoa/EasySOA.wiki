@@ -20,7 +20,7 @@ get the archive (or build it, see env dev) and untar it
 
 configure the browser to use the web proxy as proxy :
 
-* FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, '
+* FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, ': you need to remove all of these.
 
 (re)start the demo :
 
