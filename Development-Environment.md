@@ -93,11 +93,11 @@ more at http://buildr.apache.org/installing.html
 
 Get Eclipse for Java, Classic or EE (at least check you have the XML editors) and the plugins for :
 
-* Maven. To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). Then do a mvn eclipse:eclipse at the root of the maven projects. FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
+* Maven. To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
 * EGit : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
 * SVN (to work with the development version of Frascati)
 
-Check out the projects
+Check out the easysoa-model-demo project, do a mvn eclipse:eclipse at the root of the maven projects (in plugins/), import them and you're ready to go !
 
 #### Others
 
