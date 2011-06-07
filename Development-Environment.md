@@ -87,26 +87,32 @@ more at http://buildr.apache.org/installing.html
 
 ## Tools
 
-# Your favorite code editor or IDE, such as :
+### Your favorite code editor or IDE, such as :
 
-Eclipse (for Java, Classic or EE ; at least check you have the XML editors) and the plugins for :
+#### Eclipse
+
+Get Eclipse for Java, Classic or EE (at least check you have the XML editors) and the plugins for :
 
 * Maven (FAQ remember to configure it to use your external Maven 2 installation)
 * EGit : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
 * SVN
 
-# Netbeans
+#### Others
 
-# Your favorite web browser, such as :
+Netbeans, vim, emacs, notepad++...
 
-Firefox, with a few useful plugins :
+### Your favorite web browser, such as :
+
+#### Firefox
+
+with a few useful plugins :
 
 * SOA Client for Firefox
 * REST Client for Firefox
 * Firebug
 * put tabs to sleep when not used https://addons.mozilla.org/en-US/firefox/addon/bartab/
 
-# Others
+### Others
 
 To help test services :
 
