@@ -24,7 +24,7 @@ Project for EasySOA contributors, used to tie all packages together.
 
 **On master branches**
 
-All previous repository, plus:
+_All previous repositories, plus:_
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]]
 
