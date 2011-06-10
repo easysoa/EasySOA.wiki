@@ -2,7 +2,7 @@
 
 **On v1.0_20110520 branches**
 
-### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]] (branch "master")
+### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]]
 
 * The service registry and its implementation of a SOA model*
 * A RESTful API to fill to the model
@@ -24,7 +24,9 @@ Project for EasySOA contributors, used to tie all packages together.
 
 **On master branches**
 
-### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]] (branch "v2model")
+All previous repository, plus:
+
+### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]]
 
 Same as the previous one, except that it implements a new version of the model, driven by some new use cases:
 
@@ -33,4 +35,4 @@ Same as the previous one, except that it implements a new version of the model, 
 
 ### [[JGuillemotte/esper-frascati-poc|https://github.com/JGuillemotte/esper-frascati-poc]]
 
-The goal of this proxy is to detect web-services and register them in Nuxeo (uses **v2model** branch of easysoa-model-demo).
+The goal of this proxy is to detect web-services and register them in Nuxeo.
