@@ -17,4 +17,4 @@
   * [[SCA Import]]
   * [[Accessing the SOA model through REST]] 
 * **esper-frascati-poc** repository
-  * [[Discovery by Listening]]
+  * [[Discovery by Monitoring]]
