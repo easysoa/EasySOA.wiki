@@ -5,73 +5,58 @@ NB. TODOs are potential improvements, OKs are done improvements, FAQs have to go
 
 ## Installing from the prepackaged VM
 
-* install virtual box
-* get the prepackaged demo vm
-* run it on virtualbox
-* start it, see below
+* Install Virtual Box
+* Get the prepackaged demo VM
+* Run it on VirtualBox
+* Start it, see below
 
 ## Installing from the archive
-install prerequisites (see also env dev conf) :
 
-* Java JDK 6
-* node.js
+Install prerequisites for running the demo (for contributing, see [[Development-Environment]]) :
 
-get the archive (or build it, see env dev) and untar it
+* **Java JDK 6**
+* **node.js** _(Use version 0.4.5 or upper, it's recommended to get it by downloading the archive on the website: [[http://nodejs.org/]])_
 
-configure the browser to use the web proxy as proxy :
+Get the archive (or build it, see [[dev. env.|Development-Environment]]), and untar it. Then configure the browser to use the web proxy as proxy :
 
 [[FirefoxProxy.png]]
 
-* FAQ if it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, ': you need to remove all of these.
+Start/restart the demo :
 
-(re)start the demo :
+* Using the start script `run.sh` or `run.bat` (which launches: webserver, web proxy ; Nuxeo, service proxy ; Pure Air Flowers demo web service)
+* The demo root is at http://127.0.0.1:8083 (the start script should open a web page, else go there)
+* The root page contains link to all applications. FYI, Nuxeo is at http://127.0.0.1:8080/nuxeo, the Discovery Client at http://127.0.0.1:8083/client, the Service Scaffolder at http://127.0.0.1:8080/easysoa/light.html
 
-* using the start script (webserver, web proxy ; Nuxeo, service proxy ; Pure Air Flowers demo web service)
-* (to reinit the demo, rather restart the web server, force reload Discovery Client page, delete old & unwanted services in Nuxeo)
-* the demo root is at http://127.0.0.1:8083 (it should open a web page, else go there)
-* Nuxeo is at http://127.0.0.1:8080/nuxeo , the Discovery Client at http://127.0.0.1:8083/client , the Service Scaffolder at http://127.0.0.1:8080/easysoa/light.html
+To reset the demo, delete old & unwanted services in Nuxeo, empty your browser cache and restart the demo.
 
-If it is the first time, configure Nuxeo using the online wizard :
-
-* select "embedded database"
-* FAQ if restart doesn't work at the end of the wizard, restart manually after setting in bin/nuxeo.conf the property :
-  
-    nuxeo.wizard.done=true  
-  
-* FAQ to restart Nuxeo manually, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
+During your first time launch, you might need to configure Nuxeo using the online wizard. When you're asked, select "embedded database".
 
 ## Running the demo scenario
-(for auth) connect to Nuxeo
 
-* TODO SSO
+* To get authentication, connect to Nuxeo at http://127.0.0.1:8080 (_Administrator/Administrator_) TODO SSO
+* From the demo root at http://127.0.0.1:8083, go to the Discovery Client page
+* There click on the mock intranet home page, and then on the Services page :
+  * Due to a cache problem, you might need to force reload the Services page _after having opened it in a dedicated tab_ (http://127.0.0.1:8083/services.html)
+* The service's descriptor should be detected and shown on the left of the Client.
+* Select it, change the extracted metadata above, and click on "save" to put it in Nuxeo.
+* From the demo root, go in Nuxeo and from there in the "services" folder, the registered service should be there. (if you were on the page before the upload, refresh the folder by clicking on the appropriate icon)
+* Click on the service : it shows business metadata, and is linked to its descriptor
+* From there, click on the "call it" button : it goes to the Service Scaffolder
+* In the Service Scaffolder, enter a value in the input field and click submit : the response comes back
+* Now click quickly several times on the submit button :
+  * after a few times, it should show an error,
+  * because the service proxy layer is configured with a "fuse" behaviour protecting from too much use.
 
-From the demo root at http://127.0.0.1:8083, go to the Discovery Client page
+## FAQ
 
-There click on the mock intranet home page, and then on the Services page :
+### Web proxy
 
-* (for cache) force reload the Services page _after having opened it in a dedicated tab_ (http://127.0.0.1:8083/services.html)
+* If it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, ': you need to remove all of these.
 
-The service's descriptor should be detected and shown on the left of the Client.
+### Nuxeo
 
-Select it, change the extracted metadata above, and click on "save" to put it in Nuxeo.
-
-From the demo root, go in nuxeo and from there in the "services" folder, the registered service should be there :
-
-* (if already there) refresh the folder by clicking on the appropriate icon
-
-Click on the service : it shows business metadata, and is linked to its descriptor
-
-From there, click on the "call it" button : it goes to the Service Scaffolder
-
-In the Service Scaffolder, enter a value in the input field and click submit : the response comes back
-
-Now click quickly several times on the submit button :
-
-* after a few times, it should show an error,
-* because the service proxy layer is configured with a "fuse" behaviour protecting from too much use.
-
-
-## More FAQ
+* To **restart Nuxeo manually**, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
+* If **Nuxeo doesn't restart** at the end of the wizard, restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
 ### node.js : if DNS error (in npm, proxy...)
 such as
@@ -89,8 +74,8 @@ solution :
 
 * see also https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
 
+## Demo improvements
 
-## demo improvements
 (mdu win) "error downloading wsdl" -> OK patched by mka
 
 (mdu win) FAQ node.js offline dns :
