@@ -1,7 +1,7 @@
 For complete **build instructions**, see the README of the `easysoa-demo-dist` repository:
 
-* [README.md, demo v1.0 (May 20, 2011)](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) 
-* [README.md, current version](https://github.com/easysoa/easysoa-demo-dist/blob/v1.0_20110520/README.md) 
+* [README.md, demo v1.0 (May 20, 2011)](https://github.com/easysoa/easysoa-demo-dist/blob/v1.0_20110520/README.md) 
+* [README.md, current version](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) 
 
 The current page gives details about how to set up your development environment.
 
