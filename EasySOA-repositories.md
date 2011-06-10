@@ -1,4 +1,6 @@
-# Projects used in the demo
+## Demo v1.0 (May 20, 2011) 
+
+**On v1.0_20110520 branches**
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]] (branch "master")
 
@@ -18,7 +20,9 @@ _*The service registry part only contains plugins to add to Nuxeo, refer to the 
 
 Project for EasySOA contributors, used to tie all packages together.
 
-# New projects
+## Current demo
+
+**On master branches**
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]] (branch "v2model")
 
