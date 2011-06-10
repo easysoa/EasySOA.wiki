@@ -1,9 +1,0 @@
-[[logo.png|height=80px]]
-
-To use EasySOA :
-* [[Demo Doc]]
-
-To contribute to EasySOA :
-* [[Development Environment]]
-* [[Git Quickstart]]
-* [[Demo Architecture]]
