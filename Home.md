@@ -8,7 +8,7 @@
 
 * [[Development Environment]]
 * [[Git Quickstart]]
-* [[EasySOA repostitories]]
+* [[EasySOA repositories]]
 
 ## Discover the EasySOA architecture
 
