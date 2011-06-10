@@ -1,5 +1,3 @@
-##Importing an SCA model
-
 From any page in Nuxeo, you can access the SCA import through a link in the top menu. It leads to a specific form when you can specify a *.composite* file to import.
 
 [[scaimport1.png|height=300px]]
