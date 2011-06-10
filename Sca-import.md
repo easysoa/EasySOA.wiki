@@ -4,10 +4,10 @@ The source code is available in the [easysoa-model-demo](https://github.com/easy
 
 See [[Development Environment]] to install all needed programs, and **easysoa-demo-dist**'s [README.md](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) to set up your projects and build them.
 
-## Import current features
+## Current features
 
 TODO
 
-## Import architecture
+## Architecture
 
 TODO
