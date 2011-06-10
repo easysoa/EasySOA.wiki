@@ -4,7 +4,7 @@ From any page in Nuxeo, you can access the SCA import through a link in the top 
 
 From there, you'll have to specify:
 
-* The `.composite` file to import (for exemple, you can try to import the [[service proxy .composite|https://github.com/easysoa/easysoa-demo-pureAirFlowers-proxy/blob/master/pureAirFlowers-ServiceUiScaffolderProxy/src/main/resources/RestSoapProxy.composite]] used in the demo)
+* The `.composite` file to import (for exemple, you can try to import [[this exemple .composite|https://github.com/easysoa/easysoa-model-demo/blob/v2model/exemples/RestSoapProxy.composite]])
 * The application where the data will be imported.
 
 When the file will be submitted, the .composite XML will be parsed to extract relevant services, and add them to the Nuxeo repository:
