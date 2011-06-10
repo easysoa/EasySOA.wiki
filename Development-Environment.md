@@ -8,7 +8,10 @@
 ## Java
 Install JDK 6 : either
 
-    sudo apt-get install openjdk-6-jdk
+    sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
+    sudo apt-get update
+    sudo apt-get install sun-java6-jdk
+    sudo update-alternatives --config java
 
 * or download it from Oracle,
 * setup the JAVA_HOME environment
