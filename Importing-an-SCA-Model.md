@@ -11,7 +11,7 @@ When the file will be submitted, the .composite XML will be parsed to extract re
 
 [[scaimport2.png|height=300px]]
 
-**Limitations**: For now, the import is quite basic, since it assumes all services come from the same application. It will also only import services exposed through REST or WS bindings.
+**Limitations**: For now, the import is quite basic, since for instance it assumes all services come from the same application. It will also only import services exposed through REST or WS bindings.
 
 During the import operation, the service hierarchy should be rebuilt, for exemple by grouping all WS that refer to the same WSDL under a single API.
 
