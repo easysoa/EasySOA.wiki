@@ -15,9 +15,9 @@ Parses any `.composite` file to import services to the model. For now, it recogn
 
 ## Architecture
 
-The `.composite` parsing is done using the [[visitor pattern|http://en.wikipedia.org/wiki/Visitor_pattern]]: the XML parsing is done once, and several visitor implementations are used to handle each piece of information as they come. There is one visitor per tag type.
+The `.composite` parsing is done using something close to [[visitor pattern|http://en.wikipedia.org/wiki/Visitor_pattern]]: the XML parsing is done once, and several visitor implementations are used to handle each piece of information as they come. There is one visitor per tag type.
 
-The package containing all SCA sources is **org.easysoa.sca**. It can be found in the [[easysoa-model-demo-core|https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core/src/main/java/org/easysoa]] bundle.
+The package containing all SCA-related sources is **org.easysoa.sca**. It can be found in the [[easysoa-model-demo-core|https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core/src/main/java/org/easysoa]] bundle.
 
 * _SCAVisitor_ is the interface to be implemented by all visitors.
 * _SCAImportBean_ is currently used to handle web requests, parse the XML and call all visitors each time a tag of interest is found. It also implements two inline visitors, for WS and REST bindings.
