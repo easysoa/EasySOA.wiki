@@ -21,3 +21,5 @@ The package containing all SCA sources is **org.easysoa.sca**. It can be found i
 
 * _SCAVisitor_ is the interface to be implemented by all visitors.
 * _SCAImportBean_ is currently used to handle web requests, parse the XML and call all visitors each time a tag of interest is found. It also implements two inline visitors, for WS and REST bindings.
+
+This architecture has yet to be improved to ease the contribution of new visitors, mostly by separating more clearly the visitor implementations from the bean.
