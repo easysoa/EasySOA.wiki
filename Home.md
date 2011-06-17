@@ -15,6 +15,7 @@
 
 * [[Current architecture]]
 * **easysoa-model-demo** repository
+  * [[Model overview]]
   * [[SCA Import]]
   * [[Accessing the SOA model through REST]] 
 * **esper-frascati-poc** repository
