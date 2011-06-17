@@ -3,7 +3,7 @@
 ## Use EasySOA
 * [[Using the EasySOA demo|Demo Doc]]
 * [[Importing an SCA model]]
-* [[Dashboard]]
+* [[Services dashboard]]
 
 ## Start contributing to EasySOA
 
