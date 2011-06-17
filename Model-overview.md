@@ -16,7 +16,7 @@ In particular, the `schemas/` folder contains XSD files that declare "document s
 
 ## Repository screenshots
 
-The screenshots let you have a peek at the properties available for the different document types.
+These screenshots let you have a peek at the available properties for the different document types.
 
 ### Appli Impl.
 
