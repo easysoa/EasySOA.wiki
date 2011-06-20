@@ -1,4 +1,4 @@
-For complete **build instructions**, see the README of the `easysoa-demo-dist` repository:
+For complete **distribution build instructions**, see the README of the `easysoa-demo-dist` repository:
 
 * [README.md, demo v1.0 (May 20, 2011)](https://github.com/easysoa/easysoa-demo-dist/blob/v1.0_20110520/README.md) 
 * [README.md, current version](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) 
@@ -11,6 +11,24 @@ The current page gives details about how to set up your development environment.
 * optional : vim (for conf files, or other shell editor), wget (for HTTP tests), gcc/make/automake/autoconf/python (if you choose to build node.js)
 * linux : get them using your favorite package manager
 * windows : install cygwin by getting it from http://www.cygwin.com/install.html and executing setup.exe, and configure it with said dependencies
+
+## git
+If you don't have one, generate your ssh identity :
+
+linux :  
+do  
+
+    ssh-keygen -t dsa  
+
+windows :
+in the cygwin shell do  
+
+    ssh-user-config  
+
+and copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
+http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
+
+more at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 
 ## Java
 Install JDK 6 : either
@@ -45,24 +63,6 @@ windows :
 
 more at https://github.com/joyent/node/wiki/Installation
 
-## git
-If you don't have one, generate your ssh identity :
-
-linux :  
-do  
-
-    ssh-keygen -t dsa  
-
-windows :
-in the cygwin shell do  
-
-    ssh-user-config  
-
-and copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
-http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
-
-more at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
-
 ## Maven
 (to build frascati and nuxeo)
 
@@ -70,7 +70,7 @@ more at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 
 get and install the latest Maven 2.x
 
-* inclding setup of MAVEN_HOME and PATH
+* including setup of MAVEN_HOME and PATH
 * if running it from Eclipse, configure it in Eclipse as an "external installation" of Maven
 * tested on maven 2.2.1
 
@@ -136,7 +136,7 @@ To help test services :
 Once done, the PATH env var should look like :
 
 * on windows :
-C:\Program Files\PHP\;%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;C:\dev\easysoa\node-0.4.7-i686-pc-cygwin\bin;C:\Program Files\Java\jdk1.6.0_14\bin;C:\dev\easysoa\apache-maven-2.2.1\bin
+%SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;C:\dev\easysoa\node-0.4.7-i686-pc-cygwin\bin;C:\Program Files\Java\jdk1.6.0_14\bin;C:\dev\easysoa\apache-maven-2.2.1\bin
 
 ## FAQ
 
