@@ -8,9 +8,9 @@
 ## Start contributing to EasySOA
 
 * [[Development Environment]]
+* [[Developer FAQ]]
 * [[Git Quickstart]]
 * [[EasySOA repositories]]
-* [[Developer FAQ]]
 
 ## Discover the EasySOA architecture
 
