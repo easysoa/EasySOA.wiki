@@ -6,7 +6,7 @@ Use a custom JUnit Feature and configure it using annotations. Available feature
 
 * EasySOAFeature : adds EasySOA bundle & document types to CoreFeature. Example : [SCAImportTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/sca/SCAImportTest.java)
 * EasySOAServerFeature : adds a Jetty HTTP server. Example (still in the works, also adds custom vocabulary) : [VocabulariesTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/tests/VocabulariesTest.java)
-* original Nuxeo features : RuntimeFeature (bare runtime), CoreFeature (adds base document API). More at http://doc.nuxeo.com/display/CORG/Unit+Testing
+* original Nuxeo Features : RuntimeFeature (bare runtime), CoreFeature (adds base document API). More at http://doc.nuxeo.com/display/CORG/Unit+Testing
 
 ### (older, obsolete) Embedded Nuxeo using helpers ###
 Extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deployContrib methods & others to set up the appropriate Nuxeo runtime. Example : see org.nuxeo.ecm.core.storage.sql.SQLRepositoryTestCase
@@ -14,6 +14,7 @@ Extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deploy
 
 ## Nuxeo base quick reference
 * document types : see in OSGI-INF/CoreExtensions.xml in nuxeo-core-xxx.jar in nxserver/bundles
+* [query reference & examples] (https://doc.nuxeo.com/display/NXDOC/NXQL)
 * bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
 * [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
 
