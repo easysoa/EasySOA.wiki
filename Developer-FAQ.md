@@ -5,7 +5,7 @@ To test Nuxeo developments, there must be a runnning Nuxeo server, or at least p
 Use a custom JUnit Feature and configure it using annotations. Available features :
 
 * EasySOAFeature : adds EasySOA bundle & document types to CoreFeature. Example : [SCAImportTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/sca/SCAImportTest.java)
-* EasySOAServerFeature : adds a Jetty HTTP server. Example (still in the works, also adds custom vocabulary) : [VocabulariesTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/test/VocabulariesTest.java)
+* EasySOAServerFeature : adds a Jetty HTTP server. Example (still in the works, also adds custom vocabulary) : [VocabulariesTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/tests/VocabulariesTest.java)
 * original Nuxeo features : RuntimeFeature (bare runtime), CoreFeature (adds base document API). More at http://doc.nuxeo.com/display/CORG/Unit+Testing
 
 ### (older, obsolete) Embedded Nuxeo using helpers ###
@@ -15,12 +15,16 @@ Extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deploy
 ## Nuxeo base quick reference
 * document types : see in OSGI-INF/CoreExtensions.xml in nuxeo-core-xxx.jar in nxserver/bundles
 * bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
+* [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
 
 
 ## FAQ
 
 #### How can I reset all Nuxeo data?
 Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nuxeo is filed under the `serviceregistry` folder).
+
+#### Get all sources
+mvn dependency:sources
 
 #### FraSCAti doesn't work
 * build problem : full build requires frascati dependencies download -> can't change that
