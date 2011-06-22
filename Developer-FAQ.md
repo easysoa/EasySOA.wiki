@@ -1,8 +1,8 @@
 ## Testing in EasySOA Core / Nuxeo
 To test Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
 
-* see http://doc.nuxeo.com/display/CORG/Unit+Testing
-* (older, obsolete) extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deployContrib methods & others.
+* like in [SCAImportTest] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/test/java/org/easysoa/sca/SCAImportTest.java), use a custom JUnit Feature and configure it using annotations. More at http://doc.nuxeo.com/display/CORG/Unit+Testing
+* (older, obsolete) like in org.nuxeo.ecm.core.storage.sql.SQLRepositoryTestCase, extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deployContrib methods & others to set up the appropriate Nuxeo runtime
 
 
 ## FAQ
