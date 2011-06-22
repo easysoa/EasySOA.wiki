@@ -10,6 +10,7 @@
 * [[Development Environment]]
 * [[Git Quickstart]]
 * [[EasySOA repositories]]
+* [[Developer FAQ]]
 
 ## Discover the EasySOA architecture
 
