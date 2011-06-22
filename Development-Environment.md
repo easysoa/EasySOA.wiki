@@ -137,14 +137,3 @@ Once done, the PATH env var should look like :
 
 * on windows :
 %SystemRoot%\system32;%SystemRoot%;%SystemRoot%\System32\Wbem;C:\dev\easysoa\node-0.4.7-i686-pc-cygwin\bin;C:\Program Files\Java\jdk1.6.0_14\bin;C:\dev\easysoa\apache-maven-2.2.1\bin
-
-## FAQ
-
-FAQ frascati :
-
-* build problem : full build requires frascati dependencies download -> can't change that
-* release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
-
-FAQ maven (frascati, nuxeo) :
-
-   * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
