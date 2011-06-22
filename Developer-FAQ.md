@@ -1,3 +1,9 @@
+## Testing in EasySOA Core / Nuxeo
+To test Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
+* see http://doc.nuxeo.com/display/CORG/Unit+Testing
+* (older, obsolete) extend org.nuxeo.runtime.test.NXRuntimeTestCase and use the deployBundle, deployContrib methods & others.
+
+
 ## FAQ
 
 #### How can I reset all Nuxeo data?
