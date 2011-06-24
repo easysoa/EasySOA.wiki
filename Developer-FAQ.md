@@ -55,3 +55,10 @@ mvn dependency:sources
 
 #### Maven doesn't work (FraSCAti, Nuxeo)
  * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
+
+#### I get pom errors when trying to build Nuxeo
+
+    maven-resources-plugin prior to 2.4 is not supported by m2e. Use maven-resources-plugin version 2.4 or later.
+    Plugin execution not covered by lifecycle configuration: org.jvnet.maven.incrementalbuild:incremental-build-plugin:1.3:incremental-build (execution: default, phase: validate)
+
+These errors are due to an incompatibily between the Maven plugins used by Nuxeo and Eclipse Indigo. You can solve this by overriding the `org/nuxeo/nuxeo-ecm/5.4.1/nuxeo-ecm-5.4.1.pom` file from your repository : https://gist.github.com/1044678
