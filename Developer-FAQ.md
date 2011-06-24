@@ -1,7 +1,6 @@
-
 ## Model configuration :
 
-The EasySOA model extends the base Nuxeo model, whose configuration is in [CoreExtensions] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions).
+The EasySOA model extends the base Nuxeo model, whose configuration is in the contribution [CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions).
 
 The current EasySOA model (still alpha) is configured & available in [easysoa-model-demo-core] (https://github.com/easysoa/easysoa-model-demo) at :
 
@@ -36,7 +35,7 @@ Write tests that interact remotely with a manually deployed Nuxeo by extending [
 
 
 ## Nuxeo base quick reference
-* document types : see in OSGI-INF/CoreExtensions.xml in nuxeo-core-xxx.jar in nxserver/bundles
+* document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
 * [query reference & examples] (https://doc.nuxeo.com/display/NXDOC/NXQL)
 * bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
 * [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
