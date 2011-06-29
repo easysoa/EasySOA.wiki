@@ -21,3 +21,7 @@
   * [[Accessing the SOA model through REST]] 
 * **esper-frascati-poc** repository
   * [[Discovery by Monitoring]]
+
+## Developer documentation
+* Nuxeo model
+  * [[Contributing document types]]
