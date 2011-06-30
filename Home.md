@@ -4,6 +4,7 @@
 * [[Using the EasySOA demo|Demo Doc]]
 * [[Importing an SCA model]]
 * [[Services dashboard]]
+* [[Discovery by Monitoring]]
 
 ## Start contributing to EasySOA
 
@@ -20,7 +21,7 @@
   * [[SCA Import]]
   * [[Accessing the SOA model through REST]] 
 * **esper-frascati-poc** repository
-  * [[Discovery by Monitoring]]
+  * [[Discovery by Monitoring architecture]]
 
 ## Developer documentation
 * Nuxeo model
