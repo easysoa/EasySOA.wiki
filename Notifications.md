@@ -49,8 +49,6 @@ For REST examples, see [[Accessing the SOA model through REST]].
 `TODO`
 
 ## Service notification
-### Specific behavior
-
 * _Required properties_: URL, parent URL
 * _Default behavior_: If the parent URL refers to an API that doesn't exist, it is created in the Default Application. 
 * If a WSDL is attached to the service (thanks to the _file URL_ property), it is analyzed to extract relevant information.
@@ -60,7 +58,6 @@ For REST examples, see [[Accessing the SOA model through REST]].
 `TODO`
 
 ## Reference notification
-
 * _Required properties_: Architecture path, parent URL
 * _Default behavior_: Fails if the given parent URL refers to an Appli Impl. that doesn't exist.
 
