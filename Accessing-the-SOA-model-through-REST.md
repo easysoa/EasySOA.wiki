@@ -4,7 +4,7 @@ For the moment, the custom API is used to create or update all document types sp
 
     http://localhost:8080/nuxeo/site/easysoa
 
-The way this API works is very close to the [[Notification]] system. Visit http://localhost:8080/nuxeo/site/easysoa to get information on how to use the API.
+The way this API works is very close to the [[Notification]] system. Visit http://localhost:8080/nuxeo/site/easysoa to get information on how to use it.
 
 ## Content Automation API
 
