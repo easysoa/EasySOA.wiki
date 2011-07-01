@@ -54,7 +54,8 @@ For REST examples, see [[Accessing the SOA model through REST]].
 * _Required properties_: URL, parent URL
 * _Default behavior_: If the parent URL refers to an API that doesn't exist, it is created in the Default Application. 
 
-In order to compute an unknown API URL from the Service URL, you can use the **ServiceNotification.computeApiUrl()** method.
+* If a WSDL is attached to the service (thanks to the _file URL_ property), it is analyzed to extract relevant information.
+* In order to compute an unknown API URL from the Service URL, you can use the **ServiceNotification.computeApiUrl()** method.
 
 ### Example
 `TODO`
