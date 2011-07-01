@@ -18,10 +18,13 @@
 * [[Current architecture]]
 * **easysoa-model-demo** repository
   * [[Model overview]]
+  * [[Notifications]]
   * [[SCA Import]]
-  * [[Accessing the SOA model through REST]] 
+  * [[Accessing the SOA model through REST]]
 * **esper-frascati-poc** repository
   * [[Discovery by Monitoring architecture]]
+
+*  [[Architecture issues]]
 
 ## Developer documentation
 * Nuxeo model
