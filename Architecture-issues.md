@@ -1,5 +1,11 @@
 This section contains a list of topics that have not or only partially been considered. 
 
+## Document lifecycle
+* **Need:** Allow to distinguish documents whose metadata have been user-validated from the document who have only been generated (and might be irrelevant).
+* **Current state:** Nothing done yet.
+* **Issues:** N/A
+* **Todo:** Specify precisely the lifecycle needs/use cases, implement (by using Nuxeo's workflow system?)
+
 ## Authentication
 * **Need:** A way to authenticate access to the registry for users, and to the REST APIs.
 * **Current state:** Only one account (Administrator) + auth. disabled for the REST APIs.
@@ -10,4 +16,10 @@ This section contains a list of topics that have not or only partially been cons
 * **Need:** Show service information in a relevant way for business users, developers and administrators.
 * **Current state:** Implemented "virtual navigations", one for each of the 3 actor types.
 * **Issues:** Services for exemple still show all technical information to business users.
-* **Todo:** How to customize more in-depth the way the registry is shown to the different profiles?
+* **Todo:** How to customize in a more in-depth way how the registry is shown to the different profiles?
+
+## Document relations
+* **Need:** Implement complex relations between documents (ex: n-n relations)
+* **Current state:** Mostly agregation relations. "Service references" only stores a string to store the referenced service name.
+* **Issues:** Agregation apart, relations between documents are badly represented. Nuxeo's "relation" system was also tried, but proved to be quite difficult to use programmatically (mainly web cache issues).
+* **Todo:** How could we store links to documents as metadata? Is there another way to do something similar?
