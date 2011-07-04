@@ -35,7 +35,6 @@ Modify the `build.yaml` file constants according to your config (especially the 
 * `buildr buildall` builds all needed projects
 * `buildr packageall` creates an EasySOA folder including all components
 * `buildr tgz` creates a tar.gz from the EasySOA package
-
 * `buildr nx_mvn` builds all Nuxeo bundles
 * `buildr nx_dist` deploys Nuxeo bundles to the Nuxeo plugins folder
 * `buildr nx_clean` cleans all Nuxeo bundles
