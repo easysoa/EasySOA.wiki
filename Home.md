@@ -2,6 +2,7 @@
 
 ## Use EasySOA
 * [[Using the EasySOA demo|Demo Doc]]
+* [[Setting up specific EasySOA components]]
 * [[Importing an SCA model]]
 * [[Services dashboard]]
 * [[Discovery by Monitoring]]
