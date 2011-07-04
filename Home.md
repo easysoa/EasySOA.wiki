@@ -7,6 +7,7 @@
   * [[The Service Registry]]
     * [[Importing an SCA model]]
     * [[Services dashboard]]
+  * [[Discovery by browsing]]
   * [[Discovery by Monitoring]]
 
 ## Start contributing to EasySOA
