@@ -1,0 +1,50 @@
+## Prerequisites
+
+Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). You will need:
+
+* Sun's 1.6 Java JDK
+* Maven 2
+* [Buildr][1]
+* [Nuxeo DM][4] (with Derby as a database)
+
+## Set up
+
+You will need to clone several repositories in the same folder (including this one). At least three repositories are needed, according to [which version of the demo you want to build](EasySOA repositories).
+
+## Building/distributing EasySOA
+   
+### Build and run
+
+Modify the `build.yaml` file constants according to your config, then run the following command, from the `easysoa-demo-dist` folder:
+
+    buildr buildall packageall
+    
+To launch EasySOA, type these commands:
+
+    cd easysoa
+    ./run.sh
+
+### Build and distribute
+
+Modify the `build.yaml` file constants according to your config (especially the Nuxeo path, since Nuxeo is not included in our repositories). Then, run the following command, from the `easysoa-demo-dist` folder:
+
+    buildr buildall packageall tgz
+ 
+# Task list
+
+* `buildr buildall` builds all needed projects
+* `buildr packageall` creates an EasySOA folder including all components
+* `buildr tgz` creates a tar.gz from the EasySOA package
+
+* `buildr nx_mvn` builds all Nuxeo bundles
+* `buildr nx_dist` deploys Nuxeo bundles to the Nuxeo plugins folder
+* `buildr nx_clean` cleans all Nuxeo bundles
+* `buildr paf_mvn` builds PAF CXF server and service proxy
+* `buildr esper` builds the event processor based on Esper
+* `buildr travel` builds the "Travel" demo SOA
+
+[1]: http://buildr.apache.org/
+[2]: https://github.com/easysoa/easysoa-model-demo
+[3]: https://github.com/easysoa/easysoa-demo-pureAirFlowers-proxy
+[4]: http://www.nuxeo.com/en/products/document-management
+[5]: http://nodejs.org/
