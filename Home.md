@@ -3,9 +3,11 @@
 ## Use EasySOA
 * [[Using the EasySOA demo|Demo Doc]]
 * [[Setting up specific EasySOA components]]
-* [[Importing an SCA model]]
-* [[Services dashboard]]
-* [[Discovery by Monitoring]]
+* Using specific EasySOA components
+  * [[The Service Registry]]
+    * [[Importing an SCA model]]
+    * [[Services dashboard]]
+  * [[Discovery by Monitoring]]
 
 ## Start contributing to EasySOA
 
