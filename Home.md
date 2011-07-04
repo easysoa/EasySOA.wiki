@@ -8,29 +8,30 @@
 * Using specific EasySOA components
   * [[The Service Registry]]
     * [[Importing an SCA model]]
-    * [[Services dashboard]]
-  * [[Discovery by browsing]]
+    * [[Services Dashboard]]
+  * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
 
 ## Start contributing to EasySOA
 
-* [[Development Environment]]
-* [[Developer FAQ]]
-* [[Git Quickstart]]
 * [[EasySOA repositories]]
+* [[Development Environment]]
+* [[Git Quickstart]]
+* Developing specific EasySOA components
+  * [[Developing on the Service Registry]]
+* [[Developer FAQ]]
 
 ## Discover the EasySOA architecture
 
-* [[Current architecture]]
-* **easysoa-model-demo** repository
+* [[Current global architecture]]
+* Service Registry architecture
   * [[Model overview]]
   * [[Notifications]]
   * [[SCA Import]]
   * [[Accessing the SOA model through REST]]
-* **esper-frascati-poc** repository
-  * [[Discovery by Monitoring architecture]]
+* [[Discovery by Monitoring architecture]]
 
-*  [[Architecture issues]]
+*  [[Architectural Issues]]
 
 ## Developer documentation
 * Nuxeo model
