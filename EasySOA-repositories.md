@@ -1,3 +1,5 @@
+It is highly recommended to checkout these repositories in the same folder, since the Buildr packaging script needs so.
+
 ## Demo v1.0: on v1.0_20110520 branches
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]]
