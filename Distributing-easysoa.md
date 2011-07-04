@@ -1,6 +1,6 @@
 ## Prerequisites
 
-Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). You will need:
+Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). In short, you will need:
 
 * Sun's 1.6 Java JDK
 * Maven 2
@@ -30,11 +30,16 @@ Modify the `build.yaml` file constants according to your config (especially the 
 
     buildr buildall packageall tgz
  
-# Task list
+## Task list
+
+### Global tasks
 
 * `buildr buildall` builds all needed projects
 * `buildr packageall` creates an EasySOA folder including all components
 * `buildr tgz` creates a tar.gz from the EasySOA package
+
+### Specific tasks
+
 * `buildr nx_mvn` builds all Nuxeo bundles
 * `buildr nx_dist` deploys Nuxeo bundles to the Nuxeo plugins folder
 * `buildr nx_clean` cleans all Nuxeo bundles
