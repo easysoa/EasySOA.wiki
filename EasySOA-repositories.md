@@ -1,6 +1,4 @@
-## Demo v1.0 (May 20, 2011) 
-
-**On v1.0_20110520 branches**
+## Demo v1.0: on v1.0_20110520 branches
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]]
 
@@ -20,9 +18,7 @@ _*The service registry part only contains plugins to add to Nuxeo, refer to the 
 
 Project for EasySOA contributors, used to tie all packages together.
 
-## Current demo
-
-**On master branches**
+## Current demo: on master branches
 
 _All previous repositories, plus:_
 
