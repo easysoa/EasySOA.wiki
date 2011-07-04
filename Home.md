@@ -25,12 +25,11 @@
 ## Start contributing to EasySOA
 
 * [[EasySOA repositories]]
-* [[Development Environment]]
-* [[Git Quickstart]]
+* [[Development Environment]] / [[Git Quickstart]]
+* [[Distributing EasySOA]]
 * Developing specific EasySOA components
   * [[Developing on the Service Registry]]
 * [[Developer FAQ]]
-
 *  [[Architectural Issues]]
 
 ## Developer documentation
