@@ -12,15 +12,6 @@
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
 
-## Start contributing to EasySOA
-
-* [[EasySOA repositories]]
-* [[Development Environment]]
-* [[Git Quickstart]]
-* Developing specific EasySOA components
-  * [[Developing on the Service Registry]]
-* [[Developer FAQ]]
-
 ## Discover the EasySOA architecture
 
 * [[Current global architecture]]
@@ -30,6 +21,15 @@
   * [[SCA Import]]
   * [[Accessing the SOA model through REST]]
 * [[Discovery by Monitoring architecture]]
+
+## Start contributing to EasySOA
+
+* [[EasySOA repositories]]
+* [[Development Environment]]
+* [[Git Quickstart]]
+* Developing specific EasySOA components
+  * [[Developing on the Service Registry]]
+* [[Developer FAQ]]
 
 *  [[Architectural Issues]]
 
