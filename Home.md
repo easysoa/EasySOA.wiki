@@ -2,7 +2,9 @@
 
 ## Use EasySOA
 * [[Using the EasySOA demo|Demo Doc]]
-* [[Setting up specific EasySOA components]]
+* Setting up specific EasySOA components
+  * [[Setting up the Service Registry]]
+  * [[Setting up the Discovery by Browsing tool]]
 * Using specific EasySOA components
   * [[The Service Registry]]
     * [[Importing an SCA model]]
