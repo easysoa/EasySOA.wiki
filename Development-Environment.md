@@ -107,8 +107,6 @@ Get Eclipse for Java, Classic or EE (at least check you have the XML editors) an
 * EGit : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
 * SVN (to work with the development version of Frascati)
 
-Check out the easysoa-model-demo project, do a mvn eclipse:eclipse at the root of the maven projects (in plugins/), import them and you're ready to go !
-
 #### Others
 
 Netbeans, vim, emacs, notepad++...
