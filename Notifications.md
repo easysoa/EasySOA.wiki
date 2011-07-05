@@ -21,6 +21,7 @@ All these classes are stored in the [easysoa-model-demo-core](https://github.com
 ## REST API
 
 The EasySOA API based on this notification system, is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). This API is mainly used by:
+
 * The [[Discovery by Monitoring]] feature
 * The [[Discovery by Browsing]] feature
 Since the SCA imports are done from Nuxeo itself, they can directly access the notification classes.
