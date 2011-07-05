@@ -1,6 +1,8 @@
-## EasySOA API
+## Available APIs
 
-For the moment, the custom API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). It is located at:
+### EasySOA API
+
+This custom API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). It is located at:
 
     http://localhost:8080/nuxeo/site/easysoa
 
@@ -10,15 +12,13 @@ The way this API works is very close to the [[Notifications]] system. Visit http
 
 `TODO`
 
-## Content Automation API
+### Content Automation API
 
 Nuxeo has a standard API that allows - among others - to make queries and browse the repository. Documentation is available on [[the Nuxeo wiki|https://doc.nuxeo.com/display/NXDOC/REST+API]].
 
     http://localhost:8080/nuxeo/site/automation
 
-## Manipulating the model remotely
-
-For the architecture,
+## Using these REST services
 
 The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java)
 
