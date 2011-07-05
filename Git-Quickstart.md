@@ -48,7 +48,13 @@ existing clones can be pointed to the new repo using :
 
     git remote set-url <name> <url>  
   
-  
+## Solving merge conflicts
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
+
+* put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : stash http://dlinsin.blogspot.com/2009/07/git-stash.html
+
+* remove your latest local-only commits and create one big plain commit (instead of several ugly merge commits) : rebase http://book.git-scm.com/4_rebasing.html http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html 
+
 ## FAQ  
-   * when working less often than others, avoiding big merges for small commits : rebase http://book.git-scm.com/4_rebasing.html  
+   * when working less often than others, avoiding big merges for small commits
    * git can't work because of an index-lock file in .git/ : with EGit doesn't work, with shell just remove it  
