@@ -18,6 +18,14 @@ All these classes are stored in the [easysoa-model-demo-core](https://github.com
 * `easysoa-model-demo-core` / **org.easysoa.sca.visitors.ReferenceBindingVisitorBase.visit()** 
 * `easysoa-model-demo-rest` / **org.easysoa.rest.NotificationRest.doPostXXX()** 
 
+## REST API
+
+The EasySOA API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). It is located at:
+
+    http://localhost:8080/nuxeo/site/easysoa
+
+The way this API works is very close to the Notifications system. Visit http://localhost:8080/nuxeo/site/easysoa to get information on how to use it.
+
 # Behavior
 
 Each notification allows to create or update one specific document. What acts as a key to select a document is the _**URL**_ property, implying this property is mandatory for all notifications. If a document with given URL already exists, the according document is updated, else a new document will be created.
