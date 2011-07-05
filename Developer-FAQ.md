@@ -1,28 +1,3 @@
-## Model configuration :
-
-The EasySOA model extends the base Nuxeo model, whose configuration is in the contribution [CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions).
-
-The current EasySOA model (still alpha) is configured & available in [easysoa-model-demo-core] (https://github.com/easysoa/easysoa-model-demo) at :
-
-* property types : all schemas in [schemas] (https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core/src/main/resources/schemas)
-* document types : in [OSGI-INF/core-type-contrib.xml] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/main/resources/OSGI-INF/core-type-contrib.xml)
-* document layout : in [OSGI-INF/ecm-type-contrib.xml] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/main/resources/OSGI-INF/ecm-type-contrib.xml)
-
-
-## Manipulating the model remotely :
-
-The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java)
-
-* either by using the EasySOA REST API (alpha) to create Service, API or AppliImpl objects. We provide [a helper : RestNotificationFactory] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/notification/RestNotificationFactory.java)
-* or outside this perimeter (ex. queries), the Nuxeo Content Automation API. Nuxeo provides a comprehensive Java client, we provide [a helper : AutomationHelper] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
-
-## Nuxeo base quick reference
-* document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
-* [query reference & examples] (https://doc.nuxeo.com/display/NXDOC/NXQL)
-* bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
-* [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
-
-
 ## FAQ
 
 #### How can I reset all Nuxeo data?
