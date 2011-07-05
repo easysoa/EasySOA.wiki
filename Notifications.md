@@ -20,11 +20,7 @@ All these classes are stored in the [easysoa-model-demo-core](https://github.com
 
 ## REST API
 
-The EasySOA API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). It is located at:
-
-    http://localhost:8080/nuxeo/site/easysoa
-
-The way this API works is very close to the Notifications system. Visit http://localhost:8080/nuxeo/site/easysoa to get information on how to use it.
+The EasySOA API based on this notification system, is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). See [[Accessing the soa model remotely]] for developer information.
 
 # Behavior
 
