@@ -55,3 +55,9 @@ mvn dependency:sources
 
 #### Maven doesn't work (FraSCAti, Nuxeo)
  * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
+
+#### Maven find errors in Nuxeo POMs
+
+Nuxeo 5.4.1 uses plugins and others that seem not compatible with the latest versions of m2e (0.3.X, 1.X). You can revert to an older version of m2e by adding this repository to the Eclipse sites: http://m2eclipse.sonatype.org/sites/m2e (The 0.2.1 version should fit).
+
+This hack won't be necessary anymore when EasySOA will be updated to a compatible version of Nuxeo.
