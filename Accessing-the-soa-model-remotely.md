@@ -18,7 +18,7 @@ Nuxeo has a standard API that allows - among others - to make queries and browse
 
     http://localhost:8080/nuxeo/site/automation
 
-## Using these REST services
+## Using these APIs
 
 The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java)
 
