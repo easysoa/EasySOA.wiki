@@ -33,5 +33,5 @@
 *  [[Architectural Issues]]
 
 ## Developer documentation
-* Nuxeo model
-  * [[Contributing document types]]
+* Nuxeo model/service registry
+  * [[Basic contributions to Nuxeo]]
