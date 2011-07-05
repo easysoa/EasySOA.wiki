@@ -29,6 +29,7 @@
 * [[Distributing EasySOA]]
 * Developing specific EasySOA components
   * [[Developing on the Service Registry]]
+  * [[Accessing the SOA model remotely]]
 * [[Developer FAQ]]
 *  [[Architectural Issues]]
 
