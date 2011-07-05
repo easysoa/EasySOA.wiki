@@ -19,7 +19,6 @@
   * [[Model overview]]
   * [[Notifications]]
   * [[SCA Import]]
-  * [[Accessing the SOA model through REST]]
 * [[Discovery by Monitoring architecture]]
 
 ## Start contributing to EasySOA
