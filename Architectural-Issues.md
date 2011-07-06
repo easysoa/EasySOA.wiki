@@ -24,4 +24,4 @@ This section has been built on first user feedbacks. It lists topics that have n
 * **Need:** Implement complex relations between documents (ex: n-n relations)
 * **Current state:** Mostly agregation relations. "Service references" only stores a string to store the referenced service id.
 * **Issues:** Agregation apart, relations between documents are badly represented. Nuxeo's "relation" system was also tried, but proved to be quite difficult to use programmatically (mainly web cache issues).
-* **Todo:** How could we store links to documents as metadata? Is there another way to do something similar (ex. see [Nuxeo Document proxies] (http://community.nuxeo.com/5.3/books/nuxeo-book/html/nuxeo-platform-documentLink.html))?
+* **Todo:** How could we store links to documents as metadata? Is there another way to do something similar ? NB. Nuxeo has several relation mechanisms : [RDF predicates] (http://community.nuxeo.com/5.3/books/nuxeo-book/html/relation-service.html), VocabularyService, [Nuxeo Document proxies] (http://community.nuxeo.com/5.3/books/nuxeo-book/html/nuxeo-platform-documentLink.html), [new relation document types] (http://forum.nuxeo.com/m/12299/)
