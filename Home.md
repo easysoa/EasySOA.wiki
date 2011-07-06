@@ -11,6 +11,9 @@
     * [[Services Dashboard]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
+* Customize EasySOA (TODO)
+  * Configure your own custom properties on top of the EasySOA [[Model development reference]]
+  * Get SOA data in and out by [[Accessing the SOA model remotely]]
 
 ## Discover the EasySOA architecture
 
@@ -20,10 +23,6 @@
   * [[Notifications]]
   * [[SCA Import]]
 * [[Discovery by Monitoring architecture]]
-
-## Customize EasySOA (TODO)
-  * Configure your own custom properties on top of the EasySOA [[Model development reference]]
-  * Get SOA data in and out by [[Accessing the SOA model remotely]]
 
 ## Start contributing to EasySOA
 
