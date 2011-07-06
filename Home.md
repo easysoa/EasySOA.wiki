@@ -32,6 +32,7 @@
 * [[Developer FAQ]]
 *  [[Architectural Issues]]
 
-## Developer documentation
+## Developer reference
 * Nuxeo model/service registry
-  * [[Basic contributions to Nuxeo]]
+  * [[Model development reference]]
+  * [[Nuxeo development reference]]
