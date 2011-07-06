@@ -11,6 +11,7 @@ This section contains a list of topics that have not or only partially been cons
 * **Current state:** Only one account (Administrator) + auth. disabled for the REST APIs.
 * **Issues:** Before auth was disabled, any call to the EasySOA REST API when not authenticated redirected to the login page (didn't request for basic HTTP auth like restlets did).
 * **Todo:** Get information on how to integrate with LDAP, and especially how Nuxeo handles authentication through REST.
+* Ideas : several different topics : SSO (when already logged in discovery client don't ask for relog when going in nuxeo and vice versa), SSO login (at web discovery client load, redirect to nuxeo login page configured with custom success and error pages), SSO json calls (passing the auth token). NB. auth architecture (like Nuxeo's AuthService being implemented on top of an LDAP or of its own) is not an issue here.
 
 ## Adapted document views
 * **Need:** Show service information in a relevant way for business users, developers and administrators.
