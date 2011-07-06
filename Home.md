@@ -21,6 +21,10 @@
   * [[SCA Import]]
 * [[Discovery by Monitoring architecture]]
 
+## Customize EasySOA (TODO)
+  * Configure your own custom properties on top of the EasySOA [[Model development reference]]
+  * Get SOA data in and out by [[Accessing the SOA model remotely]]
+
 ## Start contributing to EasySOA
 
 * [[EasySOA repositories]]
@@ -30,9 +34,9 @@
   * [[Developing on the Service Registry]]
   * [[Accessing the SOA model remotely]]
 * [[Developer FAQ]]
-*  [[Architectural Issues]]
-
-## Developer reference
-* Nuxeo model/service registry
-  * [[Model development reference]]
+* Developer reference
+  * EasySOA [[Model development reference]]
   * [[Nuxeo quick reference]]
+
+## Developer wiki
+* [[Architectural Issues]]
