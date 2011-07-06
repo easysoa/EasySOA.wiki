@@ -35,4 +35,4 @@
 ## Developer reference
 * Nuxeo model/service registry
   * [[Model development reference]]
-  * [[Nuxeo development reference]]
+  * [[Nuxeo quick reference]]
