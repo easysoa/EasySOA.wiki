@@ -7,6 +7,10 @@ In order to build and deploy the plugins, you can either:
 * Use [Buildr](Development Environment) (*recommended*). Check out the **easysoa-demo-dist** to the *same folder* as the other repository, configure your Nuxeo location in `build.yaml`, then build and deploy by typing `buildr nx_mvn nx_dist` from the easysoa-demo-dist folder.
 * Build them using the `buildPlugins.sh` (or `.bat`) script, them move the `target/plugins` contents to your Nuxeo plugins folder (`./nxserver/plugins`).
 
+#### About the "nuxeo-ecm" project
+
+This project has only been set up to resolve compatibility issues between Nuxeo and Sonatype's M2Eclipse. You should keep this project open in your Eclipse workspace so that M2E refers to this projects `pom.xml`, and not to the "real one".
+
 ## Testing
 To test (with JUnit) Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
 
