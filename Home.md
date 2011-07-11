@@ -38,4 +38,5 @@
   * [[Nuxeo quick reference]]
 
 ## Developer wiki
-* [[Architectural Issues]]
+* [[Nuxeo Architectural Issues]]
+* [[EasySOA Light Architectural Issues]]
