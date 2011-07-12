@@ -45,7 +45,7 @@ Modify the `build.yaml` file constants according to your config (especially the 
 * `buildr nx_clean` cleans all Nuxeo bundles
 * `buildr paf_mvn` builds PAF CXF server and service proxy
 * `buildr esper` builds the event processor based on Esper
-* `buildr travel` builds the "Travel" demo SOA
+* `buildr trip` builds the "Trip" demo SOA
 
 [1]: http://buildr.apache.org/
 [2]: https://github.com/easysoa/easysoa-model-demo
