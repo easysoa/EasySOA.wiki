@@ -22,15 +22,14 @@ Project for EasySOA contributors, used to tie all packages together.
 
 ## Current demo: on master branches
 
-_All previous repositories, plus:_
-
-### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]]
-
-Same as the previous one, except that it implements a new version of the model, driven by some new use cases:
-
+Includes all previous repositories, plus a few more. On the _master_ branch is implemented a new version of the model ([[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo/tree/v2model]]), driven by some new use cases:
 * SCA import
 * REST API available for the Discovery by listening feature, based on Esper
 
-### [[JGuillemotte/esper-frascati-poc|https://github.com/JGuillemotte/esper-frascati-poc]]
+### [[easysoa/esper-frascati-poc|https://github.com/easysoa/esper-frascati-poc]]
 
 The goal of this proxy is to detect web-services and register them in Nuxeo.
+
+### [[easysoa/EasySOADemoTravel|https://github.com/easysoa/EasySOADemoTravel]]
+
+A demo SOA that makes use of various webservices.
