@@ -3,12 +3,12 @@
 * 7001: Light proxy
 * 8080: Nuxeo
 * 8081: DBB proxy
-* 8082: Esper
-* 8083: Web server (+ Esper Controller !!!)
-* 9000: Trip demo (GalaxyTrip)
+* 8082: Esper proxy
+* 8083: Web server (+ Esper proxy Controller !!!)
+* 9000: Travel demo (GalaxyTrip)
 * 9010: Pure Air Flowers
 * 9020: Meteo backup
-* 9080: Trip demo (CreateSummary)
+* 9080: Travel demo (CreateSummary)
 
 ## List of available ports we can freely use
 
