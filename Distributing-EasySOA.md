@@ -7,6 +7,8 @@ Instructions to setup these applications (including Git) are detailed on [this p
 * [Buildr][1]
 * [Nuxeo DM][4] (with Derby as a database, which is usually set by default)
 
+Please note that for now, it is only known to work on Linux, due to troubles installing Buildr on Windows.
+
 ## Set up
 
 You will need to clone several repositories in the same folder (including this one). At least three repositories are needed, according to [which version of the demo you want to build](EasySOA repositories).
