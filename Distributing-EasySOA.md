@@ -5,7 +5,7 @@ Instructions to setup these applications (including Git) are detailed on [this p
 * Sun's 1.6 Java JDK
 * Maven 2
 * [Buildr][1]
-* [Nuxeo DM][4] (with Derby as a database)
+* [Nuxeo DM][4] (with Derby as a database, which is usually set by default)
 
 ## Set up
 
