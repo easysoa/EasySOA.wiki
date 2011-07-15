@@ -40,3 +40,4 @@
 ## Developer wiki
 * [[Nuxeo Architectural Issues]]
 * [[EasySOA Light Architectural Issues]]
+* [[Used ports]]
