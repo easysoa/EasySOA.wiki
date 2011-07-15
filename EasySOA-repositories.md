@@ -1,4 +1,4 @@
-Depending on what you need, you will have to clone one or more of these repositories. It is highly recommended to clone these repositories in the same folder, since the Buildr [[packaging|Distributing EasySOA]] script needs so.
+Depending on what you need, you will have to clone one or more of these repositories. It is highly recommended to clone them in the same folder, since the Buildr [[packaging|Distributing EasySOA]] script needs so.
 
 ## Demo v1.0: on v1.0_20110520 branches
 
