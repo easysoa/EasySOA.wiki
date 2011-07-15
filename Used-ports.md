@@ -4,7 +4,8 @@
 * **8080**: Nuxeo
 * **8081**: DBB proxy
 * **8082**: Esper proxy
-* **8083**: Web server (+ Esper proxy Controller !!!)
+* **8083**: Web server
+* **8084**: Esper proxy controller
 * **9000**: Travel demo (GalaxyTrip)
 * **9010**: Pure Air Flowers
 * **9020**: Meteo backup
