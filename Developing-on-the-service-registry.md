@@ -11,7 +11,7 @@ In order to build and deploy the plugins, you can either:
 
 This pom project has only been set up to resolve compatibility issues between Nuxeo and Sonatype's M2Eclipse. You should keep this project open in your Eclipse workspace so that M2E refers to this projects `pom.xml`, and not to the "real one".
 
-If you're having errors in the **easysoa-demo-dore-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
+If you're having errors in the **easysoa-demo-core-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
 
 ## Testing
 To test (with JUnit) Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
