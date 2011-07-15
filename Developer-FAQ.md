@@ -1,4 +1,4 @@
-## FAQ
+## General FAQ
 
 #### How can I reset all Nuxeo data?
 Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nuxeo is filed under the `serviceregistry` folder).
@@ -18,3 +18,10 @@ mvn dependency:sources
 Nuxeo 5.4.1 uses plugins and others that seem not compatible with the latest versions of m2e (0.3.X, 1.X). You can revert to an older version of m2e by adding this repository to the Eclipse sites: http://m2eclipse.sonatype.org/sites/m2e (The 0.2.1 version should fit).
 
 This hack won't be necessary anymore when EasySOA will be updated to a compatible version of Nuxeo.
+
+
+
+## Nuxeo JSF FAQ
+
+#### string concatenation in EL (Expression Language) ####
+It is not done by "+" but by either by putting them along each other in an EL expression, [using <c:set var="s" value="${s1} ${s2}"/> beforehand] (http://stackoverflow.com/questions/296398/concatenate-strings-in-jsp-el), or defining a [custom concat() function] (http://stackoverflow.com/questions/2192759/concatenate-strings-in-jsf-jsp-el-and-javascript).
