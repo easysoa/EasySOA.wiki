@@ -6,7 +6,7 @@ In order to gather information on the SOA, EasySOA offers an API based on "notif
 
 All these classes are stored in the [easysoa-model-demo-core](https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core) bundle.
 
-* **org.easysoa.services.NotificationSerice** is the core of all notifications. It allows you to notify the model just by calling the needed method (ex: `notifyService()`).
+* **org.easysoa.services.NotificationService** is the core of all notifications. It allows you to notify the model just by calling the needed method (ex: `notifyService()`).
 * **org.nuxeo.runtime.api.Framework** is what allows you to get access to the notification service :
 
              Framework.getRuntime().getService(NotificationService.class);
