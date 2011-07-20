@@ -4,7 +4,7 @@ Exemple of command to clone a repository:
 
      git clone git@github.com:easysoa/easysoa-model-demo.git
 
-Note that the address to use is the "git://..." one if you don't have writing rights. In order to get a specific version of the repository:
+Note that the address to use is the "git://..." one if you don't have writing rights. In order to get a specific version of the repository, you'll have to continue with:
 
      cd easysoa-model-demo
      git checkout v1.0_20110520
