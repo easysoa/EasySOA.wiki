@@ -1,6 +1,15 @@
 Depending on what you need, you will have to clone one or more of these repositories. It is highly recommended to clone them in the same folder, since the Buildr [[packaging|Distributing EasySOA]] script needs so.
 
-## Demo v1.0: on v1.0_20110520 branches
+Exemple of command to clone a repository:
+
+     git clone git@github.com:easysoa/easysoa-model-demo.git
+
+Note that the address to use is the "git://..." one if you don't have writing rights. In order to get a specific version of the repository:
+
+     cd easysoa-model-demo
+     git checkout v1.0_20110520
+
+## Demo v1.0: on v1.0_20110520 tags
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]]
 
