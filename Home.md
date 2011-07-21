@@ -22,6 +22,7 @@
   * [[Model overview]]
   * [[Notifications]]
   * [[SCA Import]]
+* [[EasySOA Light]]
 * [[Discovery by Monitoring architecture]]
 
 ## Start contributing to EasySOA
