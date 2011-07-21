@@ -7,9 +7,9 @@ Exemple of command to clone a repository:
 Note that the address to use is the "git://..." one if you don't have writing rights. In order to get a specific version of the repository, you'll have to continue with:
 
      cd easysoa-model-demo
-     git checkout v1.0_20110520
+     git checkout 0.1
 
-## Demo v1.0: on v1.0_20110520 tags
+## Demo v0.1: on "0.1" tags
 
 ### [[easysoa/easysoa-model-demo|https://github.com/easysoa/easysoa-model-demo]]
 
