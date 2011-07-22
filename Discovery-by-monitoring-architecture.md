@@ -1,11 +1,11 @@
 **The proxy works with 2 modes :**
 
-*Discovery mode :
+*Discovery mode :*
  
 In this mode, the proxy listen for messages, store them in a tree structure and, at the end of the run, analyze them to detect web applications, api's and services and store them in Nuxeo Easy-Soa model. All detected services are registered in Nuxeo.
 Heuristics are used in combination with a tree to detect api's. 
 
-*Validated mode : 
+*Validated mode :*
 
 In this mode, the proxy get the list of registered services from Nuxeo Easy-Soa Model and then listen for messages. When a message is received, it is compared to each entry in the nuxeo service list. If it match, a 'seen service' notification is sent to Nuxeo else the message is stored in a unknown message structure and an alert is send to the user. 
 A mapper pattern is used to map data's form Nuxeo model to java objects (see SoaNodesJsonMapper.java) 
