@@ -1,6 +1,7 @@
 ## List of currently used ports
 
-* **7001**: Light proxy
+* **7001**: Light proxy (for Pure Air Flowers)
+* **7002**: Light proxy (for Travel demo)
 * **8080**: Nuxeo
 * **8081**: DBB proxy
 * **8082**: Esper proxy
