@@ -9,7 +9,7 @@
 * **8084**: Esper proxy controller
 * **9000**: Travel demo (GalaxyTrip)
 * **9010**: Pure Air Flowers
-* **9020**: Meteo backup
+* **9020**: Travel services backup (includes Meteo, Currency and Translate backups)
 * **9080**: Travel demo (CreateSummary)
 
 ## List of available ports we can freely use
