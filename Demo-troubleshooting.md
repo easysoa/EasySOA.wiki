@@ -15,4 +15,4 @@ Here are the most frequent problems you can get while using the demo (remember t
 
 ### EasySOA Light: The Smart Travel service returns en "Error code 0"
 
-* Something has not been properly launched, probably because a server wasn't ready yet before to start the next one. Try to re-launch manually the 'frascati/start-lightTravelProxy.sh' script.
+* Something has not been properly launched, probably because a server wasn't ready yet before to start the next one. Try to re-launch manually the `frascati/start-lightTravelProxy.sh` script.
