@@ -13,6 +13,15 @@ This pom project has only been set up to resolve compatibility issues between Nu
 
 If you're having errors in the **easysoa-demo-core-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
 
+## Debugging
+To debug Nuxeo, in bin/nuxeo.conf uncomment or adapt the following line :
+`
+JAVA_OPTS=$JAVA_OPTS -Xdebug -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n
+`
+then restart the server, connect your debugging environment (ex. Eclipse > Debug configurations... > Remote Application) to said local port (here 8787), and start placing breakpoints.
+
+*WARNING* this does not work on Windows with Nuxeo 5.4.1 and possibly earlier, see "Application crashes after switching debug mode on (Windows)" [NXP-6040] (https://jira.nuxeo.com/browse/NXP-6040).
+
 ## Testing
 To test (with JUnit) Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
 
