@@ -21,7 +21,7 @@ To debug Nuxeo, in bin/nuxeo.conf uncomment or adapt the following line :
 
 then restart the server, connect your debugging environment (ex. Eclipse > Debug configurations... > Remote Application) to said local port (here 8787), and start placing breakpoints.
 
-*WARNING* this does not work on Windows with Nuxeo 5.4.1 and possibly earlier, see "Application crashes after switching debug mode on (Windows)" [NXP-6040] (https://jira.nuxeo.com/browse/NXP-6040).
+**WARNING** this does not work on Windows with Nuxeo 5.4.1 and possibly earlier, see "Application crashes after switching debug mode on (Windows)" [NXP-6040] (https://jira.nuxeo.com/browse/NXP-6040).
 
 
 ## Testing
