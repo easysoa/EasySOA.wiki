@@ -41,4 +41,5 @@
 ## Developer wiki
 * [[Nuxeo Architectural Issues]]
 * [[EasySOA Light Architectural Issues]]
+* [[FraSCAti Architectural Issues]]
 * [[Used ports]]
