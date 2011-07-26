@@ -1,4 +1,4 @@
-Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue}(https://github.com/easysoa/easysoa-model-demo/issues).
+Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue](https://github.com/easysoa/easysoa-model-demo/issues).
 
 ### Discovery by browsing: suspends on "connecting...", or the services don't appear
 
