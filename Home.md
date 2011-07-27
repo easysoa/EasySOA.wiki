@@ -20,7 +20,7 @@
 * [[Current global architecture]]
 * Service Registry architecture
   * [[Model overview]]
-  * [[Notifications]]
+  * [[Discovery API]] [[Notifications]]
   * [[SCA Import]]
 * [[EasySOA Light]]
 * [[Discovery by Monitoring architecture]]
@@ -29,7 +29,7 @@
 
 * [[EasySOA repositories]]
 * [[Development Environment]] / [[Git Quickstart]]
-* [[Distributing EasySOA]] [[Releasing EasySOA]]
+* [[Releasing EasySOA]]
 * Developing specific EasySOA components
   * [[Developing on the Service Registry]]
   * [[Accessing the SOA model remotely]]
