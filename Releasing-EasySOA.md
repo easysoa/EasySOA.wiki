@@ -14,7 +14,7 @@ Please note that for now, it is only known to work on Linux, due to troubles ins
 
 You will need to clone several repositories in the same folder (including this one). At least three repositories are needed, according to [which version of the demo you want to build](EasySOA repositories).
 
-## Building/distributing EasySOA
+## Building the distribution / releasing EasySOA
    
 ### Build and run
 
@@ -27,7 +27,7 @@ To launch EasySOA, type these commands:
     cd easysoa
     ./run.sh
 
-### Build and distribute
+### Build and package release
 
 Modify the `build.yaml` file constants according to your config (especially the Nuxeo path, since Nuxeo is not included in our repositories). Then, run the following command, from the `easysoa-demo-dist` folder:
 
