@@ -29,7 +29,7 @@
 
 * [[EasySOA repositories]]
 * [[Development Environment]] / [[Git Quickstart]]
-* [[Releasing EasySOA]]
+* [[Distributing EasySOA]] [[Releasing EasySOA]]
 * Developing specific EasySOA components
   * [[Developing on the Service Registry]]
   * [[Accessing the SOA model remotely]]
