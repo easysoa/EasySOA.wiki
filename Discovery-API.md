@@ -1,6 +1,8 @@
-# Notification architecture
+# Discovery architecture
 
-In order to gather information on the SOA, EasySOA offers an API based on "notifications". Since the same document can get information from several sources (monitoring, SCA import, etc.), this service is a low-level way to deal with the model without being concerned about the whole document structure or having to know which metadata can be overridden.
+In order to gather information on the SOA, EasySOA offers an API allowing service discovery sources to tell the registry about services that it sees. Since the same document can get information from several sources (monitoring, SCA import, etc.), this service is a low-level way to deal with the model without being concerned about the whole document structure or having to know which metadata can be overridden.
+
+TODO refactor architecture and wiki by replacing "notification" by "discovery"
 
 ## Classes
 
