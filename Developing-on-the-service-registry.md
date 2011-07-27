@@ -39,3 +39,15 @@ Extend org.nuxeo.runtime.test.NXRuntimeTestCase, and use the deployBundle, deplo
 
 ### Full Nuxeo deployment
 Write tests that interact remotely with a manually deployed Nuxeo by extending [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java), or using other remote interaction alternatives as described above.
+
+
+## Developing a new feature
+
+### Overview
+Developing a new feature for the Service Registry implies one or more of :
+
+   * enriching the model
+   * displaying it in Nuxeo's JSF interface
+   * developing new services
+   * exposing them as REST using the Nuxeo Web Engine
+   * external development using them : 
