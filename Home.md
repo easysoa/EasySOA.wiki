@@ -12,8 +12,8 @@
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
 * Customize EasySOA
-  * Document types & properties: [[Model development reference]]
-  * Read & write SOA data: [[Accessing the SOA model remotely]]
+  * Add new properties or document types: [[Model development reference]]
+  * Get their data in & out of the registry: [[Accessing the SOA model remotely]]
 
 ## Discover the EasySOA architecture
 
