@@ -20,7 +20,7 @@
 * [[Current global architecture]]
 * Service Registry architecture
   * [[Model overview]]
-  * [[Discovery API]] [[Notifications]]
+  * [[Discovery API]]
   * [[SCA Import]]
 * [[EasySOA Light]]
 * [[Discovery by Monitoring architecture]]
