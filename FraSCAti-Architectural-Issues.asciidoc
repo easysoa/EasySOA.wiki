@@ -1,3 +1,5 @@
+## FraSCAti startup
+
 *Problem :* Instantiation of component fails. FraSCAti throws Factory Exception (Or a ProcessorException) and the deep cause is a ClassNotFoundException (eg : org.ow2.frascati.implementation.velocity.ImplementationVelocityFCscaPrimitiveFC43bfeb92).
 This is because the real time compiler (Eclipse JDTcore) is not enabled.
 
@@ -10,3 +12,7 @@ eg :
     <version>1.5-SNAPSHOT</version>
 </dependency>
 ```
+
+
+## [[FraSCAti in Nuxeo Alternatives]]
+See [[FraSCAti in Nuxeo Alternatives]].
