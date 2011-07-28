@@ -39,7 +39,9 @@
   * [[Nuxeo quick reference]]
 
 ## Developer wiki
+* [[Global Issues]]
 * [[Nuxeo Architectural Issues]]
 * [[EasySOA Light Architectural Issues]]
 * [[FraSCAti Architectural Issues]]
+  * [[Frascati in Nuxeo Alternatives]]
 * [[Used ports]]
