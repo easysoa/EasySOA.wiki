@@ -4,15 +4,23 @@ In order to make EasySOA work, some servers must be launched in a specific order
 
 ### Requirements
 * A way to launch all EasySOA servers in an automated way, handling dependencies between them.
-* Ideally, the solution should be technology-independent. Though currently, most dependencies affect FraSCAti components.
+* Ideally, the solution should be technology-independent ; though currently, most dependencies affect FraSCAti components. A way to manage dependencies between FraSCAti servers
 
 ### Possible solutions
 
-* S1: Using OSGi dependencies
+* S1: Group several FraSCAti composites into one
 
-TODO
+Could make things quite easily more simple between the numerous FraSCAti instances. Possible merges:
+- As part of EasySOA: Light services proxies + Esper together
+- As a whole demo: Travel demo + Backups + PAF (the latter currently doesn't use FraSCAti)
 
-* S2: HTTP polling
+* S2: Use OSGi dependencies
+
+If we could embed servers in OSGi bundles, and somehow end the OSGi activators when each server each launched, the dependency management included in OSGi could solve the problem.
+
+See also [[Frascati in Nuxeo Alternatives]].
+
+* S3: HTTP polling
 
 Since all servers have an HTTP endpoint, we could use polling to check if a service is launched. Already implemented on the discovery by browsing proxy/web page (show "Connecting..." until the service registry is launched).
 
