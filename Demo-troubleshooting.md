@@ -13,6 +13,10 @@ Here are the most frequent problems you can get while using the demo (remember t
 
 * As this is a demo, the EasySOA Light part is highly mocked and pre-generated. For now, only two services can be called through EasySOA Light.
 
+### Service registry: The dashboard values aren't up to date
+
+* Unfortunately, we met indeed some caching problems with the services dashboard. You can try restarting Nuxeo to refresh the cache.
+
 ### EasySOA Light: The Smart Travel service returns en "Error code 0"
 
 * Something has not been properly launched, probably because a server wasn't ready yet before to start the next one. Try to re-launch manually the `frascati/start-lightTravelProxy.sh` script.
