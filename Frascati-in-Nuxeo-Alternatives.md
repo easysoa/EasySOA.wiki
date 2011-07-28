@@ -19,7 +19,11 @@
 ## Evaluation :
 
 ### S1
-OSGi is not a miracle answer (since it's costlier, needs refactoring & good practices), Nuxeo is not yet really OSGi compliant. Underway at INRIA, for now though still uses a single shared classloader. So it's rather a long term solution.
+OSGi is not a miracle answer (since it's costlier, needs refactoring & good practices), Nuxeo is not yet really OSGi compliant.
+
+Underway at INRIA, for now though still uses a single shared classloader. A prototype of FraSCAti on OSGi is in the FraSCAti SVN in [/sandbox/cmunilla/frascati-osgi-services] (http://websvn.ow2.org/listing.php?repname=frascati&path=%2Fsandbox%2Fcmunilla%2Ffrascati-osgi-services%2F). Notably, a hardcoded manifest generator is at [FrascatiBundleGenerator.java] (http://websvn.ow2.org/filedetails.php?repname=frascati&path=%2Fsandbox%2Fcmunilla%2Ffrascati-osgi-services%2Ffrascati-osgi-service-frascati%2Fsrc%2Fmain%2Fjava%2Forg%2Fow2%2Ffrascati%2Fexamples%2Fosgi%2Fservice%2Ffrascati%2Fbundle%2FFrascatiBundleGenerator.java)
+
+So it's rather a long term solution.
 
 ### S2
 P1 : I guess yes ?, P2 : I guess no, P3 : yes
