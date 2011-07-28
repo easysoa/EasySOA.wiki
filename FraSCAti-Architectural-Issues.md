@@ -16,3 +16,21 @@ eg :
 
 ## [[FraSCAti in Nuxeo Alternatives]]
 See [[FraSCAti in Nuxeo Alternatives]].
+
+## SCA application isolation in FraSCAti
+
+FraSCAti allows to load each SCA application into a separate class loader.
+This is useful when SCA applications contain classes with same names.
+
+// Instantiate FraSCAti
+FraSCAti frascati = FraSCAti.newFraSCAti();
+// Get its composite manager.
+org.ow2.frascati.assembly.factory.api.CompositeManager compositeManager = frascati.getCompositeManager();
+
+URL urlToJarOfAnScaApplication = new URL("file://..../...jar");
+// Create a processing context with a new url class loader containing the jar
+ProcessingContext processingContext = compositeManager.newProcessingContext(urlToJarOfAnScaApplication);
+// Process the composite
+domain.processComposite(new QName("nameOfTheScaComposite"), processingContext);
+
+Warning: The JAR must not be in the classpath running FraSCAti, e.g., with Maven don't not declare a dependency to the jar.
