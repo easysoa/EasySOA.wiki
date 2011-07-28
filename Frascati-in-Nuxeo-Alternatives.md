@@ -12,7 +12,7 @@
 * S4. Use a single FraSCAti for all needs, and access it in e.g. REST.
 
 ## Concrete questions / problems to solve :
-   * P1 would that solve lilb conflict issues between Nuxeo & FraSCAti ?
+   * P1 would that solve lib conflict issues between Nuxeo & FraSCAti ? And how much conflicts is there ?
    * P2 And between various business developments ? (I guess always no unless using OSGi)
    * P3 would it be easy to add FraSCAti plugins as dependencies in it at will ?
 
@@ -29,3 +29,6 @@ P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own and maven pom
 
 ### S4
 P1 : yes, P2 : no, P3 : yes
+
+### TODO How much lib conflict between FraSCAti and Nuxeo ?
+TODO
