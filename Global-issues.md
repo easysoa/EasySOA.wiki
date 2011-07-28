@@ -4,7 +4,7 @@ In order to make EasySOA work, some servers must be launched in a specific order
 
 ### Requirements
 * A way to launch all EasySOA servers in an automated way, handling dependencies between them.
-* Ideally, the solution should be technology-independent. Since currently, most dependencies affect FraSCAti components, a way to manage dependencies between FraSCAti servers would do most of the job.
+* Ideally, the solution should be technology-independent. Since currently, most dependencies affect FraSCAti components, a way to manage dependencies between FraSCAti instances would do most of the job.
 
 ### Possible solutions
 
