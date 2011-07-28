@@ -22,6 +22,7 @@ See [[FraSCAti in Nuxeo Alternatives]].
 FraSCAti allows to load each SCA application into a separate class loader.
 This is useful when SCA applications contain classes with same names.
 
+```xml
 // Instantiate FraSCAti
 FraSCAti frascati = FraSCAti.newFraSCAti();
 // Get its composite manager.
@@ -32,5 +33,6 @@ URL urlToJarOfAnScaApplication = new URL("file://..../...jar");
 ProcessingContext processingContext = compositeManager.newProcessingContext(urlToJarOfAnScaApplication);
 // Process the composite
 domain.processComposite(new QName("nameOfTheScaComposite"), processingContext);
+```
 
 Warning: The JAR must not be in the classpath running FraSCAti, e.g., with Maven don't not declare a dependency to the jar.
