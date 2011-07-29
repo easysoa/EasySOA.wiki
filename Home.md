@@ -1,7 +1,8 @@
 [[logo.png|height=80px]]
 
 ## Use EasySOA
-* [[Using the EasySOA demo|Demo Doc]] / [[Demo troubleshooting]]
+* [[Using the EasySOA demo v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
+* [[Demo troubleshooting]]
 * Setting up specific EasySOA components only
   * [[Setting up the Service Registry]]
   * [[Setting up the Discovery by Browsing tool]]
