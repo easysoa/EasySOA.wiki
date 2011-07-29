@@ -13,7 +13,7 @@ Get the archive on [our website](http://www.easysoa.org), and unzip it. Then con
 
 * Using the start script `run.sh` or `run.bat` (which launches: webserver, web proxy ; Nuxeo, service proxy ; Pure Air Flowers demo web service)
 * The demo root is at http://127.0.0.1:8083 (the start script should open a web page, else go there)
-* The root page contains link to all applications. FYI, Nuxeo is at http://127.0.0.1:8080/nuxeo, the Discovery Client at http://127.0.0.1:8083/client, the Service Scaffolder at http://127.0.0.1:8080/easysoa/light.html
+* The root page contains link to all applications. FYI, Nuxeo is at http://127.0.0.1:8080/nuxeo, the Discovery Client at http://127.0.0.1:8083/easysoa/core/index.html, the Service Scaffolder at http://127.0.0.1:8083/easysoa/light/index.html
 
 Note: During your first launch, you might need to configure Nuxeo using the online wizard. When you're asked, select "embedded database".
 
