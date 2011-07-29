@@ -1,9 +1,6 @@
 ## Prerequisites
 
-Install prerequisites for running the demo (for contributing, see [[Development-Environment]]):
-
-* **Java JDK 6**
-* **node.js** _(Use version 0.4.5 or upper, it's recommended to get it by downloading the archive on the website: [[http://nodejs.org/]])_
+The only prerequisite for running the demo (for contributing, see [[Development-Environment]]) is **Java JDK 6** (use the one from Sun).
 
 Get the archive on [our website](http://www.easysoa.org), and unzip it. Then configure the browser to use the web proxy as proxy:
 
