@@ -52,20 +52,3 @@ Here are the most frequent problems you can get while using the demo (remember t
 ### EasySOA Light: The Smart Travel service returns en "Error code 0"
 
 * Something has not been properly launched, probably because a server wasn't ready yet before to start the next one. Try to re-launch manually the `frascati/start-lightTravelProxy.sh` script.
-
-### Discovery by browsing / web server: fails to launch because of a node.js error
-
-If DNS error (in npm, proxy...) such as
-
-    Error: ECONNREFUSED, Could not contact DNS servers
-        at IOWatcher.callback (dns.js:74:15)
-
-solution :
-
-* offline, use 127.0.0.1 rather than localhost
-* and online, add (google) nameservers in /etc/resolv.conf :
-
-    nameserver 8.8.8.8  
-    nameserver 8.8.4.4
-
-* see also https://github.com/isaacs/npm/issues/79 https://github.com/joyent/node/wiki/Building-node.js-on-Cygwin-%28Windows%29
