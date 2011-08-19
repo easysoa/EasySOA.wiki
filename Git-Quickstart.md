@@ -39,7 +39,7 @@ when updating, first fetch and merge from the upstream remote :
     git fetch upstream
     git merge upstream/master  
 
-to ask for contributing your commits to the upstream, do a Pull Request on them  
+to ask for contributing your commits to the upstream, do a Pull Request on them.
 
 ### moving a repo
 from your account to the easysoa organization : clone --bare, then push --mirror (see http://help.github.com/moving-a-repo/ )
@@ -50,7 +50,7 @@ existing clones can be pointed to the new repo using :
 
 ### merging differents repo with history
 
-Go in the project where you want to merge another project. Then execute the following commands (<projectName> is the name of the project to merge):
+Go in the project where you want to merge another project. Then execute the following commands (`<projectName>` is the name of the project to merge):
 
     git remote add -f <projectName> <projectUrl>
     git merge -s ours <projectName>/master
