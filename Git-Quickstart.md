@@ -47,6 +47,16 @@ from your account to the easysoa organization : clone --bare, then push --mirror
 existing clones can be pointed to the new repo using :  
 
     git remote set-url <name> <url>  
+
+### merging differents repo with history
+
+Go in the project where you want to merge another project. Then execute the following commands (<projectName> is the name of the project to merge):
+
+    git remote add -f <projectName> <projectUrl>
+    git merge -s ours <projectName>/master
+    git read-tree --prefix=<projectName>/ -u <projectName>/master
+    git commit
+    git push origin
   
 ## Solving merge conflicts
 A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
