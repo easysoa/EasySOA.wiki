@@ -48,7 +48,7 @@ existing clones can be pointed to the new repo using :
 
     git remote set-url <name> <url>  
   
-### Solving merge conflicts
+### solving merge conflicts
 A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
 
 * if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html)
