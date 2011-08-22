@@ -47,13 +47,6 @@ from your account to the easysoa organization : clone --bare, then push --mirror
 existing clones can be pointed to the new repo using :  
 
     git remote set-url <name> <url>  
-  
-### solving merge conflicts
-A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
-
-* if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html)
-* if you've committed but not yet pushed, delete your last commit(s): [reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
-* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
 
 ### merging differents repo with history
 
@@ -64,6 +57,29 @@ Go in the project where you want to merge another project. Then execute the foll
     git read-tree --prefix=<projectName>/ -u <projectName>/master
     git commit
     git push origin
+
+
+## Best practices
+DISCLAIMER
+
+### solving merge conflicts
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
+
+* if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html)
+* if you've committed but not yet pushed, delete your last commit(s): [reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
+* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
+
+### Simpler updates
+To not always having to specify your preferred branch, add in your .git/config
+
+    [branch "master"]
+        remote = origin
+        merge =refs/heads/master
+
+and you'll be able to update and push merely by :
+
+    git pull
+    git push
 
 
 ## FAQ  
