@@ -60,7 +60,7 @@ Go in the project where you want to merge another project. Then execute the foll
 
 
 ## Best practices
-DISCLAIMER
+*DISCLAIMER* these are not official git best practices by any means, only what I use and deem useful in the EasySOA project.
 
 ### solving merge conflicts
 A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
