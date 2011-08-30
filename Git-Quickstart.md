@@ -19,28 +19,46 @@
     git push origin  
   
   
-## More  
-  
-### getting your existing repo :  
-clone it by  
-
-    git clone git@github.com:easysoa/easysoa-myrepo.git  
+## More   
   
 ### forking someone else's repo  
 (only do that if you don't have the rights on said repo)
 
-first [fork it as your own on github](http://help.github.com/fork-a-repo/)
+First [fork it as your own on github](http://help.github.com/fork-a-repo/), then get your forked one, and finally add the upstream remote :  
 
-then get yours, and finally add the upstream remote :  
+    git remote add upstream git@github.com:someoneelse/hisrepo.git  
 
-    git remote add upstream git@github.com:someoneelse/easysoa-myrepo.git  
-
-when updating, first fetch and merge from the upstream remote :  
+When updating, first fetch and merge from the upstream remote :  
 
     git fetch upstream
     git merge upstream/master  
 
 to ask for contributing your commits to the upstream, do a [Pull Request](http://help.github.com/send-pull-requests/) on them.
+  
+### simpler updates
+    git pull
+    git push
+
+Pulling is the same as doing a fetch & merge. For this to work, your preferred branch must be known, either by creating the repo using clone instead of git & remote add
+
+    git clone git@github.com:easysoa/easysoa-myrepo.git 
+
+or by adding in your .git/config
+
+    [branch "master"]
+        remote = origin
+        merge = refs/heads/master
+
+
+### solving merge conflicts
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
+
+* if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html)
+* if you've committed but not yet pushed, delete your last commit(s): [reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
+* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
+
+
+## Repo refactoring
 
 ### moving a repo
 from your account to the easysoa organization : clone --bare, then push --mirror (see http://help.github.com/moving-a-repo/ )
@@ -62,25 +80,6 @@ Go in the project where you want to merge another project. Then execute the foll
 
 ## Best practices
 *DISCLAIMER* these are not official git best practices by any means, only what I use and deem useful in the EasySOA project.
-
-### solving merge conflicts
-A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
-
-* if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html)
-* if you've committed but not yet pushed, delete your last commit(s): [reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
-* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/)
-
-### Simpler updates
-To not always having to specify your preferred branch, add in your .git/config
-
-    [branch "master"]
-        remote = origin
-        merge =refs/heads/master
-
-and you'll be able to update and push merely by :
-
-    git pull
-    git push
 
 
 ## FAQ  
