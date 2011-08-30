@@ -1,19 +1,19 @@
   
 ## Basics   
   
-### creating a new repo :  
-Create easysoa-myrepo in github in the easysoa organization, then  
-
+### getting a repo :  
     mkdir easysoa-myrepo  
     cd easysoa-myrepo  
     git init  
-    git remote add origin git@github.com:easysoa/easysoa-myrepo.git  
+    git remote add origin git@github.com:easysoa/easysoa-myrepo.git 
   
+(if it doesn't exist yet, first create asysoa-myrepo in github in the [easysoa organization](http://github.com/easysoa))
+
 ### update and commit :  
     git fetch origin  
     git merge origin/master  
     # check whether there is any merge work left to do :  
-    git status .  
+    git status  
     # commit all (for finer control, use add / remove) and enter a commit message :  
     git commit -a  
     git push origin  
@@ -27,11 +27,12 @@ clone it by
     git clone git@github.com:easysoa/easysoa-myrepo.git  
   
 ### forking someone else's repo  
-at the beginning, fork it as your own on github (see http://help.github.com/fork-a-repo/  )
+(only do that if you don't have the rights on said repo)
 
-then clone yours and add the upstream remote :  
+first [fork it as your own on github](http://help.github.com/fork-a-repo/)
 
-    git clone git@github.com:easysoa/easysoa-myrepo.git  
+then get yours, and finally add the upstream remote :  
+
     git remote add upstream git@github.com:someoneelse/easysoa-myrepo.git  
 
 when updating, first fetch and merge from the upstream remote :  
@@ -39,7 +40,7 @@ when updating, first fetch and merge from the upstream remote :
     git fetch upstream
     git merge upstream/master  
 
-to ask for contributing your commits to the upstream, do a Pull Request on them.
+to ask for contributing your commits to the upstream, do a [Pull Request](http://help.github.com/send-pull-requests/) on them.
 
 ### moving a repo
 from your account to the easysoa organization : clone --bare, then push --mirror (see http://help.github.com/moving-a-repo/ )
@@ -84,4 +85,6 @@ and you'll be able to update and push merely by :
 
 ## FAQ  
    * when working less often than others, keep the commit history simple and without big merges for small commits, using one of the merge alternatives described above, or [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) to create one big plain commit instead of merging your branch
+   * how to mirror a repo : git clone --mirror git@github.com:easysoa/EasySOA.git
+ and how to keep it up to date : git fetch -q --all (thanks [redmine](http://www.redmine.org/projects/redmine/wiki/HowTo_keep_in_sync_your_git_repository_for_redmine)
    * git can't work because of an index-lock file in .git/ : with EGit doesn't work, with shell just remove it  
