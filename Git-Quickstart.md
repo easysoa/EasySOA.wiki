@@ -67,7 +67,7 @@ existing clones can be pointed to the new repo using :
 
     git remote set-url <name> <url>  
 
-### merging differents repo with history
+### merging different repos with history
 
 Go in the project where you want to merge another project. Then execute the following commands (`<projectName>` is the name of the project to merge):
 
@@ -76,10 +76,6 @@ Go in the project where you want to merge another project. Then execute the foll
     git read-tree --prefix=<projectName>/ -u <projectName>/master
     git commit
     git push origin
-
-
-## Best practices
-*DISCLAIMER* these are not official git best practices by any means, only what I use and deem useful in the EasySOA project.
 
 
 ## FAQ  
