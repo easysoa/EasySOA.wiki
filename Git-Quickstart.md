@@ -24,11 +24,11 @@
 ### forking someone else's repo  
 (only do that if you don't have the rights on said repo)
 
-First [fork it as your own on github](http://help.github.com/fork-a-repo/), then get your forked one, and finally add the upstream remote :  
+first [fork it as your own on github](http://help.github.com/fork-a-repo/), then get your forked one, and finally add the upstream remote :  
 
     git remote add upstream git@github.com:someoneelse/hisrepo.git  
 
-When updating, first fetch and merge from the upstream remote :  
+when updating, first fetch and merge from the upstream remote :  
 
     git fetch upstream
     git merge upstream/master  
