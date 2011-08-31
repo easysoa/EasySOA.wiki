@@ -7,7 +7,7 @@
     git init  
     git remote add origin git@github.com:easysoa/easysoa-myrepo.git 
   
-(if it doesn't exist yet, first create asysoa-myrepo in github in the [easysoa organization](http://github.com/easysoa))
+(if it doesn't exist yet, first create easysoa-myrepo in github in the [easysoa organization](http://github.com/easysoa))
 
 ### update and commit :  
     git fetch origin  
