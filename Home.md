@@ -15,7 +15,7 @@
   * Add new properties or document types: [[Model development reference]]
   * Get their data in & out of the registry: [[Accessing the SOA model remotely]]
 
-## Discover the EasySOA architecture
+## Learn about the EasySOA architecture
 
 * [[Current global architecture]]
 * Service Registry architecture
