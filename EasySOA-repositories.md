@@ -1,4 +1,4 @@
-**UPDATE everything is now in the [EasySOA](http://www.github.com/easysoa/EasySOA) repository, what follows is OBSOLETE**
+**UPDATE everything is now in the [EasySOA](http://www.github.com/easysoa/EasySOA) repository (save for [issues](https://github.com/easysoa-model-demo/issues)), what follows is OBSOLETE**
 
 
 Depending on what you need, you will have to clone one or more of these repositories. It is highly recommended to clone them in the same folder, since the Buildr [[packaging|Distributing EasySOA]] script needs so.
