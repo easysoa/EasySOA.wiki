@@ -31,11 +31,13 @@ A test class is avalaible : FormGeneratoTest.java. This test is fully automated,
 The proxy has been successfully tested with pure air flowers and smart travel samples.
 
 **How to use :**
-	* Start the light in FraSCAti with the composite : scaffoldingProxy.composite
+
+- Start the light in FraSCAti with the composite : scaffoldingProxy.composite
 
 To generate a WSDL form :
-	*Go to 'http://localhost:8090/scaffoldingProxy/?wsdlUrl=wsdlFile' where wsdlFile is the address of the WSDL to transform in a HTML Form. For instance : "http://localhost:8090/scaffoldingProxy/?wsdlUrl=http://localhost:8086/soapServiceMock?wsdl".
-	* When the HTML Form is displayed, fill the input fields with some values and click on the "send" button. The SOAP service is requested and the response is displayed in the output field.
+
+- Go to 'http://localhost:8090/scaffoldingProxy/?wsdlUrl=wsdlFile' where wsdlFile is the address of the WSDL to transform in a HTML Form. For instance : "http://localhost:8090/scaffoldingProxy/?wsdlUrl=http://localhost:8086/soapServiceMock?wsdl".
+- When the HTML Form is displayed, fill the input fields with some values and click on the "send" button. The SOAP service is requested and the response is displayed in the output field.
 
 **New features :**
 
