@@ -14,13 +14,15 @@ The REST/SOAP proxy receive a REST request containing the parameters to map in t
 
 The two components of the light proxy works with FraSCAti.
 
-For HTML Form generator
+For HTML Form generator :
+
 	* Use of XSLT : At the moment the HTML form is generated with an XSLT transformation. It is working for simple WSDL definition with messages containing only primitive types. For more complex data structures contained int the WSDL, a best solution will be to use an other technology as templating engine (Velocity).
 	* Complex data structures and HTML Form : Not working at the moment. The form can only contains simple primitives types for input and outpu fields. We have to find a way to display complex dtat structures.
 	* Embeded javascript : Javascript code is embeded directly in the form for sending request and receiving and displaying the response.
 	* Velocity is used to make the link between the REST request to get the form and the XSLT transformation method.
 
-For Rest/SOAP proxy
+For Rest/SOAP proxy :
+
 	* Use of SOAPUI : SOAPI=UI is used in the proxy to easily generate the SOAP request and to establish the dialog with the targeted web service. unfortunately, there is no mecanism in SOAPUI to map easilly form parameters in the SOAP request. We have to use standard java string manipulation methods.
 
 **Tests :**
