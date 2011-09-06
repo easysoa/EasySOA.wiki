@@ -57,7 +57,7 @@ Several tests are available :
 	* full mocked tests that works in complete autonomy.
 	* Partially mocked tests who requires an external Nuxeo system.
 
-Fully mocked tests are automatically executed each time the command mvn install is executed. Partially mocked tests are executed when the following maven profile is executed : integration-tests
+Fully mocked tests are automatically executed each time the command mvn install is executed. Partially mocked tests are executed when the following maven profile is executed : 'integration-tests'.
 
 **New features :**
 
