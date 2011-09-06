@@ -5,10 +5,10 @@ Instructions to setup these applications (including Git) are detailed on [this p
 * Sun's 1.6 Java JDK
 * Maven 2
 * [Buildr][1]
-* [Nuxeo DM][4] 5.4.1 (with Derby as a database, which is usually set by default)
+* [Nuxeo DM][4] 5.4.2 (with Derby as a database, which is set by default)
 * [node.js](http://nodejs.org/)
 
-Please note that for now, it is only known to work on Linux, due to troubles installing Buildr on Windows.
+Please note that for now, it is only known to work on Linux, mainly because of troubles installing Buildr on Windows.
 
 ## Set up
 
@@ -18,7 +18,7 @@ You will need to clone several repositories in the same folder (including this o
    
 ### Build and run
 
-Modify the `build.yaml` file constants according to your config, then run the following command, from the `easysoa-demo-dist` folder:
+Copy the `build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-demo-dist` folder:
 
     buildr buildall packageall
     
@@ -39,19 +39,28 @@ Modify the `build.yaml` file constants according to your config (especially the 
 
 * `buildr buildall` builds all needed projects
 * `buildr packageall` creates an EasySOA folder including all components
-* `buildr tgz` creates a tar.gz from the EasySOA package
+* `buildr tgz` creates a zip from the EasySOA package
 
 ### Specific tasks
 
-* `buildr nx_mvn` builds all Nuxeo bundles
-* `buildr nx_dist` deploys Nuxeo bundles to the Nuxeo plugins folder
-* `buildr nx_clean` cleans all Nuxeo bundles
-* `buildr paf_mvn` builds PAF CXF server and service proxy
-* `buildr esper` builds the event processor based on Esper
-* `buildr trip` builds the "Trip" demo SOA
+This help is available from the command line, by typing `buildr help`.
+
+    buildall                       # Builds all needed projects
+    nx_clean                       # Cleans all registry components
+    nx_dist                        # Deploys registry components
+    nx_mvn                         # Builds registry components using Maven
+    package                        # Create packages
+    packageall                     # Creates the EasySOA package
+    paf                            # Builds PAF CXF server
+    proxy                          # Builds the Esper & Light proxies
+    release                        # Make a release
+    test                           # Run all tests
+    test:failed                    # Run failed tests
+    tgz                            # Creates the EasySOA package
+    travel                         # Builds the Smart Travel demo and its backup services
 
 [1]: http://buildr.apache.org/
 [2]: https://github.com/easysoa/easysoa-model-demo
 [3]: https://github.com/easysoa/easysoa-demo-pureAirFlowers-proxy
-[4]: http://www.nuxeo.com/en/products/document-management
+[4]: http://www.nuxeo.com/fr/telechargements/telechargez-dm-formulaire/download-zip
 [5]: http://nodejs.org/
