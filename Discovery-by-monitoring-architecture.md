@@ -50,7 +50,7 @@ Event agregator. His role is to regroup and aggregate message events to limit th
 
 Charged to build API's and services registration requests but also to build requests to get registry content.
 
-*Tests :*
+**Tests :**
 
 Several tests are available :
 
