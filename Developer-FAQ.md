@@ -3,12 +3,21 @@
 #### How can I reset all Nuxeo data?
 Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nuxeo is filed under the `serviceregistry` folder).
 
-#### Get all sources
-mvn dependency:sources
-
 #### FraSCAti doesn't work
 * build problem : full build requires frascati dependencies download -> can't change that
 * release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
+
+
+## Maven FAQ
+
+#### Get all sources
+mvn dependency:sources
+
+#### Launch a single test
+mvn -Dtest=*MyClassName install
+
+#### Fork tests
+In the surefire plugin conf, set forkMode to "always". To debug forked tests, add -Dmaven.surefire.TODO
 
 #### Maven doesn't work (FraSCAti, Nuxeo)
  * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
@@ -18,7 +27,6 @@ mvn dependency:sources
 That's because Nuxeo uses plugins and others that seem not compatible with the latest versions of m2e (0.3.X, 1.X). To solve it, you juste have to import our hacked plugins/nuxeo-ecm project in your Eclipse workspace, and if necessary click on "Maven > Update project configuration". Alternatively you can revert to an older version of m2e by adding this repository to the Eclipse sites: http://m2eclipse.sonatype.org/sites/m2e (The 0.2.1 version should fit).
 
 These hacks won't be necessary anymore when EasySOA there will be a compatible version of Nuxeo.
-
 
 
 ## Nuxeo JSF FAQ
