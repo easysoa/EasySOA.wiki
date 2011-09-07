@@ -1,5 +1,9 @@
 ## List of currently used ports
 
+See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easysoa-common/src/main/java/org/easysoa/EasySOAConstants.java)
+
+(if required update the following accordingly)
+
 * **7001**: Light proxy (for Pure Air Flowers)
 * **7002**: Light proxy (for Travel demo)
 * **8080**: Nuxeo
