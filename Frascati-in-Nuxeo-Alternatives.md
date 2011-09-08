@@ -31,8 +31,16 @@ P1 : I guess yes ?, P2 : I guess no, P3 : yes
 ### S3
 P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own and maven pom to be adapted with the right exlusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled)
 
+Conflicts encountered between FraSCAti and Nuxeo up to now :
+
+* TODO...
+
+Other (non FraSCAti related) conflicts in Nuxeo :
+
+* when using Jersey as client library with FraSCAti tests in the httpmonitoring proxy, trying to put Nuxeo in (embedded) would make its use as client fail because of API differences (Nuxeo version is quite older)
+
 ### S4
 P1 : yes, P2 : no, P3 : yes
 
 ### TODO How much lib conflict between FraSCAti and Nuxeo ?
-TODO
+TODO MDU shell script
