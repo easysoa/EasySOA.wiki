@@ -42,7 +42,11 @@ Currently, it allows to create Service, API or AppliImpl objects. We provide [a 
 This API is under development, so it may change in the future, and will address a growing list of needs.
 
 ### the Nuxeo Content Automation REST API
-If your needs go beyond the current EasySOA REST API perimeter (ex. queries), Nuxeo provides a comprehensive Java client, we provide [a helper : AutomationHelper] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
+If your needs go beyond the current EasySOA REST API perimeter (ex. queries),
+
+* Nuxeo provides a comprehensive Java client, on top of which we provide [a helper : AutomationHelper] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
+* Nuxeo also provides a [python client library](http://doc.nuxeo.com/display/NXDOC/REST+API) - [samples](http://blogs.nuxeo.com/fermigier/2010/08/a-sample-python-library-for-the-nuxeo-content-automation-jsonrpc-api.html)
+* We also provide a few [node.js](http://nodejs.org) [samples](https://github.com/easysoa/easysoa-incubation-node/tree/master/nuxeo)
 
 ### the CMIS REST API
 This is a generic document-oriented API standard.
