@@ -2,6 +2,7 @@
 
 ## Use EasySOA
 * [[Using the EasySOA demo v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
+- tst
 * Setting up specific EasySOA components only
   * [[Setting up the Service Registry]]
   * [[Setting up the Discovery by Browsing tool]]
