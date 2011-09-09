@@ -20,4 +20,4 @@ All of that is done on top of the Nuxeo-builtin Java Import / Export API, availa
 To use it, call IODocumentManagerImpl.exportDocuments() by providing it with docRefs (gotten from a query...) or a customDocReader for finer handling. It will in turn create a DocumentTreeReader, a NuxeoArchiveWriter and a Pipe to pipe them both.
 
 ### Remotely
-Using either Content Automation API, CMIS API (see [Accessing the soa model remotely][Accessing-the-soa-model-remotely]).
+Using either Content Automation API, CMIS API (see [Accessing the soa model remotely](Accessing-the-soa-model-remotely)).
