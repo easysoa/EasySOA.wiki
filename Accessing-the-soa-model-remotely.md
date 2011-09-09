@@ -18,7 +18,7 @@ Nuxeo has a standard REST API that easily allows extensive use of its features, 
 
     http://localhost:8080/nuxeo/site/automation
 
-## CMIS API
+### CMIS API
 Nuxeo implements the CMIS API, which is a standard in the content management solution industry to foster interoperability between applications. It roughly involves ATOM PUB-like XML and POSTs. It may be a good choice if you're using a CMIS-compatible client such as Drupal and want to browse EasySOA content (and further document mashupping) from there.
 
 
