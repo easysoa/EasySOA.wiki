@@ -7,16 +7,16 @@
   * [[Setting up the Discovery by Browsing tool]]
 * Using specific EasySOA components
   * [[The Service Registry]]
-      * [[Importing an SCA model]]
-    * [[Services Dashboard]]
+     * [[Importing an SCA model]]
+     * [[Services Dashboard]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
 * Customize EasySOA
   * Add new properties or document types
      * [[Model development reference]]
   * Get their data in & out of the registry
-    - [[Bulk export]]
-    * [[Accessing the SOA model remotely]]
+     * [[Bulk export]]
+     * [[Accessing the SOA model remotely]]
 
 ## Learn about the EasySOA architecture
 
