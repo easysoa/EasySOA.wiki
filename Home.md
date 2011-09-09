@@ -2,21 +2,20 @@
 
 ## Use EasySOA
 * [[Using the EasySOA demo v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
-- tst
 * Setting up specific EasySOA components only
   * [[Setting up the Service Registry]]
   * [[Setting up the Discovery by Browsing tool]]
 * Using specific EasySOA components
   * [[The Service Registry]]
-    * [[Importing an SCA model]]
+      * [[Importing an SCA model]]
     * [[Services Dashboard]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
 * Customize EasySOA
   * Add new properties or document types
-    * [[Model development reference]]
+     * [[Model development reference]]
   * Get their data in & out of the registry
-    * [[Bulk export]]
+    - [[Bulk export]]
     * [[Accessing the SOA model remotely]]
 
 ## Learn about the EasySOA architecture
