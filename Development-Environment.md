@@ -103,9 +103,10 @@ more at http://buildr.apache.org/installing.html
 
 Get Eclipse for Java, Classic or EE (at least check you have the XML editors) and the plugins for :
 
-* Maven. To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
-* EGit : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
-* SVN (to work with the development version of Frascati)
+* **Maven**. To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
+* **EGit** : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
+* **SVN** (to work with the development version of Frascati)
+* **Node** _(Optional)_ : The "Chrome Developer Tools" provides useful debugging features for Node. A full setup tutorial is available [on the node wiki](https://github.com/joyent/node/wiki/using-eclipse-as-node-applications-debugger).
 
 #### Others
 
