@@ -11,6 +11,7 @@
      * [[Services Dashboard]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
+  * [[Service Scaffolder]]
 * Customize EasySOA
   * Add new properties or document types
      * [[Model development reference]]
