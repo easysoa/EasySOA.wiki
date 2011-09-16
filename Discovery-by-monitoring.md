@@ -1,6 +1,6 @@
 ## Goal
 
-The goal of discovery by monitoring is to detect services by monitoring service calls and exchanges between applications, and register them in the Nuxeo-based service registry, where it will be displayed with the corresponding "network" icon lighted up.
+The goal of discovery by monitoring is to detect services by monitoring service calls and exchanges between applications, and register them in the Nuxeo-based service registry, where it will be displayed with the corresponding "network" icon lighted up :
 
 [[easysoa_correlation_archi_monit.png]]
 
