@@ -9,9 +9,11 @@ From there, you'll have to specify:
 
 When the file will be submitted, the .composite XML will be parsed to extract relevant services and add them to the Nuxeo repository:
 
-[[scaimport2.png|height=493px]]
+[[scaimport2old.png|height=300px]]
 
-It will also import service references - that is, external services that are required for the described architecture to work - and resolve those pointing at known internal services.
+It will also import service references - that is, external services that are required for the described architecture to work - and resolve those pointing at known internal services :
+
+[[scaimport2.png|height=400px]]
 
 **Limitations**: For now, the import is quite basic, since for instance it assumes all services come from the same application. It will also only import services exposed through REST or WS bindings.
 
