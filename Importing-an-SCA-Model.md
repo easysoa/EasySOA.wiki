@@ -4,12 +4,14 @@ From any page in Nuxeo, you can access the SCA import through a link in the top 
 
 From there, you'll have to specify:
 
-* The `.composite` file to import (for exemple, you can try to import [[this exemple .composite|https://github.com/easysoa/easysoa-model-demo/blob/v2model/exemples/RestSoapProxy.composite]])
+* The `.composite` file describing the architecture to import (for exemple, you can try to import [[this exemple .composite|https://github.com/easysoa/easysoa-model-demo/blob/v2model/exemples/RestSoapProxy.composite]])
 * The application where the data will be imported.
 
-When the file will be submitted, the .composite XML will be parsed to extract relevant services, and add them to the Nuxeo repository:
+When the file will be submitted, the .composite XML will be parsed to extract relevant services and add them to the Nuxeo repository:
 
 [[scaimport2.png|height=300px]]
+
+It will also import service references - that is, external services that are required for the described architecture to work - and resolve those pointing at known internal services.
 
 **Limitations**: For now, the import is quite basic, since for instance it assumes all services come from the same application. It will also only import services exposed through REST or WS bindings.
 
