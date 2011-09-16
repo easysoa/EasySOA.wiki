@@ -6,6 +6,8 @@ The registry is based on three document types:
 
 The registry arborescence is made to reflect the different aggregations : Applications contain APIs, and APIs contain either Services or other, lower level APIs.
 
+[[BrowsingAPI.png]]
+
 You can navigate through the documents using differents navigations trees (see the tabs on the left). They represent the idea of showing the model from different points of view to different user profiles:
 
  * *Navigation by Application*: For the business users
