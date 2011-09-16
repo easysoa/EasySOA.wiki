@@ -10,6 +10,12 @@ The registry arborescence is made to reflect the different aggregations : Applic
 
 You can navigate through the documents using differents navigations trees (see the tabs on the left). They represent the idea of showing the model from different points of view to different user profiles:
 
- * *Navigation by Application*: For the business users
+ * *Navigation by Application*, For the business users :
+
+[[easysoa_tree_app.png]]
+
  * *Navigation by Server*: For the administrators
+
+[[easysoa_tree_server.png]]
+
  * *Navigation by Service*: For the architects
