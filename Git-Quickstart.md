@@ -53,8 +53,8 @@ or by adding in your .git/config
 ### solving merge conflicts
 A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
 
-* if you've not yet committed, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
-* if you've committed but not yet pushed, delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --hard HEAD~1`
+* if you've not committed yet, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
+* if you've committed but not pushed yet, delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`
 * if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
 
 
