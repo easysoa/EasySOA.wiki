@@ -4,5 +4,18 @@
 
 **Possible solutions:** TODO
 
+**HTML Form generator:** FIrst solution was to use a XSLT file to transform a WSDl file in an HTML Form. This solution works but has some disadvantages. For instance, it is not possible to work with templates.
+
+An other solution is to use Java api's to parse a WSDl file coupled with one (or severeval) velocity template(s).
+
+Here is a list of WSDL parser :
+
+- EasyWSDl : There is 2 versions. Version 2.x developped in the OW2 consortium and version 3.x developped by petal team. Version 2 can work with WSDl 1.1 and 2.0. Version 3 can only work with WSDL 1.1 for the moment. It will be able to work with WSDL 2.0 but when ?
+- Apache Woden : Only works with WSDL 2.0, a compatibility with WSDL 1.1 will be implemented but when ? A solution will be to transform a WSDL 1.1 in WSDl 2.0 with an XSLT file found (http://www.w3.org/2006/02/wsdl11to20.xsl) before to work with Woden.
+- WSDl4j : An old
+- Membrane SOA Model : 
+- Oracle WSDl parser : Oracle product only available with JDevelopper ...
+
+
 
 ...
