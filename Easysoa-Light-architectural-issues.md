@@ -20,16 +20,21 @@ Here is a list of WSDL parsers & models :
 
 - Oracle WSDl parser : Oracle product only available with JDevelopper ...
 
+Other alternatives :
+
 - custom object model ex. built using XMLBeans or JiBX...
+
+- how do service stacks do ? They use one of those solutions : CXF only supports 1.1, Petals also lately (EasyWSDL 3 on custom XML model easybox) but before used EasyWSDL 2 supporting both
+
+- in the spirit of the ProxyFactory proxy SOAP to REST, then scaffold REST (rather than SOAP using WSDL) :
+   - using JAXWS - JAXRS equivalence : is done easiest using CXF (HOWEVER FraSCAti doesn't support it yet ,but probably not hard). CXF exposes a WADL (rather than WSDL), which is a bit new and not widely used / supported, and doesn't bring anything else beyond what WSDL does, so rather use SOAP/WSDL.
+   - using custom REST schema : ex. SPORE specification using RX schema. A bit too specific to SPORE i.e. REST client generation using dynamic techniques (so doesn't address SOAP to REST proxy, nor static languages).
 
 Here are interesting criteria for our use case (for now, scaffolder, maybe others later) :
 
 - links service to binding, binding to portType, & vice versa
-
 - links messages to types
-
 - handles anonymous (vs declared) types, external (i.e. XSD import, vs embedded) types, possibly additional type helpers
-
 - also : supports several WSDL version (but moot point, see above), 
 
 To test coverage, of WSDL support, we manage a set of WSDLs that is representative of all above cases, and enrich it when encountering a new one, as well as a companion test framework. For now it is in easysoa-proxy's scaffoldingProxy project.
