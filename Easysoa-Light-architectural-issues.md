@@ -35,12 +35,13 @@ Here are interesting criteria for our use case (for now, scaffolder, maybe other
 - links service to binding, binding to portType, & vice versa
 - links messages to types
 - handles anonymous (vs declared) types, external (i.e. XSD import, vs embedded) types, possibly additional type helpers
-- also : supports several WSDL version (but moot point, see above), 
+- also : supports several WSDL version (but moot point, see above)
 
 To test coverage, of WSDL support, we manage a set of WSDLs that is representative of all above cases, and enrich it when encountering a new one, as well as a companion test framework. For now it is in easysoa-proxy's scaffoldingProxy project.
 
 TODO
 
 - evaluate the most promising solutions. Once done, **try** to put them under a unified interface, possibly also the XSLT solution.
+- integrate it in the release & Light
 
 ...
