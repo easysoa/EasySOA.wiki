@@ -1,4 +1,4 @@
-### How do we store the services definitions for REST/Light services?
+## How do we store the services definitions for REST/Light services?
 
 **Problem:** The first EasySOA Light demo embeds a solution to build an interface to use SOAP services, by applying an XSL transformation to the WSDL. How can we deal with REST services, where the service definition is often not formatted? What about the EasySOA Light services, that have been created by scripting, or even with point and click UI?
 
@@ -8,7 +8,7 @@
 
 An other solution is to use Java api's to parse a WSDl file coupled with one (or severeval) velocity template(s).
 
-Here is a list of WSDL parser :
+Here is a list of WSDL parsers & models :
 
 - EasyWSDl : There is 2 versions. Version 2.x developped in the OW2 consortium and version 3.x developped by petal team. Version 2 can work with WSDl 1.1 and 2.0. Version 3 can only work with WSDL 1.1 for the moment. It will be able to work with WSDL 2.0 but when ? Big changes between V2.x and V3.x in the package name, some classes have been removed.
 
@@ -20,6 +20,22 @@ Here is a list of WSDL parser :
 
 - Oracle WSDl parser : Oracle product only available with JDevelopper ...
 
+- custom object model ex. built using XMLBeans or JiBX...
 
+Here are interesting criteria for our use case (for now, scaffolder, maybe others later) :
+
+- links service to binding, binding to portType, & vice versa
+
+- links messages to types
+
+- handles anonymous (vs declared) types, external (i.e. XSD import, vs embedded) types, possibly additional type helpers
+
+- also : supports several WSDL version (but moot point, see above), 
+
+To test coverage, of WSDL support, we manage a set of WSDLs that is representative of all above cases, and enrich it when encountering a new one, as well as a companion test framework. For now it is in easysoa-proxy's scaffoldingProxy project.
+
+TODO
+
+- evaluate the most promising solutions. Once done, **try** to put them under a unified interface, possibly also the XSLT solution.
 
 ...
