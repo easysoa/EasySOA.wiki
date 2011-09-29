@@ -22,7 +22,7 @@ Contains a basic service mounted on an [Apache CXF](http://cxf.apache.org/) serv
 
 ### samples/easysoa-samples-smarttravel
 
-This is a slightly more complex demo featuring various services, made with the help of [FraSCAti](http://wiki.ow2.org/frascati/Wiki.jsp?page=FraSCAti). It also embeds a subprojects for EasySOA Light use (see `easysoa-samples-smarttravel-service-ui-scaffolder-proxy`).
+This is a slightly more complex demo featuring various services, made with the help of [FraSCAti](http://wiki.ow2.org/frascati/Wiki.jsp?page=FraSCAti). It also embeds a subproject for EasySOA Light use (see `easysoa-samples-smarttravel-service-ui-scaffolder-proxy`).
 
 ## Web
 
