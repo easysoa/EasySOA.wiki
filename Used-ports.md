@@ -7,7 +7,7 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 * **7001**: Light proxy (for Pure Air Flowers)
 * **7002**: Light proxy (for Travel demo)
 * **8080**: Nuxeo
-* **8081**: DBB proxy
+* **8081**: Discovery by browsing proxy
 * **8082**: Esper proxy
 * **8083**: Web server
 * **8084**: Esper proxy controller
