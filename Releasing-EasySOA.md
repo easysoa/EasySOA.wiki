@@ -8,7 +8,7 @@ Instructions to setup these applications (including Git) are detailed on [this p
 * [Nuxeo DM][4] 5.4.2 (with Derby as a database, which is set by default)
 * [node.js](http://nodejs.org/)
 
-Please note that for now, it is only known to work on Linux, mainly because of troubles installing Buildr on Windows.
+Please note that for now, it **only works on Linux**. It might work on Windows with Cygwin, but it has not been tested at the moment.
 
 ## Set up
 
