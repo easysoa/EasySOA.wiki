@@ -6,6 +6,6 @@ The gadget can be accessed from **Dashboard > Add a Widget > Utilities > EasySOA
 
 [[dashboard.png]]
 
-### Disclaimer
+### Warning
 
 In the **0.2** demo, the dashboard has caching issues. At the moment, the **master** version doesn't work at all.
