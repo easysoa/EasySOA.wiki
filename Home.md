@@ -31,7 +31,7 @@
 
 ## Start contributing to EasySOA
 
-* [[EasySOA repositories]]
+* [[Repository structure]]
 * [[Development Environment]] / [[Git Quickstart]]
 * [[Releasing EasySOA]]
 * Developing specific EasySOA components
