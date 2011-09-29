@@ -15,7 +15,7 @@
 * Customize EasySOA
   * Add new properties or document types
      * [[Model development reference]]
-  * Get their data in & out of the registry
+  * Get the data in & out of the registry
      * [[Bulk export]]
      * [[Accessing the SOA model remotely]]
 
@@ -31,7 +31,7 @@
 
 ## Start contributing to EasySOA
 
-* [[Repository structure]]
+* [[Projects hierarchy]]
 * [[Development Environment]] / [[Git Quickstart]]
 * [[Releasing EasySOA]]
 * Developing specific EasySOA components
