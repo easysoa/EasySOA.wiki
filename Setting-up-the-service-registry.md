@@ -10,8 +10,7 @@ The Nuxeo Installation Guide explains how to install and run Nuxeo DM: <http://d
 * Copy the `easysoa-registry/target` contents to the root of your Nuxeo folder.
 
 # With Buildr
-
-If you have set up a complete [Development Environment], you can also run `buildr nx_mvn nx_dist` from the `easysoa-distribution` folder.
+If you have set up a complete [Development Environment](Development Environment), you can also run `buildr nx_mvn nx_dist` from the `easysoa-distribution` folder.
 
 # Updating from a previous version
 
