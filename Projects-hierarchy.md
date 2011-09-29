@@ -6,21 +6,21 @@ Contains all of the "bundles" needed by Nuxeo to turn it into a collaborative se
 
 ## Proxy
 
-### easysoa-proxy-core
+### easysoa-proxy/easysoa-proxy-core
 
 This proxy is the core of the [Discovery by monitoring architecture](Discovery by monitoring architecture), based on the complex event processor [Esper](http://esper.codehaus.org/).
 
-### easysoa-proxy-intents
+### easysoa-proxy/easysoa-proxy-intents
 
 These intents are made to be used as EasySOA Light proxies, for example to make use of a "fuse" when calling found services.
 
 ## Samples
 
-### easysoa-samples-pureairflowers
+### samples/easysoa-samples-pureairflowers
 
 Contains a basic service mounted on an [Apache CXF](http://cxf.apache.org/) server. The `easysoa-samples-paf-restsoapproxy` subproject allows to use intents when calling the service through the EasySOA Light GUI.
 
-### easysoa-samples-smarttravel
+### samples/easysoa-samples-smarttravel
 
 This is a slightly more complex demo featuring various services, made with the help of [FraSCAti](http://wiki.ow2.org/frascati/Wiki.jsp?page=FraSCAti). It also embeds a subprojects for EasySOA Light use (see `easysoa-samples-smarttravel-service-ui-scaffolder-proxy`).
 
