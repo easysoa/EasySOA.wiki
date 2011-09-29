@@ -4,7 +4,9 @@ The Nuxeo Installation Guide explains how to install and run Nuxeo DM: <http://d
 
 # Without Buildr
 
-* Run `mvn clean install` from the `easysoa-registry` folder (you will need to have Maven installed).
+* Make sure [Maven](http://maven.apache.org/download.html#Maven_2.2.1) is installed.
+* Run `mvn clean install` from the `easysoa-common` folder (you will need to have Maven installed).
+* Run `mvn clean install` from the `easysoa-registry` folder.
 * Copy the `easysoa-registry/target` contents to the root of your Nuxeo folder.
 
 # With Buildr
