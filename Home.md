@@ -42,7 +42,7 @@
   * EasySOA [[Model development reference]]
   * [[Nuxeo quick reference]]
 * Project Management
-  * [Roadmap](https://github.com/easysoa/EasySOA/issues/milestones) / [github issues](https://github.com/EasySOA/issues)
+  * [Roadmap](https://github.com/easysoa/easysoa-model-demo/issues/milestones) / [Github issues](https://github.com/easysoa/easysoa-model-demo/issues)
   * Continuous Integration : only available to Open Wide for now
 
 ## Developer wiki
