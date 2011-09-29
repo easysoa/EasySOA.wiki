@@ -13,7 +13,7 @@ Here is a list of WSDL parsers & models :
 - EasyWSDl : There is 2 versions. Version 2.x developped in the OW2 consortium and version 3.x developped by petal team. Version 2 can work with WSDl 1.1 and 2.0. Version 3 can only work with WSDL 1.1 for the moment. It will be able to work with WSDL 2.0 but when ? Big changes between V2.x and V3.x in the package name, some classes have been removed.
 
 - Apache Woden : Only works with WSDL 2.0, a compatibility with WSDL 1.1 will be implemented but when ? A solution will be to transform a WSDL 1.1 in WSDl 2.0 with an XSLT file found (http://www.w3.org/2006/02/wsdl11to20.xsl) before to work with Woden. Last update in february 2011 (Version 1.0M9).
-The XSLT file (wsdl11to20.xsl) to trasnform WSDl 1.1 to WSDL2.0 doesn't works, a lot of errors are signaled in Eclipse. In addition, this fiel is old and not maintained since 2006. The transformation can be made natively by Woden since the version 1.0M9.
+The XSLT file (wsdl11to20.xsl) to trasnform WSDl 1.1 to WSDL2.0 doesn't works, a lot of errors are signaled in Eclipse. In addition, this file is old and not maintained since 2006. The transformation can be made natively by Woden since the version 1.0M9.
 
 - WSDl4j : Only for WSDL 1.1.
 
