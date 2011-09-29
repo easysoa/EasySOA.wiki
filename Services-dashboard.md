@@ -5,3 +5,7 @@ Thanks to the [[Discovery by Monitoring]] component, we are able to provide info
 The gadget can be accessed from **Dashboard > Add a Widget > Utilities > EasySOA Stats**.
 
 [[dashboard.png]]
+
+### Disclaimer
+
+In the **0.2** demo, the dashboard has caching issues. At the moment, the **master** version doesn't work at all.
