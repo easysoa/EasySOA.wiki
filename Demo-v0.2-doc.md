@@ -36,6 +36,10 @@ Here are the most frequent problems you can get while using the demo (remember t
 
 * If it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1, ': you need to remove all of these.
 
+##### The page has some layout issues (almost hidden button, etc.)
+
+* We are aware that the layout doesn't work well with all resolutions. This is fixed for the next demo version, meanwhile the Tab shortcut can help you reach the "Save" button for example.
+
 ### Service registry
 
 ##### Some services have the "Call it!" button disabled
