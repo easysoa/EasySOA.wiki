@@ -10,15 +10,11 @@ Instructions to setup these applications (including Git) are detailed on [this p
 
 Please note that for now, it **only works on Linux**. It might work on Windows with Cygwin, but it has not been tested at the moment.
 
-## Set up
-
-You will need to clone several repositories in the same folder (including this one). At least three repositories are needed, according to [which version of the demo you want to build](EasySOA repositories).
-
 ## Building the distribution / releasing EasySOA
-   
+
 ### Build and run
 
-Copy the `build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-demo-dist` folder:
+After having clone the EasySOA repository, copy the `easysoa-distribution/build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-distribution` folder:
 
     buildr buildall packageall
     
@@ -29,7 +25,7 @@ To launch EasySOA, type these commands:
 
 ### Build and package release
 
-Modify the `build.yaml` file constants according to your config (especially the Nuxeo path, since Nuxeo is not included in our repositories). Then, run the following command, from the `easysoa-demo-dist` folder:
+The set up is the same as above, but instead run the following command, from the `easysoa-distribution` folder:
 
     buildr buildall packageall tgz
  
