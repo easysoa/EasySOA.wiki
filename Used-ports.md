@@ -4,7 +4,7 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 
 (if required update the following accordingly)
 
-* **7001** (in tests: **7031**): Light proxy (for Pure Air Flowers)
+* **7001**: Light proxy (for Pure Air Flowers)
 * **7002**: Light proxy (for Travel demo)
 * **8080**: Nuxeo
 * **8081**: Discovery by browsing proxy
