@@ -21,18 +21,6 @@ Nuxeo has a standard REST API that easily allows extensive use of its features, 
 ### CMIS API
 Nuxeo implements the CMIS API, which is a standard in the content management solution industry to foster interoperability between applications. It roughly involves ATOM PUB-like XML and POSTs. It may be a good choice if you're using a CMIS-compatible client such as Drupal and want to browse EasySOA content (and further document mashupping) from there.
 
-
-## Using these APIs Visually
-
-### Using custom Content Automation operation chains
-You can use Nuxeo Studio to [design a custom Content Automation operation chain](http://doc.nuxeo.com/display/Studio/Use+Content+Automation) that will access and modify your SOA model and hook it behind a UI button.
-
-We plan to do that for a few interesting uses, so your ideas are welcome !
-
-### Using a CMIS client
-Here are a few CMIS clients : [online](http://cmis.sensenet.com/Home/SimpleCMISClient), on [google code](http://www.cmswire.com/cms/enterprise-cms/hiking-through-cmis-repos-with-cmis-explorer-004027.php) and [more](http://blog.exoplatform.org/2010/02/18/list-of-cmis-clients/).
-
-
 ## Using these APIs Programmatically
 The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java). To do that, choose among :
 
@@ -52,3 +40,12 @@ If your needs go beyond the current EasySOA REST API perimeter (ex. queries),
 This is a generic document-oriented API standard.
 Here are a few CMIS client APIs : [Apache Chemistry](http://chemistry.apache.org/java/developing/client/dev-client-overview.html), others [in java](http://stackoverflow.com/questions/2909729/what-java-cmis-client-library-should-i-use) and [more](http://blog.exoplatform.org/2010/02/18/list-of-cmis-clients/).
 
+## Using these APIs Visually
+
+### Using custom Content Automation operation chains
+You can use Nuxeo Studio to [design a custom Content Automation operation chain](http://doc.nuxeo.com/display/Studio/Use+Content+Automation) that will access and modify your SOA model and hook it behind a UI button.
+
+We plan to do that for a few interesting uses, so your ideas are welcome !
+
+### Using a CMIS client
+Here are a few CMIS clients : [online](http://cmis.sensenet.com/Home/SimpleCMISClient), on [google code](http://www.cmswire.com/cms/enterprise-cms/hiking-through-cmis-repos-with-cmis-explorer-004027.php) and [more](http://blog.exoplatform.org/2010/02/18/list-of-cmis-clients/).
