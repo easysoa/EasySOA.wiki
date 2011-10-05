@@ -1,4 +1,4 @@
-[[logo.png|height=80px]]
+[[/logo.png|height=80px]]
 
 ## Use EasySOA
 * [[Using the EasySOA demo v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
