@@ -34,17 +34,17 @@ Here are a few CMIS clients : [online](http://cmis.sensenet.com/Home/SimpleCMISC
 
 
 ## Using these APIs Programmatically
-The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java). To do that, choose among :
+The easiest way is basically to send HTTP requests to Nuxeo, as in [NotificationTestCase] (https://github.com/easysoa/EasySOA/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java). To do that, choose among :
 
 ### EasySOA REST API (alpha)
-Currently, it allows to create Service, API or AppliImpl objects. We provide [a helper : RestNotificationFactory] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/notification/RestNotificationFactory.java).
+Currently, it allows to create Service, API or AppliImpl objects. We provide [a helper : RestNotificationFactory] (https://github.com/easysoa/EasySOA/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/notification/RestNotificationFactory.java).
 
 This API is under development, so it may change in the future, and will address a growing list of needs.
 
 ### the Nuxeo Content Automation REST API
 If your needs go beyond the current EasySOA REST API perimeter (ex. queries),
 
-* Nuxeo provides a comprehensive Java client, on top of which we provide [a helper : AutomationHelper] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
+* Nuxeo provides a comprehensive Java client, on top of which we provide [a helper : AutomationHelper] (https://github.com/easysoa/EasySOA/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
 * Nuxeo also provides a [python client library](http://doc.nuxeo.com/display/NXDOC/REST+API) - [samples](http://blogs.nuxeo.com/fermigier/2010/08/a-sample-python-library-for-the-nuxeo-content-automation-jsonrpc-api.html)
 * We also provide a few [node.js](http://nodejs.org) [samples](https://github.com/easysoa/easysoa-incubation-node/tree/master/nuxeo)
 
