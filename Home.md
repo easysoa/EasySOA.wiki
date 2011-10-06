@@ -43,13 +43,15 @@
   * [[Nuxeo quick reference]]
 * Project Management
   * [Roadmap](https://github.com/easysoa/easysoa-model-demo/issues/milestones) / [Github issues](https://github.com/easysoa/easysoa-model-demo/issues)
-  * Continuous Integration : only available to Open Wide for now
+  * _Continuous Integration_ : only available to Open Wide for now
 
 ## Developer wiki
-* [[Global Issues]]
-* [[Nuxeo Architectural Issues]]
-* [[EasySOA Light Architectural Issues]]
-* [[FraSCAti Architectural Issues]]
-  * [[Frascati in Nuxeo Alternatives]]
 * [[Used ports]]
-* [[Maven Issues]]
+* **Issues**
+  * [[Global Issues]]
+  * [[Nuxeo Architectural Issues]]
+  * [[EasySOA Light Architectural Issues]]
+  * [[FraSCAti Architectural Issues]]
+    * [[Frascati in Nuxeo Alternatives]]
+* [[List of prototyped features]]
+* [[Maven tips]]
