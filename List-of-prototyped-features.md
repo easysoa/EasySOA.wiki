@@ -1,4 +1,4 @@
-This page's purpose is to gather all features that are currently mocked or hard-coded for the needs of the demonstrations. It is necessary to get rid of these before EasySOA can be considered something more than a prototype.
+This page's purpose is to gather all features that are currently mocked or hard-coded for the needs of the demonstrations.
 
 ### General
 * Lots of hard-coded urls/ports: should set up configuration file(s)
