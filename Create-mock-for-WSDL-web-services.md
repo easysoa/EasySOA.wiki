@@ -18,7 +18,8 @@ With a WS binding configured in a composite file.
 
 This is an example of a mock configured to reproduce an existing meteo service :
 
-`<component name="meteoComponentBackup">
+`
+<component name="meteoComponentBackup">
 
     <implementation.java class="net.webservicex.GlobalWeatherSoapImpl1" />
 
@@ -30,7 +31,8 @@ This is an example of a mock configured to reproduce an existing meteo service :
 
     </service>
 
-</component>`
+</component>
+`
 
 Main problem : the generated WSDL doesn"t correspond exactly to the original WSDL. This is a serious problem to use it with existing clients that already work with the original service. This problems occurs because fraSCAti doesn't take care of the jaxws annotations present in the classes and uses it's own rules to name the bindings, ports ...
 
