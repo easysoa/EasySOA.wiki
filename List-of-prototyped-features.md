@@ -15,4 +15,4 @@ This page's purpose is to gather all features that are currently mocked or hard-
 * All user groups are administrator groups (failed to grant specific rights to groups)
 
 ### Service scaffolder
-* Hard-coded list of the scaffolded UIs
+* Hard-coded list of the scaffolded UIs (in _easysoa-web_)
