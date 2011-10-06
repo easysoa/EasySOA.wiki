@@ -28,6 +28,9 @@ That's because Nuxeo uses plugins and others that seem not compatible with the l
 
 These hacks won't be necessary anymore when EasySOA there will be a compatible version of Nuxeo.
 
+#### Maven won't install a project before building the next one
+
+The **assembly:assembly** goal can induce a lot of troubles in the build process, since it leads to start a new global build. This goal is actully deprecated by Maven ; if you get the latest updates from the repository, this has now recently been replaced for an **assembly:single** goal in EasySOA.
 
 ## Nuxeo JSF FAQ
 
