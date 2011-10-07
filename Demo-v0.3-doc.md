@@ -32,7 +32,7 @@ Here are the most frequent problems you can get while using the demo (remember t
 
 ### Discovery by browsing
 
-##### The web proxy seems not to be used
+##### The browser doesn't seem to use the proxy
 
 * If it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1': you need to remove all of these.
 
