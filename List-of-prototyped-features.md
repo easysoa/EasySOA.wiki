@@ -16,3 +16,4 @@ This page's purpose is to gather all features that are currently mocked or hard-
 
 ### Service scaffolder
 * Hard-coded list of the scaffolded UIs (in _easysoa-web_)
+* Can't configure which intents are used
