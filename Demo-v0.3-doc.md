@@ -38,19 +38,17 @@ Check your browser configuration for proxy exclusions, ex. 'localhost, 127.0.0.1
 
 ### Service registry
 
-##### Nuxeo doesn't restart at the end of the wizard
+##### SCA Import: my application doesn't appear
 
-Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
+Try logging out and in again, it's probably a caching problem.
 
 ##### The dashboard values aren't up to date
 
 Unfortunately, we met indeed some caching problems with the services dashboard. You can try restarting Nuxeo to refresh the cache.
 
-### SCA import
+##### Nuxeo doesn't restart at the end of the wizard
 
-##### My application doesn't appear
-
-Try logging out and in again, it's probably a caching problem.
+Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
 ### EasySOA Light
 
