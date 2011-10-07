@@ -6,7 +6,7 @@ This custom API is used to create or update all document types specific to the r
 
 The way this API works is very close to the [Discovery](Discovery API) system. More information on [[Discovery API Documentation]].
 
-### Quick example: discover a new service
+#### Quick example: discover a new service
 
 * URL: **http://localhost:8080/nuxeo/site/easysoa/notification/service**
 * Method: **POST**
