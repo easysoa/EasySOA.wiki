@@ -15,7 +15,7 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 * **8090**: Service UI Scaffolder
 * **9000**: Travel demo - GalaxyTrip service
 * **9010**: Pure Air Flowers demo - Orders service
-* **9020**: Travel services backup - includes Meteo, Currency and Translate backups
+* **9020**: Travel demo backup - includes Meteo, Currency and Translate backups
 * **9080**: Travel demo - CreateSummary service
 
 ### Tests
