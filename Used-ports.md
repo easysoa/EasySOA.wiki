@@ -4,17 +4,24 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 
 (if required update the following accordingly)
 
-* **7001**: Light proxy (for Pure Air Flowers)
-* **7002**: Light proxy (for Travel demo)
-* **8080**: Nuxeo
+### Distribution
+
+* **7001**: Service UI Scaffolder - "REST to SOAP" proxy
+* **8080**: Service registry (Nuxeo)
 * **8081**: Discovery by browsing proxy
-* **8082**: Esper proxy
+* **8082**: Monitoring proxy (Esper)
 * **8083**: Web server
 * **8084**: Esper proxy controller
-* **9000**: Travel demo (GalaxyTrip)
-* **9010**: Pure Air Flowers
-* **9020**: Travel services backup (includes Meteo, Currency and Translate backups)
-* **9080**: Travel demo (CreateSummary)
+* **8090**: Service UI Scaffolder
+* **9000**: Travel demo - GalaxyTrip service
+* **9010**: Pure Air Flowers demo - Orders service
+* **9020**: Travel services backup - includes Meteo, Currency and Translate backups
+* **9080**: Travel demo - CreateSummary service
+
+### Tests
+
+* **6088**: Service registry (Nuxeo)
+* **8085**: Travel services backup - Meteo service
 
 ## List of available ports we can freely use
 
