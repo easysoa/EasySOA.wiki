@@ -34,7 +34,7 @@ Here are the most frequent problems you can get while using the demo (remember t
 
 ##### The browser doesn't seem to use the proxy
 
-* If it seems the browser doesn't use the web proxy, check the configuration for proxy exclusions, ex. 'localhost, 127.0.0.1': you need to remove all of these.
+Check your browser configuration for proxy exclusions, ex. 'localhost, 127.0.0.1': you need to remove all of these.
 
 ### Service registry
 
@@ -44,16 +44,16 @@ Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.don
 
 ##### The dashboard values aren't up to date
 
-* Unfortunately, we met indeed some caching problems with the services dashboard. You can try restarting Nuxeo to refresh the cache.
+Unfortunately, we met indeed some caching problems with the services dashboard. You can try restarting Nuxeo to refresh the cache.
 
 ### SCA import
 
 ##### My application doesn't appear
 
-* Try logging out and in again, it's probably a caching problem.
+Try logging out and in again, it's probably a caching problem.
 
 ### EasySOA Light
 
 ##### When using a service, I get an "Error code 0"
 
-* Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it manually (each server has a `start-xxx.sh` and `.bat` script).
+Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it manually (each server has a `start-xxx.sh` and `.bat` script).
