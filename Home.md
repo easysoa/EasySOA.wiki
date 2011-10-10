@@ -46,6 +46,7 @@
   * _Continuous Integration_ : only available to Open Wide for now
 
 ## Developer wiki
+* [[Coding conventions]]
 * [[Used ports]]
 * **Issues**
   * [[Global Issues]]
