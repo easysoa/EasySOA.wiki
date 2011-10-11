@@ -13,7 +13,7 @@ Get the archive on [our website](http://www.easysoa.org), and unzip it. You can 
 
 ## Running the demo
 
-If you meet any issue while using the demo, see below the _Troubleshooting_ section. 
+If you meet any issue while using the demo, see below the [Troubleshooting](#troubleshooting) section. 
 
 * The demo root is at http://127.0.0.1:8083 (the start script should open a web page, else go there)
 * The root page contains link to all applications:
@@ -26,7 +26,7 @@ If you meet any issue while using the demo, see below the _Troubleshooting_ sect
 * To **reset the whole demo**, delete old & unwanted services in Nuxeo and restart the `run` script.
 * To **restart Nuxeo manually**, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
 
-## Troubleshooting
+## <a name="troubleshooting"></a>Troubleshooting
 
 Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue](https://github.com/easysoa/easysoa-model-demo/issues).
 
