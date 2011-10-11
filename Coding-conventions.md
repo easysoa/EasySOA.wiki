@@ -1,5 +1,23 @@
 # Coding conventions
 
+## Java/Javascript
+
+Same conventions as the default ones in Eclipse, except:
+
+* 4 spaces of indentation instead of a tabulation
+
+(In Eclipse, can be changed by opening **Windows > Preferences...** then going in **Java(Script) > Code style > Formatter** ; there create a **New** one named "easysoa" and **Edit** it to select for **Tab policy** Spaces only", and click on **OK**)
+
+## XML
+
+Same conventions as the default ones in Eclipse, except:
+
+* 2 spaces of indentation instead of a tabulation
+
+(Can be changed in **XML > XML Files > Editor**, there select **Indent using spaces** instead of tabs and update the **Indentation size** as specified above, then click **OK**)
+
+TODO checkstyle maven plugin
+
 ## Licensing - The short way
 
 Copy/paste [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/lgpl3_java_header.txt) in every java source file and [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/mit_js_header.txt) in every node.js source file, and replace PROJECT_NAME by the appropriate top level project name (EasySOA Common, EasySOA Registry, EasySOA Proxy, EasySOA Web) or sample name (EasySOA Samples - PureAirFlowers...).
@@ -18,21 +36,3 @@ Licenses of a few dependencies :
 * Apache-licensed : CXF, [Jetty](http://docs.codehaus.org/display/JETTY/Jetty+Wiki)
 * BSD-licensed : [EasyWSDL](http://easywsdl.ow2.org/license.html)
 * EPL-licensed : Nuxeo Core / Eclipse EPR "Apricot", [Jetty](http://docs.codehaus.org/display/JETTY/Jetty+Wiki)
-
-## Java/Javascript
-
-Same conventions as the default ones in Eclipse, except:
-
-* 4 spaces of indentation instead of a tabulation
-
-(In Eclipse, can be changed by opening **Windows > Preferences...** then going in **Java(Script) > Code style > Formatter** ; there create a **New** one named "easysoa" and **Edit** it to select for **Tab policy** Spaces only", and click on **OK**)
-
-## XML
-
-Same conventions as the default ones in Eclipse, except:
-
-* 2 spaces of indentation instead of a tabulation
-
-(Can be changed in **XML > XML Files > Editor**, there select **Indent using spaces** instead of tabs and update the **Indentation size** as specified above, then click **OK**)
-
-TODO checkstyle maven plugin
