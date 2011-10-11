@@ -13,6 +13,7 @@ This page's purpose is to gather all features that are currently mocked or hard-
 
 ### Service registry
 * All user groups are administrator groups (failed to grant specific rights to groups)
+* Still a lot of behavior is specific to SOAP services
 
 ### Service scaffolder
 * Hard-coded list of the scaffolded UIs (in _easysoa-web_)
