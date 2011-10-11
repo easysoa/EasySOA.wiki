@@ -22,6 +22,8 @@ TODO checkstyle maven plugin
 
 Copy/paste [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/lgpl3_java_header.txt) in every java source file and [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/mit_js_header.txt) in every node.js source file, and replace PROJECT_NAME by the appropriate top level project name (EasySOA Common, EasySOA Registry, EasySOA Proxy, EasySOA Web) or sample name (EasySOA Samples - PureAirFlowers...).
 
+Some utilities to do that in bulk are in [easysoa-distribution/licenses](https://github.com/easysoa/EasySOA/tree/master/easysoa-distribution/licenses).
+
 ## Licensing - The long way
 
 Here are a few licensing guidelines :
