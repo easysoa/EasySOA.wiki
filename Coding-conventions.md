@@ -1,16 +1,16 @@
 # Coding conventions
 
-## Licensing header
+## Licensing - The short way
 
-Copy/paste this header in every source file:
+Copy/paste [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/lgpl3_java_header.txt) in every java source file and [this header](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/licenses/mit_js_header.txt) in every node.js source file, and replace PROJECT_NAME by the appropriate top level project name (EasySOA Common, EasySOA Registry, EasySOA Proxy, EasySOA Web) or sample name (EasySOA Samples - PureAirFlowers...).
 
-    TODO
+### Licensing - The long way
 
 Here are a few licensing guidelines :
 
 * FraSCAti is under the LGPL license, which is common for OW2 middleware. Therefore middleware code using FraSCAti will be licensed under the LGPL as well. There is a small amount of other middleware code (for instance samples only relying on Apache-licensed CXF), so in order to stay simple it will be licensed the same way for now.
 * Nuxeo is mostly under the LGPL license. Therefore middleware code using Nuxeo will be licensed under the LGPL as well. Nuxeo's Core is moving to the EPL & Eclipse, which might at some point prove interesting by allowing to do the same at the price of more segmented library dependencies.
-* node.js core and most community libraries are under the [MIT license](http://www.opensource.org/licenses/mit-license.php), which is appropriate for infrastructure written in a script language. Therefore code written for the node.js platform can be licensed under the MIT license as well.
+* node.js core and [most](https://github.com/visionmedia/express) [community](https://github.com/senchalabs/Connect) libraries are under the [MIT license](http://www.opensource.org/licenses/mit-license.php), which is appropriate for infrastructure written in a script language. Therefore code written for the node.js platform can be licensed under the MIT license as well.
 
 Licenses of a few dependencies :
 
