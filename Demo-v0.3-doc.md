@@ -42,6 +42,10 @@ Check your browser configuration for proxy exclusions, ex. 'localhost, 127.0.0.1
 
 Try logging out and in again, it's probably a caching problem.
 
+##### The dashboard fails with "403 error" or "500 error"
+
+The dashboard seems not to work under certain conditions we have yet to understand... But if you get a "403 error", disabling the proxy can help.
+
 ##### I can't find my documents using the virtual navigations
 
 You may need to specify your API's business domain or your application's environment to allow documents to be nicely classified. However the virtual navigation currently has a few bugs, and you shouldn't rely on it too much (especially the navigation by server).
