@@ -55,5 +55,6 @@
   * [[FraSCAti Architectural Issues]]
     * [[Frascati in Nuxeo Alternatives]]
 * [[List of prototyped features]]
+* [[Packaging Talend services samples]]
 * [[Create mock for WSDL web services]]
 * [[Maven tips]]
