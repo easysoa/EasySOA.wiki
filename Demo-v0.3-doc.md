@@ -44,7 +44,7 @@ Try logging out and in again, it's probably a caching problem.
 
 ##### The dashboard fails with "403 error" or "500 error"
 
-* "500 error": it's a known Nuxeo bug, just restart the demo.
+* "500 error": just restart the demo, it's a known Nuxeo bug ([NXP-7663](https://jira.nuxeo.com/browse/NXP-7663): "InvalidReferenceException: Expression lang is undefined on line 2, column 23 in dynamic-translations.ftl" , due to unsafe threading)
 * "403 error": we're not sure yet why it happens, but disabling the proxy can help.
 
 ##### I can't find my documents using the virtual navigations
