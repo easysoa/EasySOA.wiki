@@ -44,7 +44,8 @@ Try logging out and in again, it's probably a caching problem.
 
 ##### The dashboard fails with "403 error" or "500 error"
 
-The dashboard seems not to work under certain conditions we have yet to find out. If you get the "403 error", disabling the proxy can help.
+* "500 error": it's a known Nuxeo bug, just restart the demo.
+* "403 error": we're not sure yet why it happens, but disabling the proxy can help.
 
 ##### I can't find my documents using the virtual navigations
 
