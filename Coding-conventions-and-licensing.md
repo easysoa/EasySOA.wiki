@@ -41,7 +41,7 @@ Here are a few licensing guidelines :
 
 Licenses of a few dependencies :
 
-* [LGPL](http://www.gnu.org/copyleft/lesser.html)-licensed : FraSCAti, Nuxeo, [SOAPUI](http://www.soapui.org/Developers-Corner/soapui-license.html)
+* [LGPL](http://www.gnu.org/copyleft/lesser.html)-licensed : FraSCAti, Nuxeo, [SOAPUI](http://www.soapui.org/Developers-Corner/soapui-license.html), [Sonar](http://www.sonarsource.org/support/license/) (prospective)
 * Apache-licensed : CXF, [Jetty](http://docs.codehaus.org/display/JETTY/Jetty+Wiki)
 * BSD-licensed : [EasyWSDL](http://easywsdl.ow2.org/license.html)
 * EPL-licensed : Nuxeo Core / Eclipse EPR "Apricot", [Jetty](http://docs.codehaus.org/display/JETTY/Jetty+Wiki)
