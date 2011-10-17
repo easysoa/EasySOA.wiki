@@ -56,7 +56,7 @@
   * [[FraSCAti Architectural Issues]]
     * [[Frascati in Nuxeo Alternatives]]
 * [[List of prototyped features]]
-* [[EasySOA proxy and use cases]]
+* [[EasySOA proxy use cases]]
 * Working with EasySOA
  * [[Packaging Talend services samples]]
  * [[Create mock for WSDL web services]]
