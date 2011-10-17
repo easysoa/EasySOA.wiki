@@ -2,11 +2,6 @@ This page is the output of #33 "List the different kinds of proxy & their use ca
 
 Done on the basis of what's been done or prototyped up to now. To be used as requirements for the upcoming FraSCAti Studio / Proxy Factory, which will have to support generation of these kind of proxies (at least their use in SCA, and also their SCA configuration and possibly java code save if the proxy is generic enough).
 
-To be done for : SLA / Fuse (OK), WSDL-generated form, simple templatized form (using XSL, velocity, mustache.js, code, Talend job...), composed templatized form including 2-tier (presentation template and data structure template) and workflow form (multi screen & muti user), Rest to Soap, HTTP Monitoring / recording, caching (HTTP caching, server-side caching) (add missing ones)
-
-TODO patch consumes / provides according to the concept of proxy, proxies use by composed proxy
-TODO also list related or alternative proxies, prospective proxies (message to object and vice versa / binding.http, Light / scripted, other Light ex. Light / content automation, jasmine and other monitoring rearchitecture), prospective features (Light, monitoring, alarms), prospective non-functional (async, event)
-
 
 ## AutoRearmFuseIntent
 
