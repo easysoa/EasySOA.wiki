@@ -157,52 +157,31 @@ Not yet implemented
 Not yet implemented
 
 
-## Other Light base proxies
+## Other Light proxies
 
 ### what it does
 Provide one (or more) business service on top of existing services
 
 ### consumes, provides
-* consumes : existing REST services
+* consumes : existing REST services, configuration (templates, code, configuration files...)
 * provides : REST business service
 
 ### how (technology, limitations)
-* Javascript code proxy. On FraSCAti's implementation.javascript (other script languages available), maybe also on node.js ??
+* Multiple service templatized form : can use many services (instead of a single one), editor allows to include any used service's generated HTML form at any point in the template, main UI template is therefore composed of calls to generation of parts of service forms, or of an inlined and reworked version of such code.
+* Javascript code proxy, allowing to code business logic before transforming / send messages to services. On FraSCAti's implementation.javascript (other script languages available), maybe also on node.js ?? Editor allows to generate script / SPoRE calling any used service at any point in the javascript
 * decision table-like, spreadsheet-driven proxy, TODO MDU more
+* n-tier business application proxy : Multiple service templatized form for presentation, javascript code for business logic, templatized exchanges (+ REST to SOAP, SLA, cache, security...) for data layer. Allows from making personalized template to simplify huge forms (for example by adding default values in a template and others in another one), to develop full-fledged business applications.
+* workflow business application proxy : a special kind of n-tier proxy
+ * using in addition to business services a workflow service
+ * whose implementation can be done in Light, or as a wrapper on top of entreprise workflow engines such as Bonita...
+ * and with an enhanced, customizable form template strategy : has a templates allowing to list user tasks, then get to a task's own form, and there perform it and see the result ; however these templates can be overriden for a whole workflow, or per task...
+
+Non-proxy features :
+
+* user auth / permission / authorization layer
 
 ### features it is useful for
-Configure or code business logic
-
-### test / demo
-Not yet implemented
-
-### source
-Not yet implemented
-
-### wiki / readme
-Not yet implemented
-
-
-## Composed templatized form
-
-### what it does
-generate an HTML form from web service definition
-
-### consumes, provides
-* consumes : Java object message and external templates for presentation and another one for data mapping.
-* provides : generic HTML service UI
-
-### how (technology, limitations)
-including 2-tier (presentation template and data structure template) and workflow form (multi screen & muti user). Proxies :
-
-* presentation : Templatized form (and its editor)
-* data structure : Templatized REST exchange (and its editor) and / or js code proxy, on top of REST to SOAP proxy. 
-* 
-
-Using Velocity as templating engine.
-
-### features it is useful for
-Generating advanced HTML forms from WSDL or Rest web services definitions. Make personalized template to simplify huge forms (for example by adding default values in a template and others in another one).
+Configure or code business logic and application
 
 ### test / demo
 Not yet implemented
