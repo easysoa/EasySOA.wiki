@@ -290,3 +290,30 @@ Not yet implemented
 
 ### wiki / readme
 Not yet implemented
+
+
+## Security proxy
+
+### what it does
+Add a security layer to a service or application (HTML service), or connect to a secured service, or both (translate / SSO).
+
+### consumes, provides
+* consumes : existing REST (resp. SOAP) service, not secured (resp. secured)
+* provides : REST (resp. SOAP) service, secured (resp. not secured)
+
+### how (technology, limitations)
+* auth kinds : BASIC, OAuth(2), HTTPS/SSL...
+
+### features it is useful for
+* Work with existing secured services
+* expose a secured version of existing unsecured services (security as a service)
+* secure Light unsecured services and applications with EasySOA Light-wide authorization / permission management
+
+### test / demo
+Not yet implemented
+
+### source
+Not yet implemented
+
+### wiki / readme
+Not yet implemented
