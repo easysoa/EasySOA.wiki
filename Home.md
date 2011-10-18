@@ -46,7 +46,7 @@
   * _Continuous Integration_ : only available to Open Wide for now
 
 ## Developer wiki
-* [[Coding conventions]]
+* [[Coding conventions and licensing]]
 * [[Used ports]]
 * [[Maven tips]]
 * **Issues**
