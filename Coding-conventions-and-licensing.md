@@ -1,4 +1,4 @@
-# Coding conventions
+# Coding conventions and licensing
 
 ## Java/Javascript
 
