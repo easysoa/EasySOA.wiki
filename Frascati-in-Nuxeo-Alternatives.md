@@ -30,7 +30,7 @@ So it's rather a long term solution.
 P1 : I guess yes ?, P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles, **TODO pmerle** ?), P3 : yes
 
 ### S3
-P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (whose classloaders FraSCAti isolates - and what about apps being single jars ?)
+P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (whose classloaders [FraSCAti isolates](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues) - and what about apps being single jars ?)
 
 Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
