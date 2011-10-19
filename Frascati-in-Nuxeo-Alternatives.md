@@ -30,7 +30,7 @@ So it's rather a long term solution.
 P1 : I guess yes ?, P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles, **TODO pmerle** ?), P3 : yes
 
 ### S3
-P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : no (possible new lib conflicts have to be handled) save if app classes are named with EasySOA-managed unique identifiers (using prefixes...)
+P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (whose classloaders FraSCAti isolates - and what about apps being single jars ?)
 
 Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
@@ -40,10 +40,7 @@ Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
 Other (non FraSCAti related) conflicts in Nuxeo :
 
-* when using Jersey as client library with FraSCAti tests in the httpmonitoring proxy, trying to put Nuxeo in (embedded) would make its use as client fail because of API differences (Nuxeo version is quite older)
+* when using Jersey as client library with FraSCAti tests in the httpmonitoring proxy, trying to put Nuxeo in (embedded) would make its use as client fail because of API differences (Nuxeo version is quite older). Solved by not using Jersey as a client library but Apache HTTP Client instead.
 
 ### S4
 P1 : yes, P2 : no, P3 : yes
-
-### TODO How much lib conflict between FraSCAti and Nuxeo ?
-TODO MDU shell script
