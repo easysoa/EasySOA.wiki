@@ -12,9 +12,10 @@
 * S4. Use a single FraSCAti for all needs, and access it in e.g. REST.
 
 ## Concrete questions / problems to solve :
-   * P1 would that solve lib conflict issues between Nuxeo & FraSCAti ? And how much conflicts is there ?
-   * P2 And between various business developments ? (I guess always no unless using OSGi)
-   * P3 would it be easy to add FraSCAti plugins as dependencies in it at will ?
+* P1 would that solve lib conflict issues between Nuxeo & FraSCAti ? And how much conflicts is there ?
+ * a [simple script](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/tools/lib_conflicts.sh) shows there are [90 frascati libs in nuxeo](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/tools/f_in_n.txt) and [57 nuxeo libs in frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-distribution/tools/n_in_f.txt). However, no global version compatibility analysis has been done yet ; versions seem to be mostly different which is usually bad, though sometimes not (ex. different major versions of Jetty used with different packages prevent incompatibility)
+* P2 And between various business developments ? (I guess always no unless using OSGi)
+* P3 would it be easy to add FraSCAti plugins as dependencies in it at will ?
 
 ## Evaluation :
 
