@@ -17,7 +17,9 @@
 * Use the `updateVersion.sh` script from `easysoa-distribution/` to update all of the POMs to the next version number
 * Update manually the .sh and .bat scripts, and the default "build.yaml" file
 
-## Prerequisites
+## Building and packaging EasySOA
+
+### Prerequisites
 
 Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). In short, you will need:
 
@@ -29,11 +31,9 @@ Instructions to setup these applications (including Git) are detailed on [this p
 
 Please note that for now, it **only works on Linux**. It might work on Windows with Cygwin, but it has not been tested at the moment.
 
-## Building the distribution / releasing EasySOA
-
 ### Build and run
 
-After having clone the EasySOA repository, copy the `easysoa-distribution/build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-distribution` folder:
+After having the EasySOA repository cloned, copy the `easysoa-distribution/build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-distribution` folder:
 
     buildr buildall packageall
     
@@ -48,7 +48,7 @@ The set up is the same as above, but instead run the following command, from the
 
     buildr buildall packageall tgz
  
-### Task list
+### Buildr task list
 
 #### Global tasks
 
@@ -64,13 +64,10 @@ This help is available from the command line, by typing `buildr help`.
     nx_clean                       # Cleans all registry components
     nx_dist                        # Deploys registry components
     nx_mvn                         # Builds registry components using Maven
-    package                        # Create packages
     packageall                     # Creates the EasySOA package
     paf                            # Builds PAF CXF server
     proxy                          # Builds the Esper & Light proxies
     release                        # Make a release
-    test                           # Run all tests
-    test:failed                    # Run failed tests
     tgz                            # Creates the EasySOA package
     travel                         # Builds the Smart Travel demo and its backup services
 
