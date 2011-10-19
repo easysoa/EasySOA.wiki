@@ -284,9 +284,35 @@ Add a security layer to a service or application (HTML service), or connect to a
 * auth kinds : BASIC, OAuth(2), HTTPS/SSL...
 
 ### features it is useful for
-* Work with existing secured services
-* expose a secured version of existing unsecured services (security as a service)
+* Work with existing secured-only services
+* security as a service : expose a secured version of existing unsecured services
 * secure Light unsecured services and applications with EasySOA Light-wide authorization / permission management
+
+### test / demo
+Not yet implemented
+
+### source
+Not yet implemented
+
+### wiki / readme
+Not yet implemented
+
+
+## Compression proxy
+
+### what it does
+(Un)compresses HTTP (resp SOAP ??) exchanges
+
+### consumes, provides
+* consumes : existing compressed (resp. uncompressed) service
+* provides : uncompressed (resp. compressed ) service
+
+### how (technology, limitations)
+* HTTP Accept header, ex. gzip
+
+### features it is useful for
+* let non-business proxies look into compressed messages, ex. HTTP monitoring can discover services in compressed exchanges. Further work with existing compressed-only services.
+* performances : expose a compressed version of existing uncompressed services. Note that at least in the case of Light applications and services, node can be used to add compression.
 
 ### test / demo
 Not yet implemented
