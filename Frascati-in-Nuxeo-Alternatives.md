@@ -27,7 +27,7 @@ Underway at INRIA, for now though still uses a single shared classloader. A prot
 So it's rather a long term solution.
 
 ### S2
-P1 : I guess yes ?, P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles), P3 : yes
+P1 : I guess yes ?, P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles, **TODO pmerle** ?), P3 : yes
 
 ### S3
 P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : no (possible new lib conflicts have to be handled) save if app classes are named with EasySOA-managed unique identifiers (using prefixes...)
