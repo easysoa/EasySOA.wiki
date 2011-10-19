@@ -1,3 +1,22 @@
+## Release process
+
+### 1. Github repository
+
+* Make sure all issues are either closed or postponed to another milestone
+* Make sure the wiki is up-to-date
+* Use `git tag easysoa-[demo-]XXX` to tag the last release commit, and push it with `git push origin --tags`
+
+### 2. Archive deployment
+
+* Package EasySOA with `buildr buildall packageall tgz`
+* Upload the archive to EasySOA.org
+* Update the "Download" page, then make a release post ("Release" category)
+
+### 3. Post-release changes
+
+* Use the `updateVersion.sh` script from `easysoa-distribution/` to update all of the POMs to the next version number
+* Update manually the .sh and .bat scripts, and the default "build.yaml" file
+
 ## Prerequisites
 
 Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). In short, you will need:
@@ -29,15 +48,15 @@ The set up is the same as above, but instead run the following command, from the
 
     buildr buildall packageall tgz
  
-## Task list
+### Task list
 
-### Global tasks
+#### Global tasks
 
 * `buildr buildall` builds all needed projects
 * `buildr packageall` creates an EasySOA folder including all components
 * `buildr tgz` creates a zip from the EasySOA package
 
-### Specific tasks
+#### Specific tasks
 
 This help is available from the command line, by typing `buildr help`.
 
