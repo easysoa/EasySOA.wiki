@@ -6,8 +6,8 @@
 
 ## Alternative solutions :
 
-* S1. OSGi.
-* S2. OSGi embedded in Nuxeo (sfermigier) : start a Felix Nuxeo, deploy FraSCAti bundles in it and write an adapter to access them.
+* S1. OSGi everywhere : nuxeo, frascati, frascati-based apps
+* S2. OSGi embedded in Nuxeo (sfermigier) : start a Felix Nuxeo, deploy FraSCAti bundles in it, and write an adapter to access them.
 * S3. FraSCAti embedded in Nuxeo (pmerle)
 * S4. Use a single FraSCAti for all needs, and access it in e.g. REST.
 
@@ -27,14 +27,14 @@ Underway at INRIA, for now though still uses a single shared classloader. A prot
 So it's rather a long term solution.
 
 ### S2
-P1 : I guess yes ?, P2 : I guess no, P3 : yes
+P1 : I guess yes ?, P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles), P3 : yes
 
 ### S3
-P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own and maven pom to be adapted with the right exlusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled)
+P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions), P2 : I guess no, P3 : not really (possible new lib conflicts have to be handled)
 
-Conflicts encountered between FraSCAti and Nuxeo up to now :
+Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
-* TODO...
+* **org.eclipse.jdt.core** (3.3.0.771 / 3.1.1-NXP-4284) : Solved at test time in [easysoa-registry-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-frascati/pom.xml) by using only FraSCAti's. First distribution test seem to point to further problems, **TODO** remove Nuxeo's first, **LATER** for jetty apply [NXP-4284](https://jira.nuxeo.com/browse/NXP-4284) on FraSCAti's. An intermediary test deployment (with Nuxeo WebEngine...) in [easysoa-registry-rest-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-rest-frascati/pom.xml) seems OK though.
 
 Other (non FraSCAti related) conflicts in Nuxeo :
 
