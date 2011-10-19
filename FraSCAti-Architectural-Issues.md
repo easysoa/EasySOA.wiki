@@ -36,3 +36,5 @@ domain.processComposite(new QName("nameOfTheScaComposite"), processingContext);
 ```
 
 Warning: The JAR must not be in the classpath running FraSCAti, e.g., with Maven don't not declare a dependency to the jar.
+
+**Question** mdutoo to pmerle : and what about shared libraries, ex. java business interfaces ? (One solution being not sharing business code but only (WSDL) service definitions)
