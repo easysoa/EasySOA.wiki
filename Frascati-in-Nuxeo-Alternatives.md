@@ -35,8 +35,10 @@ P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA
 Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
 * **org.eclipse.jdt.core** (3.3.0.771 / 3.1.1-NXP-4284)
- * Solved at test time by using only FraSCAti's by pmerle in easysoa-registry-frascati-wrapper with minimal dependencies, see #21. Then refactored OK to [easysoa-registry-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-frascati/pom.xml) with easysoa core and common FraSCAti bindings as dependencies and working SCA import using FraSCAti code. A web test deployment (with Nuxeo webapp, WebEngine, automation...) in [easysoa-registry-rest-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-rest-frascati/pom.xml) seems also OK.
- * First distribution test seems however to point to further problems, **TODO** remove Nuxeo's first, **LATER** for jetty apply [NXP-4284](https://jira.nuxeo.com/browse/NXP-4284) on FraSCAti's.
+ * Solved at test time by using only FraSCAti's by pmerle in easysoa-registry-frascati-wrapper with minimal dependencies, see [#21](https://github.com/easysoa/EasySOA/issues/21).
+ * Then refactored OK to [easysoa-registry-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-frascati/pom.xml) with easysoa core and common FraSCAti bindings as dependencies and working SCA import using FraSCAti code, see [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28)
+ * A web test deployment (with Nuxeo webapp, WebEngine, automation...) in [easysoa-registry-rest-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-rest-frascati/pom.xml) seems also OK (though not finished)
+ * Distribution test works after copying FraSCAti libraries, see again at the end of [#28](https://github.com/easysoa/EasySOA/issues/21). There is no apparent conflict between both jdt.core libraries, maybe because they reside in different classloaders (however if such conflict arise, try to remove Nuxeo's first and for jetty apply [NXP-4284](https://jira.nuxeo.com/browse/NXP-4284) on FraSCAti's).
 
 Other (non FraSCAti related) conflicts in Nuxeo :
 
