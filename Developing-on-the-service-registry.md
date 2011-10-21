@@ -1,18 +1,17 @@
 ## Development environment
 
-Check out the **easysoa-model-demo** project, do a `mvn eclipse:eclipse` at the root of the maven projects (in `plugins/`), import them all in Eclipse and you're ready to go !
+Check out the EasySOA repository, do a `mvn eclipse:eclipse` at the root of the maven projects (in `plugins/`), import them all in Eclipse and you're ready to go !
 
-In order to build and deploy the plugins, you can either:
+In order to build and deploy the service registry plugins, you can either:
 
-* Use [Buildr](Development Environment) (*recommended*). Check out the **easysoa-demo-dist** to the *same folder* as the other repository, configure your Nuxeo location in `build.yaml`, then build and deploy by typing `buildr nx_mvn nx_dist` from the easysoa-demo-dist folder.
-* Build them using the `buildPlugins.sh` (or `.bat`) script, them move the `target/plugins` contents to your Nuxeo plugins folder (`./nxserver/plugins`).
+* Use [Buildr](Development Environment) (*recommended*). Configure your Nuxeo location thanks to `easysoa-distribution/build.yaml`, then build and deploy by typing `buildr nx_mvn nx_dist` from the `easysoa-distribution` folder.
+* Build them using Maven (`mvn clean install` from the `easysoa-registry` folder), them move the `easysoa-registry/target` contents to your Nuxeo root folder.
 
 #### About the "nuxeo-ecm" project
 
 This pom project has only been set up to resolve compatibility issues between Nuxeo and Sonatype's M2Eclipse. You should keep this project open in your Eclipse workspace so that M2E refers to this projects `pom.xml`, and not to the "real one".
 
-If you're having errors in the **easysoa-demo-core-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
-
+If you're having errors in the **easysoa-registry-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
 
 ## Debugging
 
@@ -22,8 +21,8 @@ To debug Nuxeo, in bin/nuxeo.conf uncomment or adapt the following line :
 
 Then restart the server, connect your debugging environment (ex. Eclipse > Debug configurations... > Remote Application) to said local port (here 8787), and start placing breakpoints.
 
-
 ## Testing
+
 To test (with JUnit) Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
 
 ### Embedded Nuxeo using custom Feature annotations
@@ -49,4 +48,4 @@ Developing a new feature for the Service Registry implies one or more of :
    * Displaying it in Nuxeo's JSF interface
    * Developing new services
    * Exposing them as REST using the Nuxeo Web Engine
-   * External development using them : 
+   * External development using them
