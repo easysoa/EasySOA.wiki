@@ -44,7 +44,7 @@ Warning: The JAR must not be in the classpath running FraSCAti, e.g., with Maven
 * can be run on demand (command line, REST...),
 * [isolated classloaders](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues)
 
-Using it as deployment model of Light applications also impacts their development model. As said at [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28), we have to package in its zip all referenced classes and composites :
+Using it as deployment model of Light applications also impacts their development model. As said at [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28), we have to package in its zip **all referenced classes and composites** :
 
 * generic libraries (classes and composites) have to be put in the generic lib/ classloader
 * referenced business classes (ex. java interfaces of services consumed - possibly WSDL also ?) have to be put in the zip, possibly on the fly
