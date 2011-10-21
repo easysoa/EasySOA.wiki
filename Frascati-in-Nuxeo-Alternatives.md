@@ -34,7 +34,7 @@ So it's rather a long term solution.
 ### S3 Embedded FraSCAti
 * P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions),
 * P2 : I guess no,
-* P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (see below)
+* P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using [SCA applications](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues)
 
 Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
@@ -52,15 +52,3 @@ Other (non FraSCAti related) conflicts in Nuxeo :
 * P1 : yes,
 * P2 : no,
 * P3 : yes
-
-## About using SCA apps as deployment model
-**SCA applications** :
-
-* can be run on demand (command line, REST...),
-* [isolated classloaders](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues)
-
-Using it as deployment model of Light applications also impacts their development model. As said at [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28), we have to package in its zip all referenced classes and composites :
-
-* generic libraries (classes and composites) have to be put in the generic lib/ classloader
-* referenced business classes (ex. interfaces of services consumed) have to be put in the zip, possibly on the fly
-* and the same for "template business" classes and composites. If it were to scale up it would be bad (a lot of identical classes in memory), but given EasySOA Light's prototyping goals it is rather a safe choice. However that also means there is a clear distinction between developing an business app and developing a template app i.e. developing EasySOA itself, the last one's jars having to go in the lib/ directory.
