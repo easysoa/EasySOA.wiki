@@ -60,6 +60,6 @@ Other (non FraSCAti related) conflicts in Nuxeo :
 
 Using it as deployment model of Light applications also impacts their development model. As said at [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28), we have to package in its zip all referenced classes and composites :
 
- * generic libraries (classes and composites) have to be put in the generic lib/ classloader
- * referenced business classes (ex. interfaces of services consumed) have to be put in the zip, possibly on the fly
- * and the same for "template business" classes and composites. If it were to scale up it would be bad (a lot of identical classes in memory), but given EasySOA Light's prototyping goals it is rather a safe choice. However that also means there is a clear distinction between developing an business app and developing a template app i.e. developing EasySOA itself, the last one's jars having to go in the lib/ directory.
+* generic libraries (classes and composites) have to be put in the generic lib/ classloader
+* referenced business classes (ex. interfaces of services consumed) have to be put in the zip, possibly on the fly
+* and the same for "template business" classes and composites. If it were to scale up it would be bad (a lot of identical classes in memory), but given EasySOA Light's prototyping goals it is rather a safe choice. However that also means there is a clear distinction between developing an business app and developing a template app i.e. developing EasySOA itself, the last one's jars having to go in the lib/ directory.
