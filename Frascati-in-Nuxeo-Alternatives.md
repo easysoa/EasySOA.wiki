@@ -26,15 +26,15 @@ Underway at INRIA, for now though still uses a single shared classloader. A prot
 
 So it's rather a long term solution.
 
-### S2
+### S2 Embedded in OSGi
 * P1 : I guess yes ?
 * P2 : I guess no (save if FraSCAti apps can be deployed in separate OSGi bundles, **TODO pmerle** ?)
 * P3 : yes
 
-### S3
+### S3 Embedded FraSCAti
 * P1 : no (Nuxeo libs have to be used by FraSCAti instead of its own OR VICE VERSA and maven pom to be adapted with the right exclusions),
 * P2 : I guess no,
-* P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (whose classloaders [FraSCAti isolates](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues) - and what about apps being single jars ?)
+* P3 : not really (possible new lib conflicts have to be handled), save if app classes are named with EasySOA-managed unique identifiers (using prefixes...) or if using SCA apps (see below)
 
 Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
 
@@ -48,7 +48,17 @@ Other (non FraSCAti related) conflicts in Nuxeo :
 
 * when using Jersey as client library with FraSCAti tests in the httpmonitoring proxy, trying to put Nuxeo in (embedded) would make its use as client fail because of API differences (Nuxeo version is quite older). Solved by not using Jersey as a client library but Apache HTTP Client instead.
 
-### S4
+### S4 Remote FraSCAti
 * P1 : yes,
 * P2 : no,
 * P3 : yes
+
+## About using SCA apps as deployment model
+**SCA applications** :
+* can be run on demand (command line, REST...),
+* [isolated classloaders](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues)
+
+Using it as deployment model of Light applications also impacts their development model. As said at [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28), we have to package in its zip all referenced classes and composites :
+ * generic libraries (classes and composites) have to be put in the generic lib/ classloader
+ * referenced business classes (ex. interfaces of services consumed) have to be put in the zip, possibly on the fly
+ * and the same for "template business" classes and composites. If it were to scale up it would be bad (a lot of identical classes in memory), but given EasySOA Light's prototyping goals it is rather a safe choice. However that also means there is a clear distinction between developing an business app and developing a template app i.e. developing EasySOA itself, the last one's jars having to go in the lib/ directory.
