@@ -55,6 +55,7 @@ Other (non FraSCAti related) conflicts in Nuxeo :
 
 ## About using SCA apps as deployment model
 **SCA applications** :
+
 * can be run on demand (command line, REST...),
 * [isolated classloaders](https://github.com/easysoa/EasySOA/wiki/FraSCAti-Architectural-Issues)
 
