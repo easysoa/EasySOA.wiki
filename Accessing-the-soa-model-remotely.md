@@ -2,7 +2,7 @@
 
 ### EasySOA Discovery API
 
-This custom >REST API is used to create or update documents that are specific to the registry (Appli Impls, APIs, Services). More information on [[Discovery API Documentation]].
+This custom >REST API is used to create or update documents that are specific to the registry (Appli Impls, APIs, Services).
 
 #### Using the Discovery API Library
 
@@ -10,7 +10,7 @@ If your client is made in Java, the most simple way to use the API is through ou
 
 #### Using directly the Discovery REST API
 
-It is located at http://localhost:8080/nuxeo/site/easysoa. Example:
+It is located at http://localhost:8080/nuxeo/site/easysoa. More information on [[Discovery API Documentation]]. Example:
 
 * URL: **http://localhost:8080/nuxeo/site/easysoa/notification/service**
 * Method: **POST**
