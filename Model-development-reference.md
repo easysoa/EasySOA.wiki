@@ -4,7 +4,7 @@ The EasySOA model extends the base Nuxeo model, whose configuration is in the co
 
 The current EasySOA model (still alpha) is configured & available in [easysoa-model-demo-core] (https://github.com/easysoa/easysoa-model-demo) at :
 
-* property types : all schemas in [schemas] (https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core/src/main/resources/schemas)
+* property types : all schemas in [schemas] (https://github.com/easysoa/EasySOA/tree/master/plugins/easysoa-model-demo-core/src/main/resources/schemas)
 * document types : in [OSGI-INF/core-type-contrib.xml] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/main/resources/OSGI-INF/core-type-contrib.xml)
 * document layout : in [OSGI-INF/ecm-type-contrib.xml] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-core/src/main/resources/OSGI-INF/ecm-type-contrib.xml)
 
