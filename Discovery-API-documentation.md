@@ -1,6 +1,8 @@
 # Discovery API documentation
 
-Allows to upload any service registry-related information to the Nuxeo repository. Each call allows to register data related to either: an **application**, a **service API**, or a **service**.
+  * _For the stand-alone library, see [this page](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api)._
+
+This REST API allows to upload any service registry-related information to the Nuxeo repository. Each call allows to register data related to either: an **application**, a **service API**, or a **service**.
 
 _Document hierarchy reminder_: Services are always contained in Service APIs. Service APIs are either contained in Applications or other APIs.
 
