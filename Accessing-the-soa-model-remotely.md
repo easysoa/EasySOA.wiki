@@ -6,7 +6,7 @@ This custom API is used to create or update all document types specific to the r
 
 #### Using the Discovery API Library
 
-If your client is made in Java, the most simple way to use the API is through our API, which is [documented here](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api).
+If your client is made in Java, the most simple way to use the API is through our stand-alone library, which is [documented here](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api).
 
 #### Using directly the Discovery REST API
 
