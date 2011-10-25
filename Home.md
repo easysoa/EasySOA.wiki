@@ -49,6 +49,9 @@
 * [[Coding conventions and licensing]]
 * [[Used ports]]
 * [[Maven tips]]
+* Working with EasySOA
+ * [[Packaging Talend services samples]]
+ * [[Create mock for WSDL web services]]
 * **Issues**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
@@ -57,6 +60,4 @@
     * [[Frascati in Nuxeo Alternatives]]
 * [[List of prototyped features]]
 * [[EasySOA proxy use cases]]
-* Working with EasySOA
- * [[Packaging Talend services samples]]
- * [[Create mock for WSDL web services]]
+* [[Code processors]]
