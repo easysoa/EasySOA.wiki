@@ -1,6 +1,8 @@
+This is an output of [#65](https://github.com/easysoa/EasySOA/issues/65) "Service discovery by parsing implementation source code".
 
 ## sonar architecture
 sonar is
+
 * a plugin aggregator (findbugs...)
 * but also a core code analysis engine : squid http://www.developpez.net/forums/d922355/general-developpement/conception/usine-logicielle/qualimetrie/sonar-squid/
 
