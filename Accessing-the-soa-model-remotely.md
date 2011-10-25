@@ -2,18 +2,21 @@
 
 ### EasySOA Discovery API
 
-This custom API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). It is located at http://localhost:8080/nuxeo/site/easysoa.
+This custom API is used to create or update all document types specific to the registry (Appli Impls, APIs, Services). The way this API works is very close to the [Discovery](Discovery API) system. More information on [[Discovery API Documentation]].
 
-The way this API works is very close to the [Discovery](Discovery API) system. More information on [[Discovery API Documentation]].
+#### Using the Discovery API Library
 
-**Quick example: discover a new service**
+If your client is made in Java, the most simple way to use the API is through our API, which is [documented here](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api).
+
+#### Using directly the Discovery REST API
+
+It is located at http://localhost:8080/nuxeo/site/easysoa. Example:
 
 * URL: **http://localhost:8080/nuxeo/site/easysoa/notification/service**
 * Method: **POST**
 * Body: (Content-type: application/x-www-form-urlencoded)
 
             url=http://www.myapp.com/api/service&parentUrl=http://www.myapp.com/api&title=MyService
-
 
 ### Content Automation API
 
