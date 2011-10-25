@@ -10,13 +10,7 @@ If your client is made in Java, the most simple way to use the API is through ou
 
 #### Using directly the Discovery REST API
 
-It is located at http://localhost:8080/nuxeo/site/easysoa. More information on [[Discovery API Documentation]]. Example:
-
-* URL: **http://localhost:8080/nuxeo/site/easysoa/notification/service**
-* Method: **POST**
-* Body: (Content-type: application/x-www-form-urlencoded)
-
-            url=http://www.myapp.com/api/service&parentUrl=http://www.myapp.com/api&title=MyService
+It is located at http://localhost:8080/nuxeo/site/easysoa. More information on [[Discovery API Documentation]].
 
 ### Content Automation API
 
