@@ -2,7 +2,7 @@
 
 ### EasySOA Discovery API
 
-This custom >REST API is used to create or update documents that are specific to the registry (Appli Impls, APIs, Services).
+This custom REST API is used to create or update documents that are specific to the registry (Appli Impls, APIs, Services).
 
 #### Using the Discovery API Library
 
