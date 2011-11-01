@@ -9,6 +9,7 @@
   * [[The Service Registry]]
      * [[Importing an SCA model]]
      * [[Services Dashboard]]
+     * [[Collaborative features]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
   * [[Service Scaffolder]]
