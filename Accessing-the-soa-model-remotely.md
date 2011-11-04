@@ -13,9 +13,7 @@ This API is under development, so it may change in the future, and will address 
 
 Nuxeo has a standard REST API that easily allows extensive use of its features, like making queries and browsing the repository. Documentation is available on [[the Nuxeo wiki|https://doc.nuxeo.com/display/NXDOC/REST+API]].
 
-    http://localhost:8080/nuxeo/site/automation
-
-* Nuxeo provides a comprehensive Java client, on top of which we provide [a helper : AutomationHelper] (https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-rest/src/test/java/org/easysoa/test/rest/tools/automation/AutomationHelper.java)
+* Nuxeo provides a comprehensive Java client, on top of which we provide [a helper : AutomationHelper] (https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-core/src/main/java/org/easysoa/test/rest/AutomationHelper.java)
 * Nuxeo also provides a [python client library](http://doc.nuxeo.com/display/NXDOC/REST+API) - [samples](http://blogs.nuxeo.com/fermigier/2010/08/a-sample-python-library-for-the-nuxeo-content-automation-jsonrpc-api.html)
 * We also provide a few [node.js](http://nodejs.org) [samples](https://github.com/easysoa/easysoa-incubation-node/tree/master/nuxeo)
 
