@@ -50,15 +50,17 @@
 * [[Coding conventions and licensing]]
 * [[Used ports]]
 * [[Maven tips]]
+* [[EasySOA proxy use cases]]
 * Working with EasySOA
  * [[Packaging Talend services samples]]
  * [[Create mock for WSDL web services]]
-* **Issues**
+ * [[Making changes to the SOA model and API]]
+* Issues
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
   * [[EasySOA Light Architectural Issues]]
   * [[FraSCAti Architectural Issues]]
     * [[Frascati in Nuxeo Alternatives]]
-* [[List of prototyped features]]
-* [[EasySOA proxy use cases]]
-* [[Code processors]]
+  * [[List of prototyped features]]
+* Studies
+  * [[Code processors]]
