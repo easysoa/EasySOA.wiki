@@ -10,7 +10,7 @@
 * S1. OSGi everywhere : nuxeo, frascati, frascati-based apps
 * S2. OSGi embedded in Nuxeo (sfermigier) : start a Felix Nuxeo, deploy FraSCAti bundles in it, and write an adapter to access them.
 * S3. FraSCAti embedded in Nuxeo (pmerle)
-* S4. Use a single FraSCAti for all needs, and access it in e.g. REST.
+* S4. Use a single FraSCAti for all needs, and interact with it in e.g. REST & FraSCAti introspection.
 
 ## Concrete questions / problems to solve :
 
@@ -78,8 +78,11 @@ Conflicts encountered between FraSCAti and Nuxeo up to now (FraSCAti / Nuxeo) :
  * Solved at test time by using only FraSCAti's by pmerle in easysoa-registry-frascati-wrapper with minimal dependencies, see [#21](https://github.com/easysoa/EasySOA/issues/21). NB. If has to be resolved at runtime, for jetty apply [NXP-4284](https://jira.nuxeo.com/browse/NXP-4284) on FraSCAti's.
  * Then refactored OK to [easysoa-registry-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-frascati/pom.xml) with easysoa core and common FraSCAti bindings as dependencies and working SCA import using FraSCAti code, see [#28 Discovery by parsing SCA composite using FraSCAti parser](https://github.com/easysoa/EasySOA/issues/28)
  * A web test deployment (with Nuxeo webapp, WebEngine, automation...) in [easysoa-registry-rest-frascati](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-rest-frascati/pom.xml) seems also OK (though not finished)
- * however starting HTTP monitoring in Nuxeo brought problems (incomplete study, seems to disturb the Nuxeo core runtime)
- * Distribution test works after copying FraSCAti libraries, see again at the end of [#28](https://github.com/easysoa/EasySOA/issues/21), the only problem stemming from P3. There is no conflict between both jdt.core libraries, because they reside in different classloaders, from root to leaf : jdk ext - tomcat bootstrap - lib/ (with FraSCAti) - nxserver/lib, nxserver/bundles (Nuxeo) and nxserver/plugins (EasySOA)
+ * however starting HTTP monitoring in Nuxeo brought problems (incomplete study, seems to disturb the Nuxeo core runtime ?!)
+ * Distribution test works and FraSCAti-based SCA import works, when fully deployed. This means copying FraSCAti libraries, see again at the end of [#28](https://github.com/easysoa/EasySOA/issues/21), the only problem stemming from P3. There is no conflict between both jdt.core libraries, because they reside in different classloaders, from root to leaf : jdk ext - tomcat bootstrap - lib/ (with FraSCAti) - nxserver/lib, nxserver/bundles (Nuxeo) and nxserver/plugins (EasySOA)
+ * TODO NOK test environment (trying web explorer, start ; however import until generation OK)
+ * TODO NOK distribution web explorer start LinkageError, because of twice the same JAXR API jar. Removing one of them (Nuxeo's) brings about an HTTP port conflict problem.
+ * TODO NOK distribution pojo start NullPointerException because of JDT conflict. Maybe a strange classpath in  Juliac, ex. FileSystem.classpathNames regroups ALL jars from all dirs together (maybe solved by [latest one](http://websvn.ow2.org/filedetails.php?repname=fractal&path=%2Ftrunk%2Fjuliac%2Fmodule%2Fcompiler-jdt%2Fsrc%2Fmain%2Fjava%2Forg%2Fobjectweb%2Ffractal%2Fjuliac%2Fcompile%2Fjdt%2FCompileSupportImpl.java) ?) and CompileSupportImpl.classpath is `.:/data/home/jguillemotte/EasySOA-Workspace/easysoa/easysoa-distribution/easysoa/serviceRegistry/nxserver/lib:/data/home/jguillemotte/EasySOA-Workspace/easysoa/easysoa-distribution/easysoa/serviceRegistry/bin/bootstrap.jar`
 
 Other (non FraSCAti related) conflicts in Nuxeo :
 
