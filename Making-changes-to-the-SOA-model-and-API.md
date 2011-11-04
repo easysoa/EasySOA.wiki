@@ -2,7 +2,7 @@
 
 This page lists the different steps that might be needed when making changes to the model and the Discovery API.
 
-## Case 1: Adding/changing a new metadata from a document type
+## Case 1: Adding/changing a property from a document type
 
 #### Registry core
 
