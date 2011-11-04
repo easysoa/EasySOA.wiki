@@ -1,4 +1,4 @@
-## Available APIs
+## Available APIs and clients
 
 ### EasySOA Discovery API (Alpha)
 
