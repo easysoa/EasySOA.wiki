@@ -9,7 +9,7 @@ This custom REST API is used to create or update documents that are specific to 
 
 This API is under development, so it may change in the future, and will address a growing list of needs.
 
-### Content Automation API
+### Content Automation
 
 Nuxeo has a standard REST API that easily allows extensive use of its features, like making queries and browsing the repository. Documentation is available on [[the Nuxeo wiki|https://doc.nuxeo.com/display/NXDOC/REST+API]].
 
@@ -25,7 +25,7 @@ You can use Nuxeo Studio to [design a custom Content Automation operation chain]
 
 We plan to do that for a few interesting uses, so your ideas are welcome !
 
-### CMIS API
+### CMIS
 Nuxeo implements the CMIS API, which is a standard in the content management solution industry to foster interoperability between applications. It roughly involves ATOM PUB-like XML and POSTs. It may be a good choice if you're using a CMIS-compatible client such as Drupal and want to browse EasySOA content (and further document mashupping) from there.
 
 **The CMIS REST API**
