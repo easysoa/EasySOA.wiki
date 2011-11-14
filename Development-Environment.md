@@ -1,39 +1,40 @@
-For complete **distribution build instructions**, see the README of the `easysoa-demo-dist` repository:
-
-* [README.md, demo v1.0 (May 20, 2011)](https://github.com/easysoa/easysoa-demo-dist/blob/v1.0_20110520/README.md) 
-* [README.md, current version](https://github.com/easysoa/easysoa-demo-dist/blob/master/README.md) 
+_For complete **distribution instructions**, see [[Releasing EasySOA]]._
 
 The current page gives details about how to set up your development environment.
 
 ## System dependencies
 
-* required : git, openssh (for github), ruby (for buildr)
-* optional : vim (for conf files, or other shell editor), wget (for HTTP tests), gcc/make/automake/autoconf/python (if you choose to build node.js)
-* linux : get them using your favorite package manager
-* windows : install cygwin by getting it from http://www.cygwin.com/install.html and executing setup.exe, and configure it with said dependencies
+* **Required** : Oracle's JDK 6, Maven, node.js, git, openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
+* **Optional** : vim _(for conf files, or any other shell editor)_, wget _(for HTTP tests)_, gcc/make/automake/autoconf/python _(if you choose to build node.js)_
+
+### How to get them
+
+* On Linux : get them using your favorite package manager
+* Windows : install Cygwin by getting it from http://www.cygwin.com/install.html and executing setup.exe, and configure it with said dependencies
 
 ## git
 
-If you don't have one, generate your ssh identity :
+In order to learn how to set up Git, see: http://help.github.com/set-up-git-redirect
 
-linux :  
-do  
+If you don't have one, you need to generate your ssh identity.
+
+Linux : 
 
     ssh-keygen -t dsa  
 
-windows :
-in the cygwin shell do  
+Windows (in the cygwin shell):
 
     ssh-user-config  
 
-and copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
+And copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
 http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
 
-more at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
+More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 
 * **See also [[Git quickstart]]**
 
 ## Java
+
 Install JDK 6 : either
 
     sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
@@ -46,7 +47,7 @@ Install JDK 6 : either
 * and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
 
 ## node.js
-linux :
+**Linux** :
 
 * get and build it (requires gcc, autoconf, automake, python)  
 
@@ -59,12 +60,9 @@ do :
   
 * OR install it as packages
 
-windows :
+**Windows** : Official binaries are available from the [[official website]](http://nodejs.org/#download)
 
-* get and install binaries from http://node-js.prcn.co.cc/ (NB. uses its own cygwin)
-* OR ge the code and compile it with cygwin as in linux
-
-more at https://github.com/joyent/node/wiki/Installation
+* _More at https://github.com/joyent/node/wiki/Installation_
 
 ## Maven
 (to build frascati and nuxeo)
