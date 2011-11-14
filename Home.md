@@ -58,5 +58,6 @@
 * **Help with specific software**
   * [[Git Quickstart]]
   * [[Maven tips]]
-* **Studies**
-  * [[Code processors]]
+* **Miscellaneous**
+  * Study on [[Code processors]]
+  * [[Video recording process]]
