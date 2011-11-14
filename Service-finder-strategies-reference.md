@@ -2,7 +2,7 @@
 
 The [[Discovery by Browsing]] tool uses what we call the **"service finder"** to find services. The service finder is a REST service hosted in Nuxeo (the service registry) which tries to find as much information as possible on web services given an URL.
 
-* For the service finder documentation, see: 
+* For the service finder documentation, see: http://localhost:8080/nuxeo/site/easysoa
 
 ## Default 'strategies'
 
