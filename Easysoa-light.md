@@ -1,3 +1,5 @@
+# EasySOA Light Architecture
+
 **Light proxy Architecture :**
 
 The ligth proxy works with two components : the HTML form generator and the REST/SOAP proxy.
