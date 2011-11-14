@@ -9,7 +9,7 @@ The [[Discovery by Browsing]] tool uses what we call the **"service finder"** to
 The service finder combines several ways to find services the given URL. Each approach is registered as a "**strategy**", and anyone can contribute more of them. The default ones are:
 
 * **DirectAccessStrategy**: Finds a service if the given URL is a WSDL.
-* **ScrapingStrategy**: Finds services if the given URL contains links to WSDLs.
+* **ScrapingStrategy**: Finds services if the given URL contains HTML links to WSDLs.
 * **ContextStrategy** (currently mocked): Tries to recognize an application among a bank of known apps, then directly extract data from the service list page, if a such page exists.
 
 ## Contributing new strategies
