@@ -1,66 +1,62 @@
 [[/logo.png|height=80px]]
 
 ## Use EasySOA
-* [[Using the EasySOA demo v0.3|Demo v0.3 Doc]] / [[v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
-* Setting up specific EasySOA components only
+* **Setting up the EasySOA distribution**
+  * [[Using the EasySOA demo v0.3|Demo v0.3 Doc]] / [[v0.2|Demo v0.2 Doc]] / [[v0.1|Demo v0.1 Doc]]
+* **Setting up specific EasySOA components only**
   * [[Setting up the Service Registry]]
   * [[Setting up the Discovery by Browsing tool]]
-* Using specific EasySOA components
-  * [[The Service Registry]]
-     * [[Importing an SCA model]]
-     * [[Services Dashboard]]
-     * [[Collaborative features]]
+* **Using specific EasySOA components**
+  * **[[The Service Registry]]**: [[Importing an SCA model]], [[Services Dashboard]], [[Collaborative features]]
   * [[Discovery by Browsing]]
   * [[Discovery by Monitoring]]
   * [[Service Scaffolder]]
-* Customize EasySOA
-  * Add new properties or document types
-     * [[Model development reference]]
-  * Get the data in & out of the registry
-     * [[Bulk export]]
-     * [[Accessing the SOA model remotely]]
+* **Customizing EasySOA**
+  * Add new properties or document types: [[Making changes to the SOA model and API]]
+  * Get the data in & out of the registry: [[Accessing the SOA model remotely]], [[Bulk export]]
 
 ## Learn about the EasySOA architecture
 
-* [[Current global architecture]]
-* Service Registry architecture
-  * [[Model overview]]
-  * [[Discovery API]]
-  * [[SCA Import]]
-* [[EasySOA Light]]
-* [[Discovery by Monitoring architecture]]
+* **Global architecture**
+  * [[Current global architecture]]
+* **Components architecture**
+  * Service Registry architecture: [[Model overview]], [[Discovery API]], [[SCA Import]]
+  * [[EasySOA Light]]
+  * [[Discovery by Monitoring architecture]]
 
 ## Start contributing to EasySOA
 
-* [[Projects hierarchy]]
-* [[Development Environment]] / [[Git Quickstart]]
-* [[Releasing EasySOA]]
-* Developing specific EasySOA components
-  * [[Developing on the Service Registry]]
-  * [[Accessing the SOA model remotely]]
-* [[Developer FAQ]]
-* Developer reference
-  * EasySOA [[Model development reference]]
-  * [[Nuxeo quick reference]]
-* Project Management
-  * [Roadmap](https://github.com/easysoa/easysoa-model-demo/issues/milestones) / [Github issues](https://github.com/easysoa/easysoa-model-demo/issues)
-  * _Continuous Integration_ : only available to Open Wide for now
+* **What you need to know**
+  * [[Projects hierarchy]]
+  * [[Development Environment]]
+  * [[Coding conventions and licensing]]
+  * Project Management: [Roadmap](https://github.com/easysoa/easysoa-model-demo/issues/milestones), [Github issues](https://github.com/easysoa/easysoa-model-demo/issues), _Continuous Integration_ (only available to Open Wide for now)
+* **Miscellaneous**
+  * [[Developer FAQ]]
+  * [[Releasing EasySOA]]
 
 ## Developer wiki
-* [[Coding conventions and licensing]]
-* [[Used ports]]
-* [[Maven tips]]
-* [[EasySOA proxy use cases]]
-* Working with EasySOA
- * [[Packaging Talend services samples]]
- * [[Create mock for WSDL web services]]
- * [[Making changes to the SOA model and API]]
-* Issues
+
+* **Working with EasySOA**
+  * [[Accessing the SOA model remotely]]
+  * [[Packaging Talend services samples]]
+  * [[Create mock for WSDL web services]]
+  * [[Used ports]]
+* **Developing on the Service Registry**
+  * [[Developing on the Service Registry]]
+  * [[Making changes to the SOA model and API]]
+  * [[Service finder strategies reference]]
+  * [[Nuxeo quick reference]]
+* **Issues and discussion**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
   * [[EasySOA Light Architectural Issues]]
   * [[FraSCAti Architectural Issues]]
     * [[Frascati in Nuxeo Alternatives]]
   * [[List of prototyped features]]
-* Studies
+  * [[EasySOA proxy use cases]]
+* **Help with specific software**
+  * [[Git Quickstart]]
+  * [[Maven tips]]
+* **Studies**
   * [[Code processors]]
