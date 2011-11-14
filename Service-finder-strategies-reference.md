@@ -6,7 +6,7 @@ The [[Discovery by Browsing]] tool uses what we call the **"service finder"** to
 
 ## Default 'strategies'
 
-The service finder combines several way to find services the given URL. Each approach is registered as a "strategy", and anyone can contribute more of them. The default ones are:
+The service finder combines several ways to find services the given URL. Each approach is registered as a "**strategy**", and anyone can contribute more of them. The default ones are:
 
 * **DirectAccessStrategy**: Finds a service if the given URL is a WSDL.
 * **ScrapingStrategy**: Finds services if the given URL contains links to WSDLs.
