@@ -13,6 +13,7 @@ The current page gives details about how to set up your development environment.
 * windows : install cygwin by getting it from http://www.cygwin.com/install.html and executing setup.exe, and configure it with said dependencies
 
 ## git
+
 If you don't have one, generate your ssh identity :
 
 linux :  
@@ -29,6 +30,8 @@ and copy the generated .ssh/ files to your home, and there in ssh/ because eclip
 http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
 
 more at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
+
+* **See also [[Git quickstart]]**
 
 ## Java
 Install JDK 6 : either
