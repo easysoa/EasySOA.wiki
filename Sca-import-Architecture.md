@@ -20,12 +20,11 @@ Parses any `.composite` (The composite can be included in a JAR or a ZIP file) f
 The `.composite` parsing is done using something close to the [[visitor pattern|http://en.wikipedia.org/wiki/Visitor_pattern]]: the XML parsing is done once, and several visitor implementations are used to handle each piece of information as they come. There is one visitor per tag type.
 
 The package containing all SCA-related sources is **org.easysoa.sca**. this package is distributed between three different bundles (See the description in the sources location section) : 
-* easysoa-registry-api-frascati
-* easysoa-registry-core
-* easysoa-registry-frascati
+* easysoa-registry-api-frascati.
+* easysoa-registry-core.
+* easysoa-registry-frascati.
 
-
-
+Main classes or interfaces :
 * _SCAImportBean_ is used to handle web requests.
 * _SCAImporter_ is used by the bean to effectively import the SCA contents, by parsing the XML and call all visitors each time a tag of interest is found.
 * _SCAVisitor_
