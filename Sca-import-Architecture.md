@@ -1,3 +1,12 @@
+
+Writing in progress
+
+
+***
+***
+# Obsolte informations about Sca Import
+
+
 ## Sources location
 
 The source code is available in the [easysoa-model-demo](https://github.com/easysoa/easysoa-model-demo) repository. All code regarding SCA import is located in the [[plugins/easysoa-model-demo-core|https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core]] Maven project, except for the XHTML file (in [[plugins/easysoa-model-demo-web|https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-web]]).
