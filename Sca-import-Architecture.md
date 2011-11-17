@@ -27,9 +27,14 @@ The package containing all SCA-related sources is **org.easysoa.sca**. this pack
 
 Main classes or interfaces :
 
-* _SCAImportBean_ is used to handle web requests.
-* _SCAImporter_ is used by the bean to effectively import the SCA contents, by parsing the XML and call all visitors each time a tag of interest is found.
-* _SCAVisitor_
+_SCAImportBean_ is used to handle web requests send from the SCA import web page. This bean use a sca importer to parse the composite and register found services.
+_SCAImporter_ is the interface implemented by the sca importers. There are 3 differents importers : 
+
+* XMLScaImporter : used by the bean to effectively import the SCA contents, by parsing the XML and call all visitors each time a tag of interest is found.
+* FraSCAtiScaImporter : Used to parse the composite with the FraSCAti parsing mechanism. The found services are registered by using the Nuxeo core API.
+* APIFrascatiImporter : Use also the FraSCAti parsing mechanism and use the REST API contained in the [[easysoa-registry-api|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api]] bundle.
+
+_SCAVisitor_ is the common interface for the binding visitors. A binding visitor is called each time a service is found by the sca importer.
 
 
 ***
