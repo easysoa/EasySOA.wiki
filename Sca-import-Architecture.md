@@ -4,7 +4,7 @@ The source code for SCA import is distributed in several Maven projects :
 * [[easysoa-registry-api-frascati|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api-frascati]] : Contains classes with no Nuxeo dependencies. This project contains an API which can be used to import SCA with the FraSCAti parser using a REST API to register discovered services in an EasySOA embeded Nuxeo engine or with an external Nuxeo engine.
 * [[easysoa-registry-core|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-core]] : Contains an XML SCA importer. This importer parse directly the composite file and use the Nuxeo core API to register the discovered stuff. This importer works only with an embeded Nuxeo engine.
 * [[easysoa-registry-frascati|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-frascati]] : Contains a FraSCAti SCA importer which use the Nuxeo core API. This importer works only with an EasySOA embeded Nuxeo engine.
-* [[plugins/easysoa-model-demo-web|https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-web]] : Contains the XHTML file to display a import form in Nuxeo.
+* [[easysoa-registry-web|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-web]] : Contains the XHTML file to display a import form in Nuxeo.
 
 ***
 # Obsolete informations about Sca Import
