@@ -39,6 +39,7 @@ Each time a service or a reference is found in the composite, a corresponding vi
 Main classes or interfaces :
 
 _SCAImportBean_ is used to handle web requests send from the SCA import web page. This bean use a sca importer to parse the composite and register found services.
+
 _SCAImporter_ is the interface implemented by the sca importers. There are 3 differents importers : 
 
 * XMLScaImporter : used by the bean to effectively import the SCA contents, by parsing the XML and call all visitors each time a tag of interest is found.
@@ -46,7 +47,9 @@ _SCAImporter_ is the interface implemented by the sca importers. There are 3 dif
 * APIFrascatiImporter : Use also the FraSCAti parsing mechanism and use the REST API contained in the [[easysoa-registry-api|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api]] bundle.
 
 _SCAVisitor_ is the common interface for the binding visitors. A binding visitor is called each time a service is found by the sca importer.
+
 _FraSCAtiService_ is the FraSCAti component registered in Nuxeo, this component is charged to start the FraSCAti instance inside Nuxeo.
+
 _ParsingProcessingContext_ : It is a custom processing context used to transform checking errors in warnings. FraSCAti uses processing contexts to make several operations : parse, check, generate, compile, instantiate, complete, start ... This custom processing context is based on the [[delegation pattern|http://en.wikipedia.org/wiki/Delegation_pattern]].
 
 ***
