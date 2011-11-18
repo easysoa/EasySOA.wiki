@@ -25,6 +25,10 @@ The package containing all SCA-related sources is **org.easysoa.sca**. this pack
 * easysoa-registry-core.
 * easysoa-registry-frascati.
 
+[[ScaImportForm.png]]
+
+The import can be done by the HTML form available in Nuxeo. Choose a composite or a jar containing a composite file an click 
+
 Main classes or interfaces :
 
 _SCAImportBean_ is used to handle web requests send from the SCA import web page. This bean use a sca importer to parse the composite and register found services.
@@ -35,6 +39,8 @@ _SCAImporter_ is the interface implemented by the sca importers. There are 3 dif
 * APIFrascatiImporter : Use also the FraSCAti parsing mechanism and use the REST API contained in the [[easysoa-registry-api|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api]] bundle.
 
 _SCAVisitor_ is the common interface for the binding visitors. A binding visitor is called each time a service is found by the sca importer.
+
+
 
 
 ***
