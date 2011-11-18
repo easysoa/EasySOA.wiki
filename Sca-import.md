@@ -27,7 +27,14 @@ The package containing all SCA-related sources is **org.easysoa.sca**. this pack
 
 [[ScaImportForm.png]]
 
-The import can be done by the HTML form available in Nuxeo. Choose a composite or a jar containing a composite file an click 
+The import can be done by the HTML form available in Nuxeo. Choose a composite or a jar containing a composite file and click on the import button. The request is end to a SCAImportBean. This bean get informations form the user interface and pass them to a SCA importer. A ScaImporterComponent act as a factory to create the required importer. The importers are registered as Nuxeo contributions and are stored in an available importer list.
+
+The composite analysis is done by the importer. At this time, there are 2 kinds of importers : 
+
+* XML analysis : Done with an XML analisys of the composite file.
+* FraSCAti analysis : Done with the FraSCAti engine.
+
+Each time a service or a reference is found in the composite, a corresponding visitor is called and the service or the reference is registered in the Nuxeo model.
 
 Main classes or interfaces :
 
@@ -39,9 +46,6 @@ _SCAImporter_ is the interface implemented by the sca importers. There are 3 dif
 * APIFrascatiImporter : Use also the FraSCAti parsing mechanism and use the REST API contained in the [[easysoa-registry-api|https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api]] bundle.
 
 _SCAVisitor_ is the common interface for the binding visitors. A binding visitor is called each time a service is found by the sca importer.
-
-
-
 
 ***
 # Obsolete informations about Sca Import
