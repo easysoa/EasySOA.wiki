@@ -1,5 +1,9 @@
 # Getting a CoreSession in nuxeo
 
+## Through an event listener's context
+
+Any _document_ event holds an event context which is a **DocumentEventContext** instance. It is then ensured to contain a CoreSession (not always the case with other event contexts).
+
 ## Through a Seam context
 
 CoreSessions can be injected on a Bean, example:
