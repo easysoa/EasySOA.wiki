@@ -2,7 +2,21 @@
 
 ## Through an event listener's context
 
-Any _document_ event holds an event context which is a **DocumentEventContext** instance. It is then ensured to contain a CoreSession (not always the case with other event contexts).
+Any _document_ event holds an event context which is a **DocumentEventContext** instance. It is then ensured to contain a CoreSession (not always the case with other event contexts). Example:
+
+<pre>
+public class ServiceAPIListener implements EventListener {
+
+    public void handleEvent(Event event) {
+        EventContext ctx = event.getContext();
+        if (!(ctx instanceof DocumentEventContext)) {
+            return;
+        }
+        CoreSession session = ctx.getCoreSession();
+        ....
+    }
+}
+</pre>
 
 ## Through a Seam context
 
