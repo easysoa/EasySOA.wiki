@@ -1,0 +1,81 @@
+# Getting a CoreSession in nuxeo
+
+## Through a Seam context
+
+CoreSessions can be injected on a Bean, example:
+
+<pre>
+@Name("easysoaImport")
+@Scope(ScopeType.CONVERSATION)
+@Install(precedence = Install.FRAMEWORK)
+public class ScaImportBean {
+
+    private static Log log = LogFactory.getLog(ScaImportBean.class);
+
+    @In(create = true, required = false)
+    CoreSession documentManager;
+
+    ....
+}
+</pre>
+
+## Through a Restlet request
+
+Example from the EasySOA discovery API (in the *easysoa-registry-rest* bundle):
+
+<pre>
+@Path("easysoa/discovery")
+public class DiscoveryRest {
+
+    @POST
+    @Path("/appliimpl")
+    @Consumes(MediaType.APPLICATION_FORM_URLENCODED)
+    @Produces(MediaType.APPLICATION_JSON)
+    public Object doPostAppliImpl(@Context HttpContext httpContext, @Context HttpServletRequest request) throws Exception {
+        CoreSession session = SessionFactory.getSession(request);
+        ......
+    }
+
+}
+</pre>
+
+
+
+## By opening a repository manually
+
+Example from *org.nuxeo.ecm.platform.mail.listener.MailEventListener*:
+
+<pre>
+            // open a system session
+            loginContext = Framework.login();
+            RepositoryManager mgr = Framework.getService(RepositoryManager.class);
+            Repository repository = mgr.getDefaultRepository();
+            if (repository != null) {
+                coreSession = repository.open();
+            }
+</pre>
+
+Note: other login() functions are also available, including `login(String username, Object password)`.
+
+In the case of events triggered by the **scheduler** (Quartz), we can use the username from the EventContext's Principal instance.
+
+## Via an "UnrestrictedSessionRunner"
+
+Create a class that extends *org.nuxeo.ecm.core.api.UnrestrictedSessionRunner*, then launch it by using the runUnrestricted() method. See for example the *EasySOAInitComponent + DomainInit* use:
+
+<pre>
+      new DomainInit(defaultRepository.getName()).runUnrestricted();
+</pre>
+
+<pre>
+public class DomainInit extends UnrestrictedSessionRunner {
+    public DomainInit(String repositoryName) {
+        super(repositoryName);
+    }
+    public void run() throws ClientException {
+        DocumentModel root = session.getChildren(
+                this.session.getRootDocument().getRef()).get(0);
+        .....
+    }
+}
+</pre>
