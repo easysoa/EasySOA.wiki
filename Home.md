@@ -47,6 +47,7 @@
   * [[Making changes to the SOA model and API]]
   * [[Service finder strategies reference]]
   * [[Nuxeo quick reference]]
+    * [[Getting a CoreSession in Nuxeo]]
 * **Issues and discussion**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
