@@ -1,6 +1,13 @@
 # Getting a CoreSession in nuxeo
 
-## Through an event listener's context
+* <a href="#el">Through an event listener's context</a>
+* <a href="#seam">Through a Seam context</a>
+* <a href="#restlet">Through a Restlet context</a>
+* <a href="#open">By opening a repository manually</a>
+* <a href="#runner">Via an "UnrestrictedSessionRunner"</a>
+* <a href="#we">Through the WebEngine context</a>
+
+## <a name="el" />Through an event listener's context
 
 Any _document_ event holds an event context which is a **DocumentEventContext** instance. It is then ensured to contain a CoreSession (not always the case with other event contexts). Example:
 
@@ -18,7 +25,7 @@ public class ServiceAPIListener implements EventListener {
 }
 </pre>
 
-## Through a Seam context
+## <a name="seam" />Through a Seam context
 
 CoreSessions can be injected on a Bean, example:
 
@@ -37,7 +44,7 @@ public class ScaImportBean {
 }
 </pre>
 
-## Through a Restlet request
+## <a name="restlet" />Through a Restlet request
 
 Example from the EasySOA discovery API (in the *easysoa-registry-rest* bundle):
 
@@ -57,9 +64,7 @@ public class DiscoveryRest {
 }
 </pre>
 
-
-
-## By opening a repository manually
+## <a name="open" />By opening a repository manually
 
 Example from *org.nuxeo.ecm.platform.mail.listener.MailEventListener*:
 
@@ -77,7 +82,7 @@ Note: other login() functions are also available, including `login(String userna
 
 In the case of events triggered by the **scheduler** (Quartz), we can use the username from the EventContext's Principal instance.
 
-## Via an "UnrestrictedSessionRunner"
+## <a name="runner" />Via an "UnrestrictedSessionRunner"
 
 Create a class that extends *org.nuxeo.ecm.core.api.UnrestrictedSessionRunner*, then launch it by using the runUnrestricted() method. See for example the *EasySOAInitComponent + DomainInit* use:
 
@@ -98,6 +103,6 @@ public class DomainInit extends UnrestrictedSessionRunner {
 }
 </pre>
 
-## Through the WebEngine context
+## <a name="we" />Through the WebEngine context
 
 Any Resource registered by a WebEngineModule can access a `WebContext` object which holds a CoreSession.
