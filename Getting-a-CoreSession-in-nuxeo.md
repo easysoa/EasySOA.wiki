@@ -82,4 +82,4 @@ public class DomainInit extends UnrestrictedSessionRunner {
 
 ## Through the WebEngine context
 
-Any Resource can access a `WebContext` object which holds a CoreSession.
+Any Resource registered by a WebEngineModule can access a `WebContext` object which holds a CoreSession.
