@@ -47,13 +47,13 @@
   * [[Making changes to the SOA model and API]]
   * [[Service finder strategies reference]]
   * [[Nuxeo quick reference]]
-    * [[Getting a CoreSession in Nuxeo]]
+     * [[Getting a CoreSession in Nuxeo]]
 * **Issues and discussion**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
   * [[EasySOA Light Architectural Issues]]
   * [[FraSCAti Architectural Issues]]
-    * [[Frascati in Nuxeo Alternatives]]
+     * [[Frascati in Nuxeo Alternatives]]
   * [[List of prototyped features]]
   * [[EasySOA proxy use cases]]
 * **Help with specific software**
