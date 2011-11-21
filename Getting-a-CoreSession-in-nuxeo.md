@@ -6,6 +6,7 @@
 * <a href="#open">By opening a repository manually</a>
 * <a href="#runner">Via an "UnrestrictedSessionRunner"</a>
 * <a href="#we">Through the WebEngine context</a>
+* <a href="#test">In tests: by dependency injection</a>
 
 ## <a name="el" />Through an event listener's context
 
@@ -106,3 +107,18 @@ public class DomainInit extends UnrestrictedSessionRunner {
 ## <a name="we" />Through the WebEngine context
 
 Any Resource registered by a WebEngineModule can access a `WebContext` object which holds a CoreSession.
+
+## <a name="test" />In tests: by dependency injection
+
+Use the *@Inject* annotation:
+
+<pre>
+@RunWith(FeaturesRunner.class)
+@Features(EasySOACoreTestFeature.class)
+@RepositoryConfig(type=BackendType.H2, user = "Administrator", init=EasySOARepositoryInit.class)
+public class DocumentServiceTest {
+    @Inject DocumentService docService;
+    @Inject CoreSession session;
+    ....
+}
+</pre>
