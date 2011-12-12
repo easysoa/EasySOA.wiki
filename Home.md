@@ -10,15 +10,16 @@
   * **[[The Service Registry]]**:
      * [[Services Dashboard]],
      * [[Collaborative features]]
-     * Environments
   * Service Discovery :
      * (Design) [[Importing an SCA model]], 
      * (Runtime) [[Discovery by Browsing]],
      * (Runtime) [[Discovery by Monitoring]]
+     * (Runtime) Discovery at runtime startup
   * Testing :
      * [[Service Scaffolder]]
      * Exchange record, replay & more (upcoming)
   * SOA development
+     * Publishing and forking environments
      * SOA sanity check dashboard
 * **Customizing EasySOA**
   * Add new properties or document types: [[Making changes to the SOA model and API]]
