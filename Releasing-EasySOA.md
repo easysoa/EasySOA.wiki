@@ -1,5 +1,13 @@
 ## Release process
 
+### 0. FraSCAti release
+
+Normally the latest FraSCAti release should be used. However, custom releases may have to be built, for milestones depending on FraSCAti snapshots or to handle specific problems such as version conflicts. Here is what to do :
+
+* get the latest FraSCAti snapshot from SVN
+* remove frascati-bpel, because of conflict on easywsdl (uses version 3 whereas proxy-scaffolder uses 2.1, see TODO)
+* build a FraSCAti release
+
 ### 1. Github repository
 
 * Make sure all issues are either closed or postponed to another milestone
