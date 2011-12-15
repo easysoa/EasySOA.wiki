@@ -8,6 +8,7 @@ The goals of this dashboard are:
 
 * To provide an overview of the services, from both your workspace and the Master environment (i.e. staging/production). Each service from your workspace lists:
    * Its 'reference' service (= the service from the Master environment we are matching it against)
+   * Its lifecycle state (either 'newly discovered', 'approved' or 'missing')
    * Its detailed validation state
 * To view what is missing/needed to allow for the workspace to be eventually published to the Master environment
 * To manage the reference links and in general the environment, after a session of service discovery.
