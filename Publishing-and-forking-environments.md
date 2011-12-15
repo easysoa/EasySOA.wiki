@@ -14,7 +14,7 @@ The published services can now be found under the "Environment" node (you might 
 
 ## Forking a published environment (section)
 
-In order to ease the SOA evolutions, we introduced the idea of "forking" an environment. This allows to create a brand new workspace based on any published environment: just browse to the root of any environment and press the "Create fork" button.
+In order to ease the SOA evolutions, we introduced the idea of "forking" an environment. This allows to create a brand new workspace based on any published environment: just browse to the root of any environment and press the "Fork workspace" button.
 
 <img src="img/environments/forking.jpg" />
 
