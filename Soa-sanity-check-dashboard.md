@@ -1,6 +1,6 @@
 # SOA sanity check dashboard
 
-Starting with the 0.4 demo version, you can access an SOA dashboard from the EasySOA welcome page (http://localhost:8083/easysoa). Look for the "Dashboard" link to access it.
+Starting with the 0.4 demo version, you can access an SOA dashboard from the EasySOA welcome page ([[http://localhost:8083/easysoa]]). Look for the "Dashboard" link to access it.
 
 ## Purpose
 
@@ -31,4 +31,10 @@ Just click on the name of one service from your workspace (plus, if needed, one 
 * **Approve service**: Approves a newly discovered service as part of the workspace.
 * **Remove service**: Removes a newly discovered service that you don't need.
 * **Mask service**: Hides a newly discovered service. The difference with removing it is that it won't appear again if it's re-discovered.
+
+### Correlation
+
+When a service doesn't have a reference, clicking on link will provide you information about which service(s) match yours the most. When a service is discovered, this correlation algorithm is also applied, and can lead to automatically create references if the correlation rate is high enough.
+
+<img src="img/web/dashboard-correlation.jpg" />
 * **Reset service**: Sets a service back to a "newsly discovered" state.
