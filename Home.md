@@ -14,13 +14,13 @@
      * (Design) [[Importing an SCA model]], 
      * (Runtime) [[Discovery by Browsing]],
      * (Runtime) [[Discovery by Monitoring]]
-     * (Runtime) Discovery at runtime startup
+     * (Runtime) [[Discovery at runtime startup]]
   * Testing :
      * [[Service Scaffolder]]
-     * Exchange record, replay & more (upcoming)
+     * [[Exchange record, replay & more]] (upcoming)
   * SOA development
-     * Publishing and forking environments
-     * SOA sanity check dashboard
+     * [[Publishing and forking environments]]
+     * [[SOA sanity check dashboard]]
 * **Customizing EasySOA**
   * Add new properties or document types: [[Making changes to the SOA model and API]]
   * Get the data in & out of the registry: [[Accessing the SOA model remotely]], [[Bulk export]]
