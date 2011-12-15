@@ -2,7 +2,7 @@
 
 **About environments**: The SOA model embedded in EasySOA aims at supporting several "environments", i.e. several versions of the SOA deployed at different places for different purposes. In most cases, we would have the staging or production environment that will serve as a reference (_"Master" environment_), and various developer environments, that contain a subset of the SOA services, that replace real services by mocks for testing, etc.
 
-# Publishing an environment workspace
+## Publishing an environment workspace
 
 The first document level under the "Service Registry" consists of workspaces. Each one matches an environment we're working on. Each workspace can be "published", meaning that we'll take a snapshot of the SOA model and consider it's the existing one (in the future, we'll work on being able to actually deploy services).
 
@@ -12,7 +12,7 @@ In order to do that, just browse to the workspace you want to publish, and click
 
 The published services can now be found under the "Environment" node (you might need to presh "refresh").
 
-# Forking a published environment (section)
+## Forking a published environment (section)
 
 In order to ease the SOA evolutions, we introduced the idea of "forking" an environment. This allows to create a brand new workspace based on any published environment: just browse to the root of any environment and press the "Create fork" button.
 
