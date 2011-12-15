@@ -19,7 +19,7 @@ The user you are logging as must have a personal workspace, created by forking a
 
 ## Usage
 
-Just browse to the dashboard page to view your services' state:
+Just browse to the dashboard page to view your services' state. Move your mouse above a small red spot (indicating a failed validation) to view its error message.
 
 <img src="img/web/dashboard.jpg" />
 
