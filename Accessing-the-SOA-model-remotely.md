@@ -7,7 +7,7 @@
 This custom REST API is used to create or update documents that are specific to the registry (Appli Impls, APIs, Services).
 
 * **Using the Discovery API Library**: If your client is made in Java, the most simple way to use the API is through our stand-alone library, which is [documented here](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api).
-* **Using directly the Discovery REST API**: The full documentation is located at http://localhost:8080/nuxeo/site/easysoa. More information on [[Discovery API Documentation]].
+* **Using directly the Discovery REST API**: The full documentation is located at http://localhost:8080/nuxeo/site/easysoa. More information on [[Discovery REST API Documentation]].
 
 This API is under development, so it may change in the future, and will address a growing list of needs.
 
