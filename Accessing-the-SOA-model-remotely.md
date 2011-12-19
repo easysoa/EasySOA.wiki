@@ -1,3 +1,5 @@
+# Accessing the SOA model remotely
+
 ## Available APIs and clients
 
 ### EasySOA Discovery API (Alpha)
