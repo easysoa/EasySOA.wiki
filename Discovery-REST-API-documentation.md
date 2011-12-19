@@ -1,4 +1,4 @@
-# Discovery API documentation
+# Discovery REST API documentation
 
 _For the full documentation, browse to your Nuxeo setup at http://localhost:8080/nuxeo/site/easysoa_
 
