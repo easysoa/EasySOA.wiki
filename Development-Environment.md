@@ -122,7 +122,7 @@ with a few useful plugins :
 * SOA Client for Firefox
 * REST Client for Firefox
 * Firebug
-* put tabs to sleep when not used https://addons.mozilla.org/en-US/firefox/addon/bartab/
+* let unused tabs sleep : [in Firefox 8](http://philikon.wordpress.com/2011/12/02/the-future-of-bartab/) or [before Firefox 4 (bartab)](https://addons.mozilla.org/en-US/firefox/addon/bartab/)
 
 ### Others
 
