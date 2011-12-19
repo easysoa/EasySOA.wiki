@@ -1,10 +1,10 @@
-# Discovery architecture
+# Discovery API
 
 In order to gather information on the SOA, EasySOA offers an API allowing to register or fetch services and other specific document types of the registry. It is primarily used by the various service discovery components.
 
 ## Architecture
 
-### API
+### Java API
 
 The EasySOA API is made available through an unified interface available both from Nuxeo and any remote Java client. Access to this interface can be gained through two implementations of the factory pattern:
 
