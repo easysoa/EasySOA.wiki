@@ -2,9 +2,9 @@
 
 In order to gather information on the SOA, EasySOA offers an API allowing to register or fetch services and other specific document types of the registry. It is primarily used by the various service discovery components.
 
-* See also [[Accessing the SOA model remotely]]
-
 ## Architecture
+
+### API
 
 The EasySOA API is made available through an unified interface available both from Nuxeo and any remote Java client. Access to this interface can be gained through two implementations of the factory pattern:
 
@@ -18,6 +18,10 @@ The interfaces can be found in the `easysoa-registry-api/easysoa-registry-api-co
 * **org.easysoa.doctypes.***: Various classes that especially contain the properties of each doctype
 
 When accessing properties through the **EasySOADocument.getProperty()** method, you can build the properties keys using the doctype constants, e.g. `Service.SCHEMA_PREFIX + Service.PROP_URL`.
+
+### REST services
+
+* See also [[Accessing the SOA model remotely]]
 
 ## Code samples
 
