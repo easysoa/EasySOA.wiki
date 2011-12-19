@@ -8,11 +8,11 @@
   * [[Setting up the Discovery by Browsing tool]]
 * **Using specific EasySOA components**
   * **[[The Service Registry]]**:
-     * [[Services Dashboard]],
+     * [[Services Dashboard]]
      * [[Collaborative features]]
   * Service Discovery :
-     * (Design) [[Importing an SCA model]], 
-     * (Runtime) [[Discovery by Browsing]],
+     * (Design) [[Importing an SCA model]]
+     * (Runtime) [[Discovery by Browsing]]
      * (Runtime) [[Discovery by Monitoring]]
      * (Runtime) [[Discovery at runtime startup]]
   * Testing :
