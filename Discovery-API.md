@@ -21,7 +21,9 @@ When accessing properties through the **EasySOADocument.getProperty()** method, 
 
 ### REST services
 
-* See also [[Accessing the SOA model remotely]]
+A REST interface is provided by EasySOA, as a supplement to the REST Automation API made by Nuxeo. It is mainly used by our remote implementation of the EasySOA API, but can be used as well by any remote client.
+
+* See [[Accessing the SOA model remotely]]
 
 ## Code samples
 
