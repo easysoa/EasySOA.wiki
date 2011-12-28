@@ -2,8 +2,8 @@
 
 The registry is based on three document types:
 
- * The "Service" doctype represents the specifications/documentation of a single service.
- * "Service API" is an aggregation of services. In the case of SOAP services, it can store and parse a WSDL file.
+ * The "Service" doctype represents the specifications/documentation of a single service. For instance, in the case of SOAP services, it can store and parse a WSDL file.
+ * "Service API" is an aggregation of services. There can be several root service APIs on an application, each catering to a different business domain (which can be technical, e.g. if the application is a generic framework).
  * "Appli Impl" stands for an application, i.e. the services root. It is called "application implementation" in contrast to "business application" (technical, concrete vs business-oriented information).
 
 The registry arborescence is made to reflect the different aggregations : Applications contain APIs, and APIs contain either Services or other, lower level APIs.
