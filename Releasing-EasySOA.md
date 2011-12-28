@@ -29,7 +29,7 @@ Normally the latest FraSCAti release should be used. However, custom releases ma
 
 ### Prerequisites
 
-Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/easysoa-model-demo/wiki/Development-Environment). In short, you will need:
+Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/EasySOA/wiki/Development-Environment). In short, you will need:
 
 * Sun's 1.6 Java JDK
 * Maven 2
