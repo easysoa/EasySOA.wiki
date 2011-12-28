@@ -39,6 +39,7 @@
 * **What you need to know**
   * [[Projects hierarchy]]
   * [[Development Environment]]
+  * [[Building EasySOA]]
   * [[Coding conventions and licensing]]
   * Project Management: [Roadmap](https://github.com/easysoa/EasySOA/issues/milestones), [Github issues](https://github.com/easysoa/EasySOA/issues), _Continuous Integration_ (only available to Open Wide for now)
 * **More information**
