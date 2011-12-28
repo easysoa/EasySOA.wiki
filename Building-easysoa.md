@@ -4,6 +4,8 @@ TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://g
 # Building dependencies : FraSCAti
 Note : we'll try to make this part easier or even remove it.
 
+TODO put here FraSCAti build info from https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
+
 TODO put here workarounds from https://github.com/easysoa/EasySOA/issues/80
 
 # Building
