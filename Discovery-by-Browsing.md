@@ -6,8 +6,25 @@ The goal is to help business users find and tag services that are interesting to
 ## How it works
 It takes the form of a 'browser in the browser'. It automatically finds WSDL files while the user navigates, extracts business information about it such as the business application where it was found (taken from the title of the browsed page), then makes him check all of it before sending the files to the Nuxeo repository.
 
-[[easysoa_discovery_browsing.png]]
+<img src="easysoa_discovery_browsing.png" width="80%" />
 
-**Limitations** : For now, the parser only looks for links whose URL ends with "wsdl", but we consider supporting several other ways to find services (from trying common URL patterns of services frameworks -"/cxf", etc. -, to custom scripts or application-specific URL patterns).
+### Limitations
 
-*NOTE: In order to see uploaded WSDLs in Nuxeo, you may need to refresh the `Descriptors/WSDL/` folder (look for an icon in the top-right corner).*
+* For now, the parser mainly looks for links whose URL ends with "wsdl", but we consider supporting several other ways to find services (from trying common URL patterns of services frameworks -"/cxf", etc. -, to custom scripts or application-specific URL patterns).
+* Secured websites (HTTPS) can't be browsed.
+
+*NOTE: In order to see uploaded WSDLs in Nuxeo, you may need to refresh your workspace (look for a small "refresh" icon on the page)
+
+## Bookmarklet
+
+In order to allow to explore secured environments, the discovery by browsing tool is also available in the form of a [bookmarklet](http://en.wikipedia.org/wiki/Bookmarklet). In order to install it, just drag the link from the DBB welcome page to your favorites:
+
+<img src="img/web/bookmarklet-install.png" />
+
+You can then start to use it by browsing to any page of interest, then clicking on the "Find WSDLs" bookmark. You'll need to launch the bookmarklet on each page you want EasySOA to explore.
+
+<img src="img/web/bookmarklet.png" />
+
+### Limitations 
+
+* This tool allows for EasySOA to be aware of the existence of services at a given URL, but if accessing its WSDL requires authentication, the registry won't be able to download and parse it. **Note:** in order to resolve this issue, we could set up a way for EasySOA to use credentials for given sites. It could be either by asking the user to provide his own credentials (so that EasySOA can use them temporarily), or by configuration of permanent rights to EasySOA by the information system administrators.
