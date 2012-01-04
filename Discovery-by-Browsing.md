@@ -27,4 +27,4 @@ You can then start to use it by browsing to any page of interest, then clicking 
 
 ### Limitations 
 
-* This tool allows for EasySOA to be aware of the existence of services at a given URL, but if accessing its WSDL requires authentication, the registry won't be able to download and parse it. **Note:** in order to resolve this issue, we could set up a way for EasySOA to use credentials for given sites. It could be either by asking the user to provide his own credentials (so that EasySOA can use them temporarily), or by configuration of permanent rights to EasySOA by the information system administrators.
+* This tool allows for EasySOA to be aware of the existence of services at a given URL, but if accessing its WSDL requires authentication, the registry won't be able to download and parse it. **Note:** in order to resolve this issue, we could set up a way for EasySOA to use credentials for given sites. It could be done either by asking the user to provide his own credentials (so that EasySOA can use them temporarily), or by the configuration of permanent rights to EasySOA by the information system administrators.
