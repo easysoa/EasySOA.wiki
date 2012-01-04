@@ -13,7 +13,7 @@ It takes the form of a 'browser in the browser'. It automatically finds WSDL fil
 * For now, the parser mainly looks for links whose URL ends with "wsdl", but we consider supporting several other ways to find services (from trying common URL patterns of services frameworks -"/cxf", etc. -, to custom scripts or application-specific URL patterns).
 * Secured websites (HTTPS) can't be browsed.
 
-*NOTE: In order to see uploaded WSDLs in Nuxeo, you may need to refresh your workspace (look for a small "refresh" icon on the page)
+**Note:** In order to see uploaded WSDLs in Nuxeo, you may need to refresh your workspace (look for a small "refresh" icon on the page)
 
 ## Bookmarklet
 
