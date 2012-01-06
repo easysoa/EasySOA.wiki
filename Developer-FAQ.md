@@ -3,12 +3,8 @@
 #### How can I reset all Nuxeo data?
 Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nuxeo is filed under the `serviceregistry` folder).
 
-#### FraSCAti doesn't work
-* build problem : full build requires frascati dependencies download -> can't change that
-* release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
 
-
-## Maven FAQ
+## Maven & build FAQ
 See [Building EasySOA](https://github.com/easysoa/EasySOA/wiki/Building-easysoa)
 
 
