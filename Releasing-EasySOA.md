@@ -8,6 +8,11 @@ Normally the latest FraSCAti release should be used. However, custom releases ma
 * remove frascati-bpel, because of conflict on easywsdl (uses version 3 whereas proxy-scaffolder uses 2.1). See issue https://github.com/easysoa/EasySOA/issues/50
 * build a FraSCAti release
 
+#### FraSCAti build FAQ
+* problems compiling frascati (such as blocks on downloading maven dependency tree) : frascati has some (non critical) compatibility issues with Maven 3, use the latest Maven 2.x instead
+* some repositories (like http://www.openarchitectureware.org/m2) are very slow or down, but are directly referenced from some frascati artifacts poms : add www.openarchitectureware.org to /etc/hosts to make it resolve to 127.0.0.1 so it timeouts quickly (workaround taken from https://github.com/easysoa/EasySOA/issues/80).
+* OBSOLETE in release custom launchers don't work : in May 2011 has been patched in new release by INRIA, it is in the process of being further solved by packaging FraSCAti within Nuxeo.
+
 ### 1. Github repository
 
 * Make sure all issues are either closed or postponed to another milestone
