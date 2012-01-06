@@ -75,9 +75,6 @@ get and install the latest Maven 2.x
 * if running it from Eclipse, configure it in Eclipse as an "external installation" of Maven
 * tested on maven 2.2.1
 
-FAQ problems compiling frascati (such as blocks on downloading maven dependency tree)
-
-* frascati is incompatible with Maven 3, use the latest Maven 2.x instead
 
 ## buildr
 (to build the release)
