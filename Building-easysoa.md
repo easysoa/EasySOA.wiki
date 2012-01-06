@@ -7,20 +7,10 @@ TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://g
 ## Building dependencies
 
 ### FraSCAti
-For now building FraSCAti is required to have its latest development version. We'll try to make this part easier or even remove it.
+We currently rely on FraSCAti's latest development version (though before we used official releases). We'll try to make this part easier or even remove it. For now, to have one you can either
 
-FAQ problems compiling frascati (such as blocks on downloading maven dependency tree)
-
-* frascati is incompatible with Maven 3, use the latest Maven 2.x instead
-
-
-#### FraSCAti doesn't work
-* build problem : full build requires frascati dependencies download -> can't change that
-* release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
-
-TODO put here FraSCAti build info from https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
-
-TODO put here workarounds from https://github.com/easysoa/EasySOA/issues/80
+* build FraSCAti, see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
+* or add to the root EasySOA pom.xml a repository containing FraSCAti snapshots. Ex: https://frascati-repo.lille.inria.fr/nexus/content/repositories/snapshots contains 1.5 snapshots dating back to August (as of 20120106), which should work but we didn't try.
 
 ### Nuxeo
 You don't have to build Nuxeo, we rely on its latest release. We'll try to stay this way, even if we'll try to upgrade to depending on the latest development version.
