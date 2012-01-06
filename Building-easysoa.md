@@ -1,12 +1,19 @@
 # Prerequisites
 TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://github.com/easysoa/EasySOA/wiki/Development-Environment
 
-# Building dependencies : FraSCAti
-Note : we'll try to make this part easier or even remove it.
+
+# Building dependencies
+
+## FraSCAti
+For now building FraSCAti is required to have its latest development version. We'll try to make this part easier or even remove it.
 
 TODO put here FraSCAti build info from https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
 
 TODO put here workarounds from https://github.com/easysoa/EasySOA/issues/80
+
+## Nuxeo
+You don't have to build Nuxeo, we rely on its latest release. We'll try to stay this way, even if we'll try to upgrade to depending on the latest development version.
+
 
 # Building
 
