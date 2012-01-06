@@ -1,36 +1,42 @@
-# Prerequisites
+# Building EasySOA
+
+## Prerequisites
 TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://github.com/easysoa/EasySOA/wiki/Development-Environment
 
 
-# Building dependencies
+## Building dependencies
 
-## FraSCAti
+### FraSCAti
 For now building FraSCAti is required to have its latest development version. We'll try to make this part easier or even remove it.
+
+FAQ problems compiling frascati (such as blocks on downloading maven dependency tree)
+
+* frascati is incompatible with Maven 3, use the latest Maven 2.x instead
 
 TODO put here FraSCAti build info from https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
 
 TODO put here workarounds from https://github.com/easysoa/EasySOA/issues/80
 
-## Nuxeo
+### Nuxeo
 You don't have to build Nuxeo, we rely on its latest release. We'll try to stay this way, even if we'll try to upgrade to depending on the latest development version.
 
 
-# Building
+## Building
 
-## Without tests
+### Without tests
 First whithout tests, so it's speedier and focuses on getting all dependencies :
 ```mvn -Dmaven.test.skip=true clean install```
 
 When you're sure you're up-to-date on all the dependencies, you can speed it up by going offline using the -o option :
 ```mvn -o -Dmaven.test.skip=true clean install```
 
-## With all tests
+### With all tests
 **CAUTION currently broken** because of 
 
 At the root do :
 ```mvn clean install```
 
-## Running and debugging an individual test :
+### Running and debugging an individual test :
 The easiest is to start the test from within Eclipse.
 
 However it may not work in Windows because of the classpath being too long. In this case, use maven to start it, including in debug mode, as below.
@@ -45,7 +51,7 @@ Or to start it in debug mode :
 See "debug forker tests" in the FAQ below.
 
 
-# Build FAQ
+## Build FAQ
 
 #### Get all sources
 mvn dependency:sources
