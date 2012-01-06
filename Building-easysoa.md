@@ -26,7 +26,7 @@ When you're sure you're up-to-date on all the dependencies, you can speed it up 
 ```mvn -o -Dmaven.test.skip=true clean install```
 
 ### With all tests
-**CAUTION currently broken** because of 
+**CAUTION currently broken** because of [#37 Problem closing Jetty HTTP binding component, forbids tests in CI] (https://github.com/easysoa/EasySOA/issues/37)
 
 At the root do :
 ```mvn clean install```
