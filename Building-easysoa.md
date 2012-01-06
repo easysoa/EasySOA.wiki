@@ -13,6 +13,11 @@ FAQ problems compiling frascati (such as blocks on downloading maven dependency 
 
 * frascati is incompatible with Maven 3, use the latest Maven 2.x instead
 
+
+#### FraSCAti doesn't work
+* build problem : full build requires frascati dependencies download -> can't change that
+* release problem : custom launchers don't work -> replaced by custom distribution by INRIA, TODO end of May patched release
+
 TODO put here FraSCAti build info from https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
 
 TODO put here workarounds from https://github.com/easysoa/EasySOA/issues/80
