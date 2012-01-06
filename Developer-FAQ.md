@@ -9,28 +9,8 @@ Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nux
 
 
 ## Maven FAQ
+See [Building EasySOA](https://github.com/easysoa/EasySOA/wiki/Building-easysoa)
 
-#### Get all sources
-mvn dependency:sources
-
-#### Launch a single test
-mvn -Dtest=*MyClassName install
-
-#### Fork tests
-In the surefire plugin conf, set forkMode to "always". To debug forked tests, add -Dmaven.surefire.debug="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000 -Xnoagent" to the mvn command line.
-
-#### Maven doesn't work (FraSCAti, Nuxeo)
- * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or in the MAVEN_OPTS env var or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
-
-#### Maven find errors in Nuxeo POMs
-
-That's because Nuxeo uses plugins and others that seem not compatible with the latest versions of m2e (0.3.X, 1.X). To solve it, you juste have to import our hacked plugins/nuxeo-ecm project in your Eclipse workspace, and if necessary click on "Maven > Update project configuration". Alternatively you can revert to an older version of m2e by adding this repository to the Eclipse sites: http://m2eclipse.sonatype.org/sites/m2e (The 0.2.1 version should fit).
-
-These hacks won't be necessary anymore when EasySOA there will be a compatible version of Nuxeo.
-
-#### Maven won't install a project before building the next one
-
-The **assembly:assembly** goal can induce a lot of troubles in the build process, since it leads to start a new global build. This goal is actully deprecated by Maven ; if you get the latest updates from the repository, this has now recently been replaced for an **assembly:single** goal in EasySOA.
 
 ## Nuxeo JSF FAQ
 
