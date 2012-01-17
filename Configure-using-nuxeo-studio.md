@@ -1,4 +1,4 @@
-**WARNING not available** until all template overrides are removed, see [#82](https://github.com/easysoa/EasySOA/issues/82)
+**WARNING not available until all template overrides are removed, see [#82](https://github.com/easysoa/EasySOA/issues/82)**
 
 Ask for a Nuxeo Connect trial account, or subscribe to a paid one, at http://www.nuxeo.com/en/products/studio .
 
