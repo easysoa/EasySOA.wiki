@@ -16,5 +16,5 @@ The service finder combines several ways to find services the given URL. Each ap
 
 All strategies must:
 
-* Implement the **org.easysoa.rest.servicefinder** class
+* Implement the **org.easysoa.rest.servicefinder.ServiceFinderStrategy** class
 * Be stored in a Nuxeo bundle (learn about them on [this page](http://doc.nuxeo.com/display/NXDOC/Component+model+overview).), and registered by an XML contribution to the **strategies** extension point of **ServiceFinderComponent**. Note that unless you direclty work in the **org.easysoa.registry.rest** bundle, yours will have to require **org.easysoa.registry.rest**.
