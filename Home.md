@@ -22,7 +22,7 @@
      * [[Publishing and forking environments]]
      * [[SOA sanity check dashboard]]
 * **Customizing EasySOA**
-  * Add new properties or document types: [[Making changes to the SOA model and API]]
+  * Add new properties, document types or more: the easiest, online, visual way is to [[Configure using Nuxeo Studio]]. Further technical reference, along with the developer way of doing it, is available at [[Making changes to the SOA model and API]].
   * Get the data in & out of the registry: [[Accessing the SOA model remotely]], [[Bulk export]]
 
 ## Learn about the EasySOA architecture
