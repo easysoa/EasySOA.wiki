@@ -62,6 +62,7 @@
 * **Issues and discussion**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
+     * [[Nuxeo and SOAP]]
   * [[EasySOA Light Architectural Issues]]
   * [[FraSCAti Architectural Issues]]
      * [[Frascati in Nuxeo Alternatives]]
