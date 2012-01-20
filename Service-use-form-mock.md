@@ -6,7 +6,7 @@ A main feature of EasySOA is that we want to allow any user to access any servic
 * Through various other **protocols**
 * Through clients (**connectors**) available in various technologies
 
-On top of that, we will provide integration with various **UIs** to ease the use of any service, but also with IDEs.
+On top of that, we will provide integration with various **UIs** to ease the use of any service, but also with **IDEs**.
 
 The screenshot below shows a mock of this feature. Note that it is tightly linked to the notions of **User profiles** (allowing to browse services differently according to what their business is) and **[Environments](Publishing and forking environments)**.
 
