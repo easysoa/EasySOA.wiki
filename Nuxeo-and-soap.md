@@ -237,7 +237,12 @@ So my answer is that :
 
 So yes, CXF has a fully pluggable architecture with lots of plugins and Spring configuration, so also easy to develop new ones and configure them.
 
-Now, FraSCAti is a service-oriented "middleware of middlewares" based on SCA & dynamic components. For instance, it integrates CXF to handle SOAP and REST, and Joram to handle JMS. You could do what you need (generating a WSDL interface from your Automation JSON interface and translating SOAP calls to Automation) within CXF alone, but FraSCAti **additionally** provides a (model-driven, code-generating) architecture that's made for doing it transparently, just like today it transparently generates WSDL from Java interface and SOAP to Java calls translation code. From my experience, this can be done by writing either a FraSCAti **binding**, that you'll have to configure as many times as you have Automation services (but this FraSCAti configuration could be also generated using the new composite templates), or a FraSCAti **implementation**, that will sit on its own and rely on your existing Automation service configuration files to know which services to expose. And further, what about generating even your client connectors ?
+Now, FraSCAti is a service-oriented "middleware of middlewares" based on SCA & dynamic components. For instance, it integrates CXF to handle SOAP and REST, and Joram to handle JMS. You could do what you need (generating a WSDL interface from your Automation JSON interface and translating SOAP calls to Automation) within CXF alone, but FraSCAti **additionally** provides a (model-driven, code-generating) architecture that's made for doing it transparently, just like today it transparently generates WSDL from Java interface and SOAP to Java calls translation code. From my experience, this can be done by writing
+
+* either a FraSCAti **binding**, that you'll have to configure as many times as you have Automation services (but this FraSCAti configuration could be also generated using the new composite templates),
+* or a FraSCAti **implementation**, that will sit on its own and rely on your existing Automation service configuration files to know which services to expose. We're currently hacking the ServletImplementationVelocity in a similar way to expose velocity templates as SOAP services, see [#73](https://github.com/easysoa/EasySOA/issues/73) and code.
+
+And further, what about generating even your client connectors ?
 
 
 ## INRIA ideas
