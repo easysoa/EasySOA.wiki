@@ -1,6 +1,7 @@
 # Service use form mock
 
 A main feature of EasySOA is that we want to allow any user to access any service in the way he prefers. In order to do that, we plan on using proxies, that once generated, will allow to use the same service, but:
+
 * With a complementary security layer
 * Through various other protocols
 * Through various UIs, or even IDEs
