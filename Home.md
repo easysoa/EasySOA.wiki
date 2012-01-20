@@ -68,6 +68,7 @@
      * [[Frascati in Nuxeo Alternatives]]
   * [[List of prototyped features]]
   * [[EasySOA proxy use cases]]
+  * [[Service use form mock]]
 * **Help with specific software**
   * [[Git Quickstart]]
   * [[Maven tips]]
