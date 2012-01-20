@@ -157,11 +157,11 @@ We could generate on demand WSDL, but of course we still have the issue about th
 
 As you can see, we have several issues with SOAP and WSDL :
 
- - may be because we did not use the right techno stack
+ - maybe because we did not use the right techno stack
 
- - may be because we did not use the right approach
+ - maybe because we did not use the right approach
 
- - may be because of SOAP itself
+ - maybe because of SOAP itself
 
 
 Anyway, my goal is to find the least bad solution to have a real support for SOAP in our main Content Automation API :
@@ -200,7 +200,7 @@ Even providing a good .Net client lib or a simple RESTful http API won't fulfill
 => currently .Net is probably the first motivation for exposing Nuxeo Automation API via SOAP
 
 
-## Possible approache
+## Possible approach
 
 For now I would say that the less bad solution would be generate WSDL on demand depending on 
 
@@ -225,3 +225,20 @@ CXF seems to be better than Metro for that ???
 ### Use existing features from Frascati 
 
 I still don't know exactly what Frascati does, but since it seems to be able to dynamically handle Proxy/Endpoint generation from a SCA model, this could be worth checking if this can be reused / extended (even if that means embedding Frascati in Nuxeo).
+
+
+## OW (mdutoo) feedback
+First, I believe that users are right to ask for a client connector that works best with their own development platform and choices : some want to see JSON/HTTP, and going a bit far, SOAP alone would not be enough because some users really only want to see Java. To provide them with that, you have to address interoperability issues that varies depending on what they want to see and their own platform. SOAP technologies try to address all platforms and issues at the same time, but there's no magic, and the more issues (security, binary...) and the more platforms you actually want to work, the more it's hard, brings constraints and impacts the user development model. And it may come to the point that to make it work, you have no other choice but to put your hands in SOAP's innards - that is, XML.
+
+So my answer is that :
+
+* if you only have (and will have) to support a single client platform, write a dedicated connector for that platform, making technology choices that will make interoperability and remoting easy to write and maintain while efficient. For instance, if only .NET users want WSDL, write a .NET connector remoted using Automation.
+* otherwise, choose the interoperability technology that makes as much kinds of users happy (here SOAP comes to mind). But be ready anyway to make your hands dirty at low level to make it work, if you start stretching it on the number of platforms and of features you want - so choose it also so it helps you for that. Content-oriented remoting such as XML-based interoperability allows for easy 
+
+Yes, CXF has a fully pluggable architecture with lots of plugins and Spring configuration, so also easy to develop new ones and configure them.
+
+Now, FraSCAti is a service-oriented "middleware of middlewares" based on SCA & dynamic components. For instance, it integrates CXF to handle SOAP and REST, and Joram to handle JMS. You could do what you need (generating a WSDL interface from your Automation JSON interface and translating SOAP calls to Automation) within CXF alone, but FraSCAti **additionally** provides a (model-driven, code-generating) architecture that's made for doing it transparently, just like today it transparently generates WSDL from Java interface and SOAP to Java calls translation code. From my experience, this can be done by writing either a FraSCAti **binding**, that you'll have to configure as many times as you have Automation services (but this FraSCAti configuration could be also generated using the new composite templates), or a FraSCAti **implementation**, that will sit on its own and rely on your existing Automation service configuration files to know which services to expose. And further, what about generating even your client connectors ?
+
+
+## INRIA ideas
+=> ?
