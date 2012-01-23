@@ -14,4 +14,4 @@ If you have set up a complete [Development Environment](Development Environment)
 
 # Updating from a previous version
 
-If you're updating from a previous version of the model, please reset all your data by deleting the following Nuxeo sfolder : `./nxserver/data`.
+If you're updating from a previous version of the model, please reset all your data by deleting the following Nuxeo folder : `./nxserver/data`.
