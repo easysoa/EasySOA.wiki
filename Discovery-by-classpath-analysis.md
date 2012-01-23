@@ -44,9 +44,8 @@ discovery.logOnly=true
             String[] classPath = System.getProperty("java.class.path").split(File.pathSeparator);
             
             // Extract the JAR names
-            List<String> jarNames = new LinkedList<String>();
-            for (String jar : classPath) {
-                if (jar.endsWith(".jar")) {
+            for (String classPathEntry : classPath) {
+                if (classPathEntry.endsWith(".jar")) {
                     ...
                 }
             }
