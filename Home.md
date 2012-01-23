@@ -14,6 +14,7 @@
      * (Design) [[Importing an SCA model]]
      * (Runtime) [[Discovery by Browsing]]
      * (Runtime) [[Discovery by Monitoring]]
+     * (Runtime) [[Discovery by classpath analysis]]
      * (Runtime) [[Discovery at runtime startup]]
   * Testing :
      * [[Service Scaffolder]]
