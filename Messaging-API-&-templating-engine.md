@@ -15,6 +15,6 @@ Correlation service : This service make an analysis of the request to define the
 
 TemplateBuilder : Builds a template from the field suggested by the correlation service and the exchange record. This template is mad with Velocity. Each suggested field is replaced in the request by a velocity expression (eg : $arg2.get("key"). Then, this 'custom' exchange is stored and can be used by the TemplateRenderer.
 
-TemplateRenderer
+TemplateRenderer : Render a template by replacing the template expressions by the provided values. Then the result can be used by the tamplate executor.
 
-TemplateExecutor
+TemplateExecutor : Execute the template (send the request) and returns the response.
