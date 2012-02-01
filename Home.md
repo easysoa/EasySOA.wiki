@@ -34,6 +34,7 @@
   * Service Registry architecture: [[Model overview]], [[Discovery API]], [[SCA Import]]
   * [[EasySOA Light]]
   * [[Discovery by Monitoring architecture]]
+  * [[Messaging API and templating engine]]
 
 ## Start contributing to EasySOA
 
