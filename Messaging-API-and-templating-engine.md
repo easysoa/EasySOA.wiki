@@ -1,13 +1,11 @@
 * Messaging API :
 
-See https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging
-
-This API contains classes to define HTTP messages and exchange records.
+This API contains classes to define HTTP messages and exchange records (See https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging).
 
 HTTP Message is used to build a java reprensentation of an HTTP message so it contains all the informations concerning the request and the response.
 Exchange record objects are used to store the HTTP messages.
 
-This API is used at the moment by the HTTP Discovery proxy.
+Persistence layer for Exchange records is at the moment in the HTTP discovery proxy project (It will be moved in this API in the future). This layer work simply with an interface and has only one implementation class for file system persistance.
 
 * Templating engine
 
@@ -19,11 +17,11 @@ TemplateRenderer : Render a template by replacing the template expressions by th
 
 TemplateExecutor : Execute the rendered template (send the request, using the utility class RequestForwarder) and returns the response.
 
-* Custom ProxyImplementationVelocity class 
+* Custom ProxyImplementationVelocity class (TODO : this is a hack, these work has to be included in Frascati distribution).
 
 The proxyImplementationVelocity is modified to work with the TemplateRenderer. The velocity engine is configurated to work with an interface and a class instead of a servlet. See the HTTP Discovery proxy composite file, especially the code concerning the ProxyWSTemplate component (https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/resources/httpDiscoveryProxy.composite)
 
-* Custom ServletImplementationVelocity class
+* Custom ServletImplementationVelocity class (TODO : this is a hack, these work has to be included in Frascati distribution).
 
 This class has been modified to provide Easysoa custom features :
     - Returns the list of exchange stores when a request ending by "/target" is received. The list is returned as an HTML page.
