@@ -17,4 +17,8 @@ TemplateBuilder : Builds a template from the field suggested by the correlation 
 
 TemplateRenderer : Render a template by replacing the template expressions by the provided values. Then the result can be used by the tamplate executor.
 
-TemplateExecutor : Execute the template (send the request) and returns the response.
+TemplateExecutor : Execute the rendered template (send the request, using the utility class RequestForwarder) and returns the response.
+
+* Custom ProxyImplementationVelocity class
+
+* Custom ServletImplementationVelocity class
