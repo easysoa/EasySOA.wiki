@@ -6,9 +6,13 @@ The ligth proxy works with two components : the HTML form generator and the REST
 
 *HTML Form generator :*
 
-**(The following description is the old solution)** Its role is to generate an HTML form from a WSDL document. The generation is made with a XSLT transformation. Javascipt code is embeded directly in the form. With this solution, the form can send a request, receive and display a response directly to the REST/SOAP proxy.
+Its role is to generate an HTML form from a WSDL document.    
 
-The new solution works with Frascati and with Velocity. 
+**(The following description is the old solution)**The generation is made with a XSLT transformation. Javascipt code is embeded directly in the form. With this solution, the form can send a request, receive and display a response directly to the REST/SOAP proxy.
+
+The new solution works with Frascati and with Velocity. An easysoalight service use the Frascati Velocity binding based on a Servlet. The binding is described in the sca composite file, in the 'scaffoldingProxyComponent' component (See https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-scaffolderproxy/src/main/resources/scaffoldingProxy.composite).       
+The default page 'formGeneratorTemplate.html' contains some javascript code to process the request and the response and Velocity expressions to get all the required data to build the form (See https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-scaffolderproxy/src/main/resources/contents/formGeneratorTemplate.html).   
+The WSDL is processed in the 'formGeneratorService' which works with a form generator class (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-scaffolderproxy/src/main/java/org/openwide/easysoa/scaffolding/EasyWsdlFormGenerator.java). This class provides methods to get services, operations and parameters from the WSDL. It works with EasyWSDL API.
 
 *REST / SOAP proxy :*
 
