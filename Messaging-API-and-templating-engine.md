@@ -34,3 +34,8 @@ This class has been modified to provide Easysoa custom features :
 It is available in the proxy-core-tests project (See https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-tests/src/test/java/org/openwide/easysoa/tests/ScenarioTest.java) and works with the HTTP Discovery proxy and the UI Scaffolding proxy.
 This test start a run, execute some REST requests, stop and store the run. Then a replay test is performed with the recorded exchanges, followed by the generation of requests/responses template for the test exchange store. When the template generation is done, the WSDL generation for the store is called and passed to the UI Scaffolding proxy to get an HTML form.
 
+If the test method 'testWaitUntilRead' is enabled, the list of exchange record store is avaible at "http://localhost:8090/runManager/target/". The page show a list of links on WSDL files corresponding to each exchange record stores.
+
+To get the HTML form generated from a WSDL, browse at "http://localhost:8090/scaffoldingProxy/?wsdlUrl=". The wsdlUrl parameter must be completed with the url of the WSDL file to transform. (eg : "http://localhost:8090/scaffoldingProxy/?wsdlUrl=http://localhost:8090/runManager/target/Twitter_test_run?wsdl").
+
+
