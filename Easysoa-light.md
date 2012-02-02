@@ -6,7 +6,9 @@ The ligth proxy works with two components : the HTML form generator and the REST
 
 *HTML Form generator :*
 
-Its role is to generate an HTML form from a WSDL document. The generation is made with a XSLT transformation. Javascipt code is embeded directly in the form. With this solution, the form can send a request, receive and display a response directly to the REST/SOAP proxy.
+**(The following description is the old solution)** Its role is to generate an HTML form from a WSDL document. The generation is made with a XSLT transformation. Javascipt code is embeded directly in the form. With this solution, the form can send a request, receive and display a response directly to the REST/SOAP proxy.
+
+The new solution works with Frascati and with Velocity. 
 
 *REST / SOAP proxy :*
 
