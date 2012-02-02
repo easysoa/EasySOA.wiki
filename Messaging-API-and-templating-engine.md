@@ -2,8 +2,8 @@
 
 This API contains classes to store HTTP messages and exchange records (See https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging).
 
-HTTP Message is used to build a java reprensentation of an HTTP message so it contains all the informations concerning the request and the response.
-Exchange record objects are used to store the HTTP messages.
+HTTP Message is used to build a java reprensentation of an HTTP message so it contains all the informations concerning the request and the response. The HTTP Discovery proxy is the main user of the HTTP Messages.
+Exchange record objects are used to store the HTTP messages, they are completed with an id and can be regrouped in a store.
 
 There is a persistence layer in this API to store and retrieve Exchange record stores. The ExchangeRecordFileStore is an implementation of the ExchangeRecordStoreManagerItf to store Exchanges records on the file system. (See https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging/src/main/java/org/easysoa/records/persistence/filesystem/ExchangeRecordFileStore.java)
 
