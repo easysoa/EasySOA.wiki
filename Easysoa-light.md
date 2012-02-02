@@ -23,8 +23,8 @@ The REST/SOAP proxy receive a REST request containing the parameters to map in t
 The two components of the light proxy works with FraSCAti.
 
 For HTML Form generator :
-
-- Use of XSLT : At the moment the HTML form is generated with an XSLT transformation. It is working for simple WSDL definition with messages containing only primitive types. For more complex data structures contained int the WSDL, a best solution will be to use an other technology as templating engine (Velocity).
+    
+- Use of EasyWSDL with a Velocity template : The HTML is generated with a Velocity template working with a generator class. The generator use EasyWSDL API to get all the required informations from the WSDL. Then these informations are passed to the velocity template for rendering. It is working for simple WSDL definition with messages containing only primitive types. For more complex data structures contained int the WSDL, we have to study the best way to displaycomplex parameter types in the HTML form.
 - Complex data structures and HTML Form : Not working at the moment. The form can only contains simple primitives types for input and outpu fields. We have to find a way to display complex dtat structures.
 - Embeded javascript : Javascript code is embeded directly in the form for sending request and receiving and displaying the response.
 - Velocity is used to make the link between the REST request to get the form and the XSLT transformation method.
