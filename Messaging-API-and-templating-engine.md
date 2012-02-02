@@ -9,9 +9,9 @@ There is a persistence layer in this API to store and retrieve Exchange record s
 
 * Templating engine
 
-The engine is composed of several components. The goal is to templatize requests (and/or responses) for stored exchange records and to replay them for test purposes, to detect modifications ...
+The goal is to templatize requests (and/or responses) from stored exchange records and to replay them, for instance for test purposes or to detect modifications. The engine is composed of several components.
 
-Correlation service : This service make an analysis of the request to define the most interessant fields. It is working with a correlation mechanism, comparing the request with the response. When a common field is found, it is tagged as suggested field. These suggested fields are used in the template to allow the user to provide custom values. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/records/correlation/CorrelationService.java)
+Correlation service : This service make an analysis of the exchange request to define the most interessant fields. It is working with a correlation mechanism, comparing the request with the response. When a common field is found, it is tagged as suggested field. These suggested fields are used in the template to allow the user to provide custom values. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/records/correlation/CorrelationService.java)
 
 TemplateBuilder : Builds a template from the field suggested by the correlation service and the exchange record. This template is mad with Velocity. Each suggested field is replaced in the request by a velocity expression (eg : $arg2.get("key"). Then, this 'custom' exchange is stored and can be used by the TemplateRenderer. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/template/TemplateBuilder.java)
 
