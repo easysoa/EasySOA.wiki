@@ -1,21 +1,23 @@
 * Messaging API :
 
-This API contains classes to define HTTP messages and exchange records (See https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging).
+This API contains classes to store HTTP messages and exchange records (See https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-messaging).
 
 HTTP Message is used to build a java reprensentation of an HTTP message so it contains all the informations concerning the request and the response.
 Exchange record objects are used to store the HTTP messages.
 
-Persistence layer for Exchange records is at the moment in the HTTP discovery proxy project (It will be moved in this API in the future). This layer work simply with an interface and has only one implementation class for file system persistance.
+Persistence layer for Exchange records is at the moment in the HTTP discovery proxy project (It will be moved in this API in the future). This layer work simply with an interface and has only one implementation class for file system persistence.
 
 * Templating engine
 
-Correlation service : This service make an analysis of the request to define the most interessant fields. It is working with a correlation mechanism, comparing the request with the response. 
+The engine is composed of several components. The goal is to templatize requests (and/or responses) for stored exchange records and to replay them for test purposes, to detect modifications ...
 
-TemplateBuilder : Builds a template from the field suggested by the correlation service and the exchange record. This template is mad with Velocity. Each suggested field is replaced in the request by a velocity expression (eg : $arg2.get("key"). Then, this 'custom' exchange is stored and can be used by the TemplateRenderer.
+Correlation service : This service make an analysis of the request to define the most interessant fields. It is working with a correlation mechanism, comparing the request with the response. When a common field is found, it is tagged as suggested field. These suggested fields are used in the template to allow the user to provide custom values. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/records/correlation/CorrelationService.java)
 
-TemplateRenderer : Render a template by replacing the template expressions by the provided values. Then the result can be used by the tamplate executor.
+TemplateBuilder : Builds a template from the field suggested by the correlation service and the exchange record. This template is mad with Velocity. Each suggested field is replaced in the request by a velocity expression (eg : $arg2.get("key"). Then, this 'custom' exchange is stored and can be used by the TemplateRenderer. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/template/TemplateBuilder.java)
 
-TemplateExecutor : Execute the rendered template (send the request, using the utility class RequestForwarder) and returns the response.
+TemplateRenderer : Render a template by replacing the template expressions by the provided values. Then the result can be used by the tamplate executor. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/template/TemplateRenderer.java)
+
+TemplateExecutor : Execute the rendered template (send the request, using the utility class RequestForwarder) and returns the response. (see https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/template/TemplateExecutor.java)
 
 * Custom ProxyImplementationVelocity class (TODO : this is a hack, these work has to be included in Frascati distribution).
 
