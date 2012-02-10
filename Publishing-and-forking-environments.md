@@ -20,4 +20,6 @@ In order to ease the SOA evolutions, we introduced the idea of "forking" an envi
 
 You'll then find a workspace with your username as title, that contain everything from the reference environment (you might need to presh "refresh" to see it). See it as a developer environment that clones the existing one to let you work on it.
 
+Each application has a button "Update from reference App" that allows to fetch again an updated version of the services from the reference environment.
+
 The model creates links between the new services and the forked ones, storing the later as _references_: this will mainly allow for validating compatibility between the new and existing versions of each service (See [[SOA sanity check dashboard]]).
