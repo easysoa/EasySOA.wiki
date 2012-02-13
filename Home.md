@@ -15,16 +15,20 @@
      * `Runtime` [[Discovery by Browsing]]
      * `Runtime` [[Discovery by Monitoring]]
      * `Runtime` [[Discovery at runtime startup]]
-     * `(Runtime` [[Discovery by classpath analysis]]
+     * `Runtime` [[Discovery by classpath analysis]]
   * *Testing*
      * [[Service Scaffolder]]
-     * [[Exchange record, replay & more]] (upcoming)
+     * [[Exchange record, replay & more]] *(upcoming)*
   * *SOA development*
      * [[Publishing and forking environments]]
      * [[SOA sanity check dashboard]]
 * **Customizing EasySOA**
-  * Add new properties, document types or more: the easiest, online, visual way is to [[Configure using Nuxeo Studio]]. Further technical reference, along with the developer way of doing it, is available at [[Making changes to the SOA model and API]].
-  * Get the data in & out of the registry: [[Accessing the SOA model remotely]], [[Bulk export]]
+  * *Add new properties, document types or more* 
+     * [[Configure using Nuxeo Studio]] (easy, online, visual way)
+     * [[Making changes to the SOA model and API]] (developer way, with technical reference)
+  * *Get the data in & out of the registry*
+     * [[Accessing the SOA model remotely]]
+     * [[Bulk export]]
 
 ## Learn about the EasySOA architecture
 
