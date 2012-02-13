@@ -98,6 +98,7 @@
 <td>[[Git Quickstart]]</td>
 <td>[[Maven tips]]</td>
 <td>[[Nuxeo FAQ]]</td>
+<td></td>
 </tr>
 </table>
 
