@@ -7,19 +7,19 @@
   * [[Setting up the Service Registry]]
   * [[Setting up the Discovery by Browsing tool]]
 * **Using specific EasySOA components**
-  * **[[The Service Registry]]**:
+  * *[[The Service Registry]]*
      * [[Services monitoring dashboard]]
      * [[Collaborative features]]
-  * Service Discovery :
-     * (Design) [[Importing an SCA model]]
-     * (Runtime) [[Discovery by Browsing]]
-     * (Runtime) [[Discovery by Monitoring]]
-     * (Runtime) [[Discovery at runtime startup]]
-     * (Runtime) [[Discovery by classpath analysis]]
-  * Testing :
+  * *Service Discovery*
+     * `Design time` [[Importing an SCA model]]
+     * `Runtime` [[Discovery by Browsing]]
+     * `Runtime` [[Discovery by Monitoring]]
+     * `Runtime` [[Discovery at runtime startup]]
+     * `(Runtime` [[Discovery by classpath analysis]]
+  * *Testing*
      * [[Service Scaffolder]]
      * [[Exchange record, replay & more]] (upcoming)
-  * SOA development
+  * *SOA development*
      * [[Publishing and forking environments]]
      * [[SOA sanity check dashboard]]
 * **Customizing EasySOA**
