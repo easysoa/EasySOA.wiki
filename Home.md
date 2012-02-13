@@ -55,6 +55,8 @@
 </tr>
 </table>
 
+
+
 ## Learn its architecture
 
 <table>
@@ -76,6 +78,8 @@
 </tr>
 </table>
 
+
+
 ## Contribute
 
 <table>
@@ -96,21 +100,20 @@
 <tr>
 <th>Help</th>
 <td>[[Git Quickstart]]</td>
-<td>[[Maven tips]]</td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
 </table>
 
+
+
 ## Developer documentation
 
-### Working with EasySOA
+### General documentation
 
-  * [[Accessing the SOA model remotely]]
-  * [[Packaging Talend services samples]]
-  * [[Create mock for WSDL web services]]
-  * [[Used ports]]
   * [[Releasing EasySOA]]
+  * [[Used ports]]
 
 ### Service registry
 
@@ -120,7 +123,20 @@
   * [[Service finder strategies reference]]
   * [[Nuxeo FAQ]]
 
-### Issues and discussion
+### Other components
+
+  * [[Packaging Talend services samples]]
+  * [[Create mock for WSDL web services]]
+
+### Miscellaneous
+
+  * [[Maven tips]]
+  * [[Video recording process]]
+  * [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
+
+
+
+## General discussion
 
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
@@ -131,8 +147,4 @@
   * [[List of prototyped features]]
   * [[EasySOA proxy use cases]]
   * [[Service use form mock]]
-
-### **Miscellaneous**
   * Study on [[Code processors]]
-  * [[Video recording process]]
-  * [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
