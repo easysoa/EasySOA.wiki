@@ -1,6 +1,6 @@
 ## Development environment
 
-Check out the EasySOA repository, do a `mvn eclipse:eclipse` at the root of the maven projects (in `plugins/`), import them all in Eclipse and you're ready to go !
+Check out the EasySOA repository, do a `mvn eclipse:eclipse` at the root of the maven projects (in `easysoa-registry/`), import them all in Eclipse and you're ready to go !
 
 In order to build and deploy the service registry plugins, you can either:
 
@@ -12,6 +12,13 @@ In order to build and deploy the service registry plugins, you can either:
 This pom project has only been set up to resolve compatibility issues between Nuxeo and Sonatype's M2Eclipse. You should keep this project open in your Eclipse workspace so that M2E refers to this projects `pom.xml`, and not to the "real one".
 
 If you're having errors in the **easysoa-registry-*** projects, use M2Eclipse's "Update project configuration" option to update the dependencies references.
+
+## Quick reference
+
+* Document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
+* [Query reference & examples](https://doc.nuxeo.com/display/NXDOC/NXQL)
+* Bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
+* [Javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
 
 ## Debugging
 
@@ -37,7 +44,6 @@ Extend org.nuxeo.runtime.test.NXRuntimeTestCase, and use the deployBundle, deplo
 
 ### Full Nuxeo deployment
 Write tests that interact remotely with a manually deployed Nuxeo by extending [NotificationTestCase] (https://github.com/easysoa/easysoa-model-demo/blob/master/plugins/easysoa-model-demo-rest/src/test/java/org/easysoa/test/rest/tools/NotificationTestCase.java), or using other remote interaction alternatives as described above.
-
 
 ## Developing a new feature
 
