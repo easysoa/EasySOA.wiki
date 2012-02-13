@@ -1,5 +1,7 @@
 # Nuxeo FAQ
 
+*See also [[Developing on the service registry]]*.
+
 ## General FAQ
 
 ### How can I reset all Nuxeo data?
