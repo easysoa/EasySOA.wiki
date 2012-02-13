@@ -1,8 +1,8 @@
-* To run a specific test with maven : 
+## To run a specific test with maven : 
 
-mvn -Dtest=className test
+    mvn -Dtest=className test
 
-* How to use common test classes in differents projects ?
+## How to use common test classes in differents projects ?
 
 Situation : There are some service mocks in the HTTP discovery project thaht I want to re-use in another project. These mocks are packaged in src/test/java so they are unavailable in other projects, even with a dependency.
 
