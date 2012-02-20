@@ -78,9 +78,7 @@ FraSCAti repository runs on HTTPS so its certificate has to be trusted. It shoul
 
 Solutions : either download them in another way (like using Eclipse m2e plugin), or solve the problem for Cygwin. You can also, but as a temporarily solution only, because of heavy security issues, write a Maven plugin that skips certificate verification. See [code](http://www.exampledepot.com/egs/javax.net.ssl/trustall.html), [CA import and code](http://stackoverflow.com/questions/2893819/telling-java-to-accept-self-signed-ssl-certificate), [debug](http://stackoverflow.com/questions/924968/how-do-i-use-a-maven-2-repository-protected-using-ssl-and-a-wildcard-self-signed), [conf](http://ahoehma.wordpress.com/2009/11/17/maven-https-repository-with-self-signed-ssl-certificate/), [HTTPS-level hack library](http://xfire.codehaus.org/HTTP+Transport). There is also a purported [JVM option hack](http://binkley.blogspot.com/2011/11/defeating-ssl-certificate-validation-in.html), which alas doesn't work:
 
-    [WARNING] repository metadata for: 'snapshot org.ow2.frascati:frascati-assembly-factory:1.5-SNAPSHOT' could not be retrieved from repository: frascati-repo due
-to an error: Error transferring file: java.lang.RuntimeException: Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter
- must be non-empty
+    [WARNING] repository metadata for: 'snapshot org.ow2.frascati:frascati-assembly-factory:1.5-SNAPSHOT' could not be retrieved from repository: frascati-repo due to an error: Error transferring file: java.lang.RuntimeException: Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty
 
 #### Can't download FraSCAti dependencies in a submodule
 Sometimes submodules don't have a parent where the FraSCAti repository is defined, and don't define themselves, especially easysoa-frascati-* project, though this case shouldn't happen with a good overall build architecture:
