@@ -69,3 +69,13 @@ These hacks won't be necessary anymore when EasySOA there will be a compatible v
 #### Maven won't install a project before building the next one
 
 The **assembly:assembly** goal can induce a lot of troubles in the build process, since it leads to start a new global build. This goal is actully deprecated by Maven ; if you get the latest updates from the repository, this has now recently been replaced for an **assembly:single** goal in EasySOA.
+
+#### Can't download FraSCAti dependencies in Cygwin
+FraSCAti repository runs on HTTPS so its certificate has to be trusted. It should be so by default (chain of trust with Certificate Authorities). However sometimes it is not, notably when running Maven on Cygwin in Windows :
+```
+[INFO] snapshot org.ow2.frascati:frascati-modules:1.5-SNAPSHOT: checking for updates from frascati-repo
+[WARNING] repository metadata for: 'snapshot org.ow2.frascati:frascati-modules:1.5-SNAPSHOT' could not be retrieved from repository: frascati-repo due to an error: Error transferring file: sun.security.validator.ValidatorException: PKIX path validation failed: java.security.cert.CertPathValidatorException: Path does not chain with any of the trust anchors
+```
+Solutions : either download them in another way (like using Eclipse m2e plugin), or solve it for Cygwin. You can also, but as a temporarily solution only, because of heavy security issues, write a Maven plugin that skips certificate verification. See [code](http://www.exampledepot.com/egs/javax.net.ssl/trustall.html), [CA import and code](http://stackoverflow.com/questions/2893819/telling-java-to-accept-self-signed-ssl-certificate), [debug](http://stackoverflow.com/questions/924968/how-do-i-use-a-maven-2-repository-protected-using-ssl-and-a-wildcard-self-signed)
+
+#### Can't download FraSCAti dependencies in Cygwin
