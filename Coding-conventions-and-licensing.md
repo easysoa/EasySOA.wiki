@@ -8,6 +8,10 @@ Same conventions as the default ones in Eclipse, except:
 
 (In Eclipse, can be changed by opening **Windows > Preferences...** then going in **Java(Script) > Code style > Formatter** ; there create a **New** one named "easysoa" and **Edit** it to select for **Tab policy** Spaces only", and click on **OK**)
 
+### About line endings
+
+See http://help.github.com/line-endings/
+
 ## XML
 
 Same conventions as the default ones in Eclipse, except:
