@@ -10,8 +10,8 @@ Normally the latest FraSCAti release should be used. However, custom releases ma
 
 #### FraSCAti build FAQ
 * problems compiling frascati (such as blocks on downloading maven dependency tree) : frascati has some (non critical) compatibility issues with Maven 3, use the latest Maven 2.x instead
-* some repositories (like http://www.openarchitectureware.org/m2) are very slow or down, but are directly referenced from some frascati artifacts poms : add www.openarchitectureware.org to /etc/hosts to make it resolve to 127.0.0.1 so it timeouts quickly (workaround taken from https://github.com/easysoa/EasySOA/issues/80).
-* OBSOLETE in release custom launchers don't work : in May 2011 has been patched in new release by INRIA, it is in the process of being further solved by packaging FraSCAti within Nuxeo.
+* **OBSOLETE FraSCAti dependencies are proxied in its own Nexus, see [#92](https://github.com/easysoa/EasySOA/issues/50)** some repositories (like http://www.openarchitectureware.org/m2) are very slow or down, but are directly referenced from some frascati artifacts poms : add www.openarchitectureware.org to /etc/hosts to make it resolve to 127.0.0.1 so it timeouts quickly (workaround taken from https://github.com/easysoa/EasySOA/issues/80).
+* **OBSOLETE** in release custom launchers don't work : in May 2011 has been patched in new release by INRIA, it is in the process of being further solved by packaging FraSCAti within Nuxeo.
 
 ### 1. Github repository
 
