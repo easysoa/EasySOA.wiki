@@ -7,13 +7,32 @@ TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://g
 ## Building dependencies
 
 ### FraSCAti
+You don't have to build FraSCAti, we rely on the nightly snapshot build of its latest development version.
+
+(As of 2012/02/14) FraSCAti has nightly builds & is configured as follows, **TODO** update EasySOA poms & dev doc and see to what further extent FraSCAti maven setup has been cleaned up (own repository, OAW...).
+
+
+FraSCAti is continuously built on following two integration servers:
+
+* http://bamboo.ow2.org/browse/SCA/
+* https://ci.lille.inria.fr/frascati/
+
+If you need to know the status of the current development of FraSCAti (the SVN directory /trunk), check these two dashboards.
+
+Maven artefacts for FraSCAti are automatically deployed at https://frascati-repo.inria.fr/nexus/
+
+Moreover, as of 2012/02/23, Sonar metrics for FraSCAti are available at http://sonar.ow2.org . Other metrics computed by Ohloh are available at http://www.ohloh.net/p/frascati .
+
+Note that releasing EasySOA requires a FraSCAti release, which is (not yet) available from FraSCAti continuous integration.
+
+sonar http://sonar.ow2.org/
 We currently rely on FraSCAti's latest development version (though before we used official releases). We'll try to make this part easier or even remove it. For now, to have one you can either
 
 * build FraSCAti, see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
 * or add to the root EasySOA pom.xml a repository containing FraSCAti snapshots. Ex: https://frascati-repo.lille.inria.fr/nexus/content/repositories/snapshots contains 1.5 snapshots dating back to August (as of 20120106), which should work but we didn't try.
 
 ### Nuxeo
-You don't have to build Nuxeo, we rely on its latest release. We'll try to stay this way, even if we'll try to upgrade to depending on the latest development version.
+You don't have to build Nuxeo, we rely on its latest release. We're working on upgrading it to depending on the latest development version.
 
 
 ## Building
@@ -92,3 +111,4 @@ Sometimes submodules don't have a parent where the FraSCAti repository is define
       central (http://repo1.maven.org/maven2)
 
 In this case, FraSCAti dependencies are not downloaded because they are not looked for in the right repository. To solve it, add the FraSCAti repository AND plugin repository definitions in the submodule and tell us about it. See effort towards better integration in build of Inria-contributed submodules in https://github.com/easysoa/EasySOA/issues/90 .
+
