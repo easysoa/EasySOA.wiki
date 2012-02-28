@@ -12,6 +12,8 @@ If using artifacts not available from the Maven Central, it's better to use a se
 
 There's no need to distinguish the POM listing modules to build and the parent POM of those modules. That practice is confusing and doesn't provide big benefits, even if it's still often used in Apache projects.
 
+Root POM and other module listing POMs should only contain versions for dependencies (and not dependencies themselves), and some project properties/build profiles/information . They should never contain e.g. assembly configuration (otherwise they could not be built independently using the -N option, see below), which should rather go in a specific submodule.
+
 ## To run a specific test with maven : 
 
     mvn -Dtest=className test
