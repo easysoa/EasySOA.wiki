@@ -241,8 +241,14 @@ Now, FraSCAti is a service-oriented "middleware of middlewares" based on SCA & d
 
 * either a FraSCAti **binding**, that you'll have to configure as many times as you have Automation services (but this FraSCAti configuration could be also generated using the new composite templates),
 * or a FraSCAti **implementation**, that will sit on its own and rely on your existing Automation service configuration files to know which services to expose. We're currently hacking the ServletImplementationVelocity in a similar way to expose velocity templates as SOAP services, see [#73](https://github.com/easysoa/EasySOA/issues/73) and code.
+* a lighter answer could be to generate JAXRS interfaces that many **client** sides (even if it's not the point of JAXRS) know how to use to call a REST / JAXRS service, and such a FraSCAti client could then provide any other kind of service (SOAP, JMS...). However it would require to be even more platform independent (bye bye MTOM).
 
 And further, what about generating even your client connectors ?
+
+Some other feedback :
+
+* token / session API is ugly ? Not if you hide login/logouts in a proxy or aspect.
+* download using GET URL breaks "magic SOAP proxy" by asking for another authentication integration ? Yes, but SOAP is not that magic : it's not the best solution for everything (especially binaries, or privacy where HTTPS is far more efficient), and it almost always runs on HTTP anyways (so it's rather a "magic HTTP proxy"). So again, provide a client hiding differences in authentication schemes, and building on a lower common (HTTP) protocol.
 
 
 ## INRIA ideas
