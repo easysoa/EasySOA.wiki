@@ -3,8 +3,9 @@ _For complete **distribution instructions**, see [[Releasing EasySOA]]._
 The current page gives details about how to set up your development environment.
 
 ## System dependencies
+In short (details below) :
 
-* **Required** : Oracle's JDK 6, Maven, [node.js](http://nodejs.org), [git](http://help.github.com/mac-set-up-git/), openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
+* **Required** : Oracle's [JDK 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Maven](http://maven.apache.org/docs/2.2.1/release-notes.html), [node.js](http://nodejs.org), [git](http://help.github.com/set-up-git-redirect), openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
 * **Optional** : vim _(for conf files, or any other shell editor)_, wget _(for HTTP tests)_, gcc/make/automake/autoconf/python _(if you choose to build node.js)_
 
 ### How to get them
@@ -42,7 +43,7 @@ Install JDK 6 : either
     sudo apt-get install sun-java6-jdk
     sudo update-alternatives --config java
 
-* or download it from Oracle,
+* or download it [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html),
 * setup the JAVA_HOME environment
 * and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
 
@@ -69,7 +70,7 @@ do :
 
 (requires Java)
 
-get and install the latest Maven 2.x
+get and install the [latest Maven 2.x](http://maven.apache.org/docs/2.2.1/release-notes.html)
 
 * including setup of MAVEN_HOME and PATH
 * if running it from Eclipse, configure it in Eclipse as an "external installation" of Maven
