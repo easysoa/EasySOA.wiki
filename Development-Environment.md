@@ -4,7 +4,7 @@ The current page gives details about how to set up your development environment.
 
 ## System dependencies
 
-* **Required** : Oracle's JDK 6, Maven, node.js, git, openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
+* **Required** : Oracle's JDK 6, Maven, [node.js](http://nodejs.org), [git](http://help.github.com/mac-set-up-git/), openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
 * **Optional** : vim _(for conf files, or any other shell editor)_, wget _(for HTTP tests)_, gcc/make/automake/autoconf/python _(if you choose to build node.js)_
 
 ### How to get them
