@@ -2,7 +2,7 @@
 ## Basics
 At its simplest, git may be seen as source version control with your own source repository within your development environment, where you have to commit before contributing back to the shared source repository.
 
-So to work on EasySOA :
+So to work on EasySOA, [set up git](http://help.github.com/set-up-git-redirect) and then :
 
     # get the source code from the shared repository
     git clone git@github.com:easysoa/EasySOA.git
