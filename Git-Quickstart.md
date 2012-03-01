@@ -1,6 +1,22 @@
   
-## Basics   
-  
+## Basics
+At its simplest, git may be seen as source version control with your own source repository within your development environment, where you have to commit before contributing back to the shared source repository.
+
+So to work on EasySOA :
+
+    # get the source code from the shared repository
+    git clone git@github.com:easysoa/EasySOA.git
+    # then code some things...
+    # then to contribute them back, first update to the latest version
+    git pull
+    # and if no problem, commit and push them to the shared repository
+    git commit
+    git push
+
+
+## The peer-to-peer way
+When at some point you want to get more benefits from git, you have to understand how it works - that's peer-to-peer. So let's throw clone & pull out of the window from now, and do it back again from the start.
+
 ### getting a repo :  
     mkdir easysoa-myrepo  
     cd easysoa-myrepo  
@@ -18,9 +34,6 @@
     git commit -a  
     git push origin  
   
-  
-## More   
-  
 ### forking someone else's repo  
 (only do that if you don't have the rights on said repo)
 
@@ -35,11 +48,13 @@ when updating, first fetch and merge from the upstream remote :
 
 to ask for contributing your commits to the upstream, do a [Pull Request](http://help.github.com/send-pull-requests/) on them.
   
-### simpler updates
+### Back to basics
+Now how does all that play with basic pull & push ? Simple : Pulling is the same as doing a fetch & merge. So you can do simpler updates with :
+
     git pull
     git push
 
-Pulling is the same as doing a fetch & merge. For this to work, your preferred branch must be known, either by creating the repo using clone instead of git & remote add
+For this to work if you first used ```init``` & ```add remote```, your preferred branch must be known, either by creating the repo using clone instead of git & remote add
 
     git clone git@github.com:easysoa/easysoa-myrepo.git 
 
