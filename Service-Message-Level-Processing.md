@@ -1,3 +1,5 @@
+**DRAFT**
+
 Service message level processing
 
 Two main functions : 
@@ -7,10 +9,8 @@ Two main functions :
 
 Three Methods / Solutions
 
-- Proxy wrapper :
+- Proxy wrapper : The Http discovery proxy act as a proxy wrapper. 
 
+- FraSCAti intents : An intent can be plugged on a component.
 
-- FraSCAti intents :
-
-
-- CXF interceptors :
+- CXF interceptors : Using CXF Provider / Dispatcher api. 
