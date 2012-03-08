@@ -76,7 +76,7 @@ Here are listed how some of the technologies we could support match the differen
 
 ### Interfaces
 
-Here is a minimal proposal for the abstract model:
+Here is a minimal detailed specification for the abstract model:
 
 **DeployableDescriptor**
 Provides information about a deployable
