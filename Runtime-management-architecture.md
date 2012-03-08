@@ -7,7 +7,7 @@ EasySOA needs to allow for the deployment and startup of web services on various
 * Allow to use FraSCAti Studio as an EasySOA Light runtime, and as the proxy provider for EasySOA ;
 * Ease the deployment of web services for application servers, mainly simple, configuration-based systems (such as SoapUI, Bonita...).
 
-It should allow for users to easily deploy one or several artifacts to the corresponding server, then provide start/stop control over the server in question. An additional requirement is to be able to get information about each deployables' dependencies, or even, if possible/relevant, automatically deploy and launch said dependencies on user request.
+It should allow for users to easily deploy one or several artifacts to the corresponding server, then have start/stop control over the server in question. An additional requirement is to be able to get information about each deployables' dependencies, or even, if possible/relevant, automatically deploy and launch said dependencies on user request.
 
 While we do not have the ambition to support major all major service stacks, the solution needs to be easily extensible by making the architecture pluggable.
 
