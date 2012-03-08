@@ -161,8 +161,12 @@ Empty interface, allows to handle various server events. Example implementation:
   * FraSCAtiStudioTemplateRespository `(retrieves FraSCAtiStudioTemplates)`
   * EasySOARepository `(retrieves SoapUIConfigurations & BonitaWorkflows)`
 * **DeployableServer**
-  * FraSCAtiServer
-  * SoapUIServer
-  * BonitaServer
+  * AbstractFraSCAtiServer
+     * LocalFraSCAtiServer
+     * RemoteFraSCAtiServer
+  * SoapUIServer `(always local)`
+  * AbstractBonitaServer
+     * LocalBonitaServer
+     * RemoteBonitaServer
   * AbstractCopyPasteServer `(with some configuration, is enough to support deployment to Tomcat for instance)`
 
