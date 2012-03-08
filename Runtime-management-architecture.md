@@ -34,7 +34,7 @@ Each entity matches one or several interfaces that one needs to implement in ord
 
 ### Core technologies to support
 
-Here are listed how some of the technologies we could support match the different notions:
+Here are listed how some of the technologies we could support match the different concepts:
 
 <table>
 <tr>
@@ -74,4 +74,50 @@ Here are listed how some of the technologies we could support match the differen
 </tr>
 </table>
 
-> TODO
+### Interfaces
+
+Here is a minimal proposal for the abstract model:
+
+**DeployableDescriptor**
+Provides information about a deployable
+
+> Object getId() // Any ID or hash defining the deployable in a unique way    
+> DeployableDescriptor[] getDependencies()   
+> boolean isAllDependenciesKnown() // (*)
+
+**DeployableDescriptorProvider**
+Source of information regarding deployables.
+
+> DeployableDescriptor[] getAllDescriptors
+
+**Deployable extends DeployableDescriptor**
+Describes a deployable (can be a file or a directory).
+
+> URI getLocation()
+
+**DeployableProvider**
+Allows to retrieve deployables
+
+> Deployable getDeployable(DeployableDescriptor descriptor) // (\*\*)
+
+**DeployableServer**
+The entry point for controlling servers. All functionality is contained within embedded services that can be or not supported according to the server type.
+
+> DeploymentService getDeploymentService()
+> ServerControlService getServerControlService()
+
+**DeploymentService**
+Allows to send or remove deployables
+
+> boolean deploy(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)
+> boolean remove(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)
+
+**ServerControlService**
+Allows to start/stop the server
+
+> boolean start()   
+> boolean stop()
+
+* (\*) Returns true if we are sure no dependency is missing. Might be false if the Descriptor comes from some incomplete information from the EasySOA model.
+* (\*\*) At this point, the implementing class should test the given parameter to make sure the deployable/deployable descriptor is indeed supported.
+* (\*\*\*) The "refreshServer" option allows to to force a server refresh to make sure the deployable is indeed made (un)available. While with most servers, this means restarting the server, FraSCAti allows to deploy artifacts more dynamically, making this option useful.
