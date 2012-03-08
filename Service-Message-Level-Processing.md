@@ -20,7 +20,7 @@ TODO tunnel != http proxy, ref monit
 
 ### HTTP Proxy
 
-The role of the HTTP discovery proxy is to listen HTTP exchange and to record them for different uses. First use is to register them as services, applications, api's in the EasySOA Nuxeo registry. Second use is to store them for replay features. 
+The role of the HTTP discovery proxy is to listen HTTP exchange and to record them for different uses. First use is to register them as services, applications, api's in the EasySOA Nuxeo registry. Second use is to store them for replay, template and assertion features. 
 
 See HTTP Discovery proxy sources at : https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy
 
