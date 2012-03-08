@@ -5,7 +5,7 @@ Service message level processing
 Two main functions : 
 
 - Data extraction to have informations about the protocol (SOAP, HTTP ...) and to get the message content.
-- Data Set-up to have transversal services like security ...
+- Data Set-up to have transversal services like security, message replaying ...
 
 Three Methods / Solutions
 
@@ -13,4 +13,7 @@ Three Methods / Solutions
 
 - FraSCAti intents : An intent can be plugged on a SCA component.
 
-- CXF interceptors : Using CXF Provider / Dispatcher api.
+- CXF interceptors : Using CXF Provider / Dispatcher api. With this API, we could create dynamic HTTP clients / servers for REST and especially for SOAP protocols.
+
+
+
