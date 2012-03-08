@@ -9,19 +9,29 @@ Two main functions :
 
 Three Methods / Solutions
 
-- Proxy wrapper : The Http discovery proxy act as a proxy wrapper.
+- Proxy wrapper : The Http discovery proxy act as an HTTP proxy.
 TODO tunnel != http proxy, ref monit
 
 - FraSCAti intents : An intent can be plugged on a SCA component.
-TODO ex. UML activity diagram tracer
 
 - CXF interceptors / JAXWS handlers : Using CXF Provider (server) / Dispatcher (client) api. With this API, we could create dynamic HTTP clients / servers for REST and especially for SOAP protocols.
 
-### Proxy Wrapper
+## Proxy Wrapper
+
+### HTTP Proxy
+
+The role of the HTTP discovery proxy is to listen HTTP exchange and to record them for different uses. First use is to register them as services, applications, api's in the EasySOA Nuxeo registry. Second use is to store them for replay features. 
+
+See HTTP Discovery proxy sources at : https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy
+
+### Tunnel
+TODO tunnel != http proxy, ref monit
 
 ## FraSCAti intents
 
+TODO ex. UML activity diagram tracer
 
+Benefit and drawbacks : can be simply added in an SCA component but the usage of intent it can be diffucult to have access and to modify protocol informations. In this cas, the use of intent is limited to business logic.
 
 ## CXF interceptors / JAXWS handlers
 
