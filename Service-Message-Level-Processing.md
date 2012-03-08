@@ -15,5 +15,6 @@ Three Methods / Solutions
 
 - CXF interceptors : Using CXF Provider / Dispatcher api. With this API, we could create dynamic HTTP clients / servers for REST and especially for SOAP protocols.
 
+At the moment, there is a problem using JAX-WS in FraSCAti : A lot of JAX-WS annotation are not fully supported by FraSCAti, most of the time simply ignored.
 
 
