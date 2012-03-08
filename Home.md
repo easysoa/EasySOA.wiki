@@ -146,4 +146,4 @@
   * [[EasySOA proxy use cases]]
   * [[Service use form mock]]
   * Study on [[Code processors]]
-  * [[Deployables/Runtime management architecture]]
+  * [[Runtime management architecture]]
