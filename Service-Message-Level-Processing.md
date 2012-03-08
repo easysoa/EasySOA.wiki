@@ -51,17 +51,15 @@ http://svn.apache.org/viewvc/cxf/trunk/distribution/src/main/release/samples/res
 
 Sample code to obtain header informations. An injected WebServiceContext is used here :
 
-`   @Resource
 
-    protected WebServiceContext wsContext;
+`import org.apache.cxf.message.Message;`
 
-    import org.apache.cxf.message.Message;
+`@Resource
+protected WebServiceContext wsContext;`
 
-    String path = (String)mc.get(Message.PATH_INFO);
-
-    String query = (String)mc.get(Message.QUERY_STRING);
-
-    String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
+`String path = (String)mc.get(Message.PATH_INFO);
+String query = (String)mc.get(Message.QUERY_STRING);
+String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
 
 ### Generic HTTP probe architecture redux :
 * frontend : HTTP / jetty (no choice here)
