@@ -1,6 +1,16 @@
-## Needs
+## Summary
 
-### Functionality
+* <a href="#wiki-n">Needs</a>
+   * <a href="#wiki-nf">Functionality</a>
+   * <a href="#wiki-nc">Core technologies to support</a>
+* <a href="#wiki-s">Specifications draft</a>
+   * <a href="#wiki-sa">Abstract model</a>
+   * <a href="#wiki-sc">Core technologies to support</a>
+   * <a href="#wiki-si">Interfaces</a>
+
+## <a name="n" />Needs
+
+### <a name="nf" />Functionality
 
 EasySOA needs to allow for the deployment and startup of web services on various application servers, in order to:
 
@@ -11,7 +21,7 @@ It should allow for users to easily deploy one or several artifacts to the corre
 
 While we do not have the ambition to support major all major service stacks, the solution needs to be easily extensible by making the architecture pluggable.
 
-### Core technologies to support
+### <a name="nc" />Core technologies to support
 
 * **Maven**: Maven repositories are a major source of deployable artifacts ; supporting Maven would allow to deploy such artifacts on any compatible application server. A second aspect to handle is the support of POM artifacts as a source of information to retrieve dependencies.
 * **FraSCAti/FraSCAti Studio**: As a part of EasySOA itself, FraSCAti represents a first, major use case for artifact/runtime management, and as such must be a first-class supported stack.
@@ -20,9 +30,9 @@ While we do not have the ambition to support major all major service stacks, the
 
 (*) Some additional servers we could support are **SoapUI** and BPM engines (**Bonita**), whose "deployables" are simply configuration files that could easily be stored as documents within the service registry.
 
-## Specifications draft
+## <a name="s" />Specifications draft
 
-### Abstract model
+### <a name="sa" />Abstract model
 
 The abstract model revolves around the abstract notion of **Deployable**, meaning a file or set of files that can be deployed and run on an application server. Other entities are:
 
@@ -32,7 +42,7 @@ The abstract model revolves around the abstract notion of **Deployable**, meanin
 
 Each entity matches one or several interfaces that one needs to implement in order to make it supported by EasySOA. The interoperability of these different entities is highly technology-dependent, something that we need to take in consideration while designing the interfaces/APIs. *Example:* Maven artifacts are a kind of Deployable which can be reused for a lot of Java-powered servers, but will be unsupported by others.
 
-### Core technologies to support
+### <a name="sc" />Core technologies to support
 
 Here are listed how some of the technologies we could support match the different concepts:
 
@@ -74,7 +84,7 @@ Here are listed how some of the technologies we could support match the differen
 </tr>
 </table>
 
-### Interfaces
+### <a name="si" />Interfaces
 
 Here is a minimal detailed specification for the abstract model:
 
