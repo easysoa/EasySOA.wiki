@@ -44,7 +44,7 @@ Each entity matches one or several interfaces that one needs to implement in ord
 
 ### <a name="sc" />Core technologies to support
 
-Here are listed how some of the technologies we could support match the different concepts:
+Here is how some of the technologies we could support match the different concepts:
 
 <table>
 <tr>
