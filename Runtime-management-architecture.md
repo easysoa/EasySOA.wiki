@@ -1,5 +1,7 @@
 ## Needs
 
+### Functionality
+
 EasySOA needs to allow for the deployment and startup of web services on various application servers, in order to:
 
 * Allow to use FraSCAti Studio as an EasySOA Light runtime, and as the proxy provider for EasySOA ;
@@ -9,7 +11,7 @@ It should allow for users to easily deploy one or several artifacts to the corre
 
 While we do not have the ambition to support major all major service stacks, the solution needs to be easily extensible by making the architecture pluggable.
 
-## Core technologies to support
+### Core technologies to support
 
 * **Maven**: Maven repositories are a major source of deployable artifacts ; supporting Maven would allow to deploy such artifacts on any compatible application server. A second aspect to handle is the support of POM artifacts as a source of information to retrieve dependencies.
 * **FraSCAti/FraSCAti Studio**: As a part of EasySOA itself, FraSCAti represents a first, major use case for artifact/runtime management, and as such must be a first-class supported stack.
