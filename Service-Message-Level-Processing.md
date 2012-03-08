@@ -50,14 +50,13 @@ http://www.docjar.com/html/api/org/apache/cxf/message/Message.java.html
 and
 http://svn.apache.org/viewvc/cxf/trunk/distribution/src/main/release/samples/restful_dispatch/src/main/java/demo/restful/server/RestSourcePayloadProvider.java?view=markup
 
-`
-43     @Resource
-44     protected WebServiceContext wsContext;
-37     import org.apache.cxf.message.Message;
-51     String path = (String)mc.get(Message.PATH_INFO);
-52     String query = (String)mc.get(Message.QUERY_STRING);
-53     String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);
-`
+`43     @Resource`
+`44     protected WebServiceContext wsContext;`
+`37     import org.apache.cxf.message.Message;`
+`51     String path = (String)mc.get(Message.PATH_INFO);`
+`52     String query = (String)mc.get(Message.QUERY_STRING);`
+`53     String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
+
 ### Generic HTTP probe architecture redux :
 * frontend : HTTP / jetty (no choice here)
 * emitter / forwarder / sender (abstracted in its own SCA service) : could use a CXF REST or SOAP dynamic client, whose message uses HTTP & SOAP headers & content custom mapped from read ones ; though not better
