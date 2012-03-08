@@ -7,6 +7,7 @@
    * <a href="#wiki-sa">Abstract model</a>
    * <a href="#wiki-sc">Core technologies to support</a>
    * <a href="#wiki-si">Interfaces</a>
+   * <a href="#wiki-se">Example implementations</a>
 
 ## <a name="n" />Needs
 
@@ -53,6 +54,7 @@ Here is how some of the technologies we could support match the different concep
   <th>FraSCAti techs</th>
   <th>EasySOA techs</th>
   <th>SoapUI techs</th>
+  <th>Generic</th>
 </tr>
 <tr>
   <td>Deployable</td>
@@ -60,6 +62,7 @@ Here is how some of the technologies we could support match the different concep
   <td>FraSCAti Studio<br/>template</td>
   <td></td>
   <td>SoapUI configuration</td>
+  <td></td>
 </tr>
 <tr>
   <td>Deployable Descriptor Provider</td>
@@ -67,12 +70,14 @@ Here is how some of the technologies we could support match the different concep
   <td></td>
   <td>EasySOA Core Model</td>
   <td></td>
+  <td></td>
 </tr>
 <tr>
   <td>Deployable Provider</td>
-  <td></td>
+  <td>Maven repository</td>
   <td><i>(FraSCAti Studio<br/>tpl. repository?)</i></td>
   <td>EasySOA Repository</td>
+  <td></td>
   <td></td>
 </tr>
 <tr>
@@ -81,6 +86,7 @@ Here is how some of the technologies we could support match the different concep
   <td>FraSCAti [Studio]</td>
   <td><i>(Node Light server?)</i></td>
   <td>SoapUI mocks server</td>
+  <td>Copy/paste<br/>server</td>
 </tr>
 </table>
 
@@ -110,18 +116,18 @@ Allows to retrieve deployables
 
 > Deployable getDeployable(DeployableDescriptor descriptor) // (\*\*)
 
-**DeployableServer**
+**DeployableServer<T implements EventListenerService>**
 The entry point for controlling servers. All functionality is contained within embedded services that can be or not supported according to the server type.
 
 > DeploymentService getDeploymentService()    
-> ServerControlService getServerControlService()
-> EventListenerService getEventListenerService()
+> ServerControlService getServerControlService()   
+> T getEventListenerService()
 
 **DeploymentService**
 Allows to send or remove deployables
 
-> boolean deploy(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)   
-> boolean remove(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)
+> boolean deploy(Deployable d) // (\*\*) (\*\*\*)   
+> boolean remove(Deployable d) // (\*\*) (\*\*\*)
 
 **ServerControlService**
 Allows to start/stop the server
@@ -130,12 +136,15 @@ Allows to start/stop the server
 > boolean stop()
 
 **EventListenerService**
-Allows to handle various server events
+Empty interface, allows to handle various server events. Example implementation:
 
-> static final String ON_DEPLOY // ...   
-> boolean addOnDeployListener(String key, OnDeployListener listener) throws UnsupportedOperationException   
-> // ...
+> boolean addOnDeployListener(OnDeployListener listener)    
+> boolean addOnStartUpListener(OnStartUpListener listener)
 
 * (\*) Returns true if we are sure no dependency is missing. Might be false if the Descriptor comes from some incomplete information from the EasySOA model.
 * (\*\*) At this point, the implementing class should test the given parameter to make sure the deployable/deployable descriptor is indeed supported.
-* (\*\*\*) The "refreshServer" option allows to to force a server refresh to make sure the deployable is indeed made (un)available. While with most servers, this means restarting the server, FraSCAti allows to deploy artifacts more dynamically, making this option useful.
+* (\*\*\*) The server should, according to its configuration, decide whether to restart at this point the whole server, immediately start the specified deployable (FraSCAti/FraSCAti Studio), etc.
+
+### <a name="se" />Example implementations
+
+> TODO
