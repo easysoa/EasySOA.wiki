@@ -22,4 +22,56 @@ While we do not have the ambition to support major all major service stacks, the
 
 ## Specifications draft
 
-TODO
+### Abstract model
+
+The abstract model revolves around the abstract notion of **Deployable**, meaning a file or set of files that can be deployed and run on an application server. Other entities are:
+
+* **Deployable provider**: Software capable of storing and providing deployables ;
+* **Deployable descriptor provider**: File or software providing **Deployable descriptors**, meaning information regarding a deployable and/or its dependencies, at least allowing to retrieve the matching deployable within the Deployable provider ;
+* **Deployable server**: Where deployables are deployed and launched.
+
+Each entity matches one or several interfaces that one needs to implement in order to make it supported by EasySOA. The interoperability of these different entities is highly technology-dependent, something that we need to take in consideration while designing the interfaces/APIs. *Example:* Maven artifacts are a kind of Deployable which can be reused for a lot of Java-powered servers, but will be unsupported by others.
+
+### Core technologies to support
+
+Here are listed how some of the technologies we could support match the different notions:
+
+<table>
+<tr>
+  <th></th>
+  <th>Maven techs</th>
+  <th>FraSCAti techs</th>
+  <th>EasySOA techs</th>
+  <th>SoapUI techs</th>
+</tr>
+<tr>
+  <td>Deployable</td>
+  <td>Maven artifact</td>
+  <td>FraSCAti Studio<br/>template</td>
+  <td></td>
+  <td>SoapUI configuration</td>
+</tr>
+<tr>
+  <td>Deployable Descriptor Provider</td>
+  <td>POM files</td>
+  <td></td>
+  <td>EasySOA Core Model</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Deployable Provider</td>
+  <td></td>
+  <td><i>(FraSCAti Studio<br/>tpl. repository?)</i></td>
+  <td>EasySOA Repository</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Deployable Server</td>
+  <td></td>
+  <td>FraSCAti [Studio]</td>
+  <td><i>(Node Light server?)</i></td>
+  <td>SoapUI mocks server</td>
+</tr>
+</table>
+
+> TODO
