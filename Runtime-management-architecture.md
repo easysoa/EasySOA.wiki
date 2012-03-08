@@ -115,6 +115,7 @@ The entry point for controlling servers. All functionality is contained within e
 
 > DeploymentService getDeploymentService()    
 > ServerControlService getServerControlService()
+> EventListenerService getEventListenerService()
 
 **DeploymentService**
 Allows to send or remove deployables
@@ -127,6 +128,13 @@ Allows to start/stop the server
 
 > boolean start()   
 > boolean stop()
+
+**EventListenerService**
+Allows to handle various server events
+
+> static final String ON_DEPLOY // ...
+> boolean addOnDeployListener(String key, OnDeployListener listener) throws UnsupportedOperationException
+> // ...
 
 * (\*) Returns true if we are sure no dependency is missing. Might be false if the Descriptor comes from some incomplete information from the EasySOA model.
 * (\*\*) At this point, the implementing class should test the given parameter to make sure the deployable/deployable descriptor is indeed supported.
