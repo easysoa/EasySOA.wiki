@@ -45,22 +45,23 @@ http://svn.apache.org/viewvc/cxf/trunk/rt/frontend/jaxrs/src/test/java/org/apach
 CXF STS provider framework : SPI for implementing or integrating its own STS server in CXF
 See http://svn.apache.org/viewvc/cxf/trunk/rt/ws/security/src/main/java/org/apache/cxf/ws/security/sts/provider/SecurityTokenServiceProvider.java?view=markup
 
-CXF SOAP or REST gives access to HTTP headers and much more in its CXF Message with its own attributes, available using JAXWS WebServiceContext some are standard, others specific ex. Map  Message.PROTOCOL_HEADERS, see all at
-http://www.docjar.com/html/api/org/apache/cxf/message/Message.java.html
+CXF SOAP or REST gives access to HTTP headers and much more in its CXF Message with its own attributes, available using JAXWS WebServiceContext some are standard, others specific ex. Map  Message.PROTOCOL_HEADERS, see all at : http://www.docjar.com/html/api/org/apache/cxf/message/Message.java.html
 and
 http://svn.apache.org/viewvc/cxf/trunk/distribution/src/main/release/samples/restful_dispatch/src/main/java/demo/restful/server/RestSourcePayloadProvider.java?view=markup
 
-`43     @Resource`
+Sample code to obtain header informations. An injected WebServiceContext is used here :
 
-`44     protected WebServiceContext wsContext;`
+`   @Resource
 
-`37     import org.apache.cxf.message.Message;`
+    protected WebServiceContext wsContext;
 
-`51     String path = (String)mc.get(Message.PATH_INFO);`
+    import org.apache.cxf.message.Message;
 
-`52     String query = (String)mc.get(Message.QUERY_STRING);`
+    String path = (String)mc.get(Message.PATH_INFO);
 
-`53     String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
+    String query = (String)mc.get(Message.QUERY_STRING);
+
+    String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
 
 ### Generic HTTP probe architecture redux :
 * frontend : HTTP / jetty (no choice here)
@@ -75,20 +76,19 @@ than now at all.
 * emitter / forwarder / sender (abstracted in its own SCA service) : could use a CXF REST or SOAP dynamic client, whose message uses HTTP & SOAP headers & content taken easily from CXF Message ; though not much
 better than now.
 
-TODO Q FraSCAti CXF's implementation of the JAX-WS Handlers is based on
-its native interceptors
-http://soasidewalk.blogspot.com/2008/02/apache-cxf-and-soap-headers.html
-?? and WS-* headers ??
 
-TODO refs & also @handlerchain
+### EasySOA example
 
+A simple EasySOA example of provider/dispatcher API in a test using SOAP. See https://github.com/easysoa/EasySOA/blob/2983e8869e6d5307637facfdfe4f5f15c17a1b2b/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/test/java/org/easysoa/cxf/CxfProviderDispatcherTest.java
 
-JAX-WS Handlers
+At the moment, there is a problem using JAX-WS in FraSCAti : A lot of JAX-WS annotation are not fully supported by FraSCAti, most of the time simply ignored (see https://github.com/easysoa/EasySOA/issues/23).
+
+### JAX-WS Handlers
 JAXWS @HandlerChain annotation allows to configure JAXWS Handlers, which in CXF are CXF interceptors.
 See this tutorial : http://www.jroller.com/gmazza/entry/jaxws_handler_tutorial
 
-A simple example of provider/dispatcher API in a test. See https://github.com/easysoa/EasySOA/blob/2983e8869e6d5307637facfdfe4f5f15c17a1b2b/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/test/java/org/easysoa/cxf/CxfProviderDispatcherTest.java
-
-At the moment, there is a problem using JAX-WS in FraSCAti : A lot of JAX-WS annotation are not fully supported by FraSCAti, most of the time simply ignored (see https://github.com/easysoa/EasySOA/issues/23).
+TODO Q FraSCAti CXF's implementation of the JAX-WS Handlers is based on its native interceptors
+http://soasidewalk.blogspot.com/2008/02/apache-cxf-and-soap-headers.html
+?? and WS-* headers ??
 
 
