@@ -103,13 +103,13 @@ Allows to retrieve deployables
 **DeployableServer**
 The entry point for controlling servers. All functionality is contained within embedded services that can be or not supported according to the server type.
 
-> DeploymentService getDeploymentService()
+> DeploymentService getDeploymentService()    
 > ServerControlService getServerControlService()
 
 **DeploymentService**
 Allows to send or remove deployables
 
-> boolean deploy(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)
+> boolean deploy(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)   
 > boolean remove(Deployable d, boolean refreshServer) // (\*\*) (\*\*\*)
 
 **ServerControlService**
