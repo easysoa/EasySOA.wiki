@@ -29,7 +29,7 @@ TODO tunnel != http proxy, ref monit
 
 ## FraSCAti intents
 
-TODO ex. UML activity diagram tracer
+Here is an example of intent generating UML sequence diagrams from SCA components at runtime : http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Fintents%2Fuml-sequence-diagram%2F&#
 
 Benefit and drawbacks : can be simply added in an SCA component but the usage of intent it can be diffucult to have access and to modify protocol informations. In this cas, the use of intent is limited to business logic.
 
