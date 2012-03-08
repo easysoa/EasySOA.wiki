@@ -17,6 +17,11 @@ TODO ex. UML activity diagram tracer
 
 - CXF interceptors / JAXWS handlers : Using CXF Provider (server) / Dispatcher (client) api. With this API, we could create dynamic HTTP clients / servers for REST and especially for SOAP protocols.
 
+### Proxy Wrapper
+
+## FraSCAti intents
+
+
 
 ## CXF interceptors / JAXWS handlers
 
@@ -55,10 +60,13 @@ Sample code to obtain header informations. An injected WebServiceContext is used
 `import org.apache.cxf.message.Message;`
 
 `@Resource`
+
 `protected WebServiceContext wsContext;`
 
 `String path = (String)mc.get(Message.PATH_INFO);`
+
 `String query = (String)mc.get(Message.QUERY_STRING);`
+
 `String httpMethod = (String)mc.get(Message.HTTP_REQUEST_METHOD);`
 
 ### Generic HTTP probe architecture redux :
