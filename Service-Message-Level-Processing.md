@@ -9,8 +9,8 @@ Two main functions :
 
 Three Methods / Solutions
 
-- Proxy wrapper : The Http discovery proxy act as a proxy wrapper. 
+- Proxy wrapper : The Http discovery proxy act as a proxy wrapper.
 
-- FraSCAti intents : An intent can be plugged on a component.
+- FraSCAti intents : An intent can be plugged on a SCA component.
 
-- CXF interceptors : Using CXF Provider / Dispatcher api. 
+- CXF interceptors : Using CXF Provider / Dispatcher api.
