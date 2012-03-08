@@ -15,7 +15,7 @@ While we do not have the ambition to support major all major service stacks, the
 
 * **Maven**: Maven repositories are a major source of deployable artifacts ; supporting Maven would allow to deploy such artifacts on any compatible application server. A second aspect to handle is the support of POM artifacts as a source of information to retrieve dependencies.
 * **FraSCAti/FraSCAti Studio**: As a part of EasySOA itself, FraSCAti represents a first, major use case for artifact/runtime management, and as such must be a first-class supported stack.
-* **EasySOA Core Model**: By interacting with the EasySOA model, we should be able to retrieve information about deployables (e.g.: thanks to [discovery by classpath analysis](Discovery-by-classpath-analysis)) and service dependencies, which should be useful for the management of runtimes.
+* **EasySOA Core Model**: By interacting with the EasySOA model, we should be able to retrieve information about deployables (e.g.: thanks to [discovery by classpath analysis](Discovery-by-classpath-analysis)) and service dependencies, which should additionally allow for a tighter integration with the rest of EasySOA.
 * **EasySOA Artifact Repository**: While it is not specified yet, it is planned to provide a form of technology-agnostic deployable repository within EasySOA (Nuxeo?), in order to make it easier to support non-Maven compatible servers(*)
 
 (*) Some additional servers we could support are **SoapUI** and BPM engines (**Bonita**), whose "deployables" are simply configuration files that could easily be stored as documents within the service registry.
