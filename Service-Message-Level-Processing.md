@@ -1,5 +1,3 @@
-**DRAFT**
-
 # Service message level processing
 
 Two main functions : 
