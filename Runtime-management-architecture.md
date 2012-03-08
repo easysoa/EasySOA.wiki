@@ -147,4 +147,22 @@ Empty interface, allows to handle various server events. Example implementation:
 
 ### <a name="se" />Example implementations
 
-> TODO
+* **Deployable**
+  * MavenArtifact
+  * FraSCAtiStudioTemplate
+  * SoapUIConfiguration
+  * BonitaWorkflow
+* **DeployableDescriptorProvider**
+  * MavenPOM `(provides one MavenArtifactDescriptor)`
+  * MavenApplicationPOM `(provides all MavenArtifactDescriptors from all child modules)`
+  * EasySOAModelAPI `(allows to retrieve various types of DeployableDescriptors)`
+* **DeployableProvider**
+  * MavenRepository `(retrieves MavenArtifacts)`
+  * FraSCAtiStudioTemplateRespository `(retrieves FraSCAtiStudioTemplates)`
+  * EasySOARepository `(retrieves SoapUIConfigurations & BonitaWorkflows)`
+* **DeployableServer**
+  * FraSCAtiServer
+  * SoapUIServer
+  * BonitaServer
+  * AbstractCopyPasteServer `(with some configuration, is enough to support deployment to Tomcat for instance)`
+
