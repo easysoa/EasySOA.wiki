@@ -109,7 +109,7 @@ Source of information regarding deployables.
 **Deployable extends DeployableDescriptor**
 Describes a deployable (can be a file or a directory).
 
-> URI getLocation()
+> InputStream getAsInputStream()
 
 **DeployableProvider**
 Allows to retrieve deployables
