@@ -40,6 +40,15 @@
 </tr>
 </table>
 
+### Launching specific components
+
+<table>
+<tr>
+<td>[[Setting up the service registry]]</td>
+<td>[[Setting up the discovery by browsing tool]]</td>
+</tr>
+</table>
+
 ### Customizing EasySOA
 
 <table>
