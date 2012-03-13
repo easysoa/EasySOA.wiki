@@ -39,7 +39,7 @@ Instructions to setup these applications (including Git) are detailed on [this p
 * Sun's 1.6 Java JDK
 * Maven 2
 * [Buildr][1]
-* [Nuxeo DM][4] 5.4.2 (with Derby as a database, which is set by default)
+* [Nuxeo DM][4] 5.5 (with Derby as a database, which is set by default)
 * [node.js](http://nodejs.org/)
 
 Please note that for now, it **only works on Linux**. It might work on Windows with Cygwin, but it has not been tested at the moment.
