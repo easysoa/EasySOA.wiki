@@ -2,7 +2,7 @@
 
 This article explains how to set up a service registry instance without using the full release.
 
-The [Nuxeo Installation Guide](http://doc.nuxeo.com/display/DMDOC/Nuxeo+DM+-+Installation+Guide) explains how to install and run Nuxeo DM. After having installed Nuxeo 5.4.2, you have to get a copy of the EasySOA repository (`git clone git://github.com/easysoa/EasySOA.git`, see [this page](Development Environment) for installing Git) and install the EasySOA plugins:
+The [Nuxeo Installation Guide](http://doc.nuxeo.com/display/DMDOC/Nuxeo+DM+-+Installation+Guide) explains how to install and run Nuxeo DM. After having installed Nuxeo 5.5, you have to get a copy of the EasySOA repository (`git clone git://github.com/easysoa/EasySOA.git`, see [this page](Development Environment) for installing Git) and install the EasySOA plugins:
 
 ## Without Buildr
 
