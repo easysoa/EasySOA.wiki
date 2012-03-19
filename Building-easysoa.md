@@ -7,12 +7,9 @@ TODO see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA and https://g
 ## Building dependencies
 
 ### FraSCAti
-You don't have to build FraSCAti, we rely on the nightly snapshot build of its latest development version.
+You don't have to build FraSCAti, we rely on the nightly snapshot build of its latest development version. More information about FraSCAti follows.
 
-(As of 2012/02/14) FraSCAti has nightly builds & is configured as follows, **TODO** update EasySOA poms & dev doc and see to what further extent FraSCAti maven setup has been cleaned up (own repository, OAW...).
-
-
-FraSCAti is continuously built on following two integration servers:
+As of 2012/02/14, FraSCAti is continuously built on the following two integration servers:
 
 * http://bamboo.ow2.org/browse/SCA/
 * https://ci.lille.inria.fr/frascati/
@@ -23,28 +20,29 @@ Maven artefacts for FraSCAti are automatically deployed at https://frascati-repo
 
 Moreover, as of 2012/02/23, Sonar metrics for FraSCAti are available at http://sonar.ow2.org . Other metrics computed by Ohloh are available at http://www.ohloh.net/p/frascati .
 
-Note that releasing EasySOA requires a FraSCAti release, which is (not yet) available from FraSCAti continuous integration.
-
-sonar http://sonar.ow2.org/
-We currently rely on FraSCAti's latest development version (though before we used official releases). We'll try to make this part easier or even remove it. For now, to have one you can either
-
-* build FraSCAti, see https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA
-* or add to the root EasySOA pom.xml a repository containing FraSCAti snapshots. Ex: https://frascati-repo.lille.inria.fr/nexus/content/repositories/snapshots contains 1.5 snapshots dating back to August (as of 20120106), which should work but we didn't try.
 
 ### Nuxeo
 You don't have to build Nuxeo, we rely on its latest release. We're working on upgrading it to depending on the latest development version.
 
 
-## Building
-
-### Without tests
-First whithout tests, so it's speedier and focuses on getting all dependencies :
+## Compiling
+First build it whithout tests, so it's speedier and focuses on getting all dependencies :
 ```mvn -Dmaven.test.skip=true clean install```
 
 When you're sure you're up-to-date on all the dependencies, you can speed it up by going offline using the -o option :
 ```mvn -o -Dmaven.test.skip=true clean install```
 
-### With all tests
+
+## Deploying
+To have a running EasySOA, you can either build a [full release](https://github.com/easysoa/EasySOA/wiki/Releasing-EasySOA), or use various tricks to only have some parts of it up and running :
+
+* to have an EasySOA Registry server (Nuxeo), copy the built contents of easysoa-registry/nuxeo-packaging/target in your Nuxeo Platform's home directory
+* to run bits of FraSCAti-configured architecture (HTTP monitoring & mining features), run the right JUnit test with "pause"-like code (ex. "in.read()") in it among those under easysoa-proxy, see monitoring's [ProxyStarter](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/test/java/org/openwide/easysoa/test/ProxyStarter.java) example.
+* to run node.js parts (home page, service discovery by browsing...), go in easysoa-web and execute run.sh/bat.
+
+## Testing
+
+### Building with all tests
 **CAUTION currently broken** because of [#37 Problem closing Jetty HTTP binding component, forbids tests in CI] (https://github.com/easysoa/EasySOA/issues/37)
 
 At the root do :
