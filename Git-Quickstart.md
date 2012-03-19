@@ -70,7 +70,7 @@ or by adding in your .git/config
 ### Solving merge conflicts
 A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved as shown above by doing a merge and committing it. But there are often better alternatives, especially when it gets complex.
 
-To avoid merges as much as possible, remove your commits since your last update (but keep your changes in files !) by using [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
+To avoid merges as much as possible, use [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull, in order to remove your commits since your last update (but keep your changes in files !) : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
 
     branch.autosetuprebase = always
 
