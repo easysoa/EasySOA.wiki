@@ -1,5 +1,5 @@
   
-## Basics
+## Basics : SCM as usual
 At its simplest, git may be seen as source version control with your own source repository within your development environment, where you have to commit before contributing back to the shared source repository.
 
 So to work on EasySOA, [set up git](http://help.github.com/set-up-git-redirect) and then :
@@ -14,8 +14,8 @@ So to work on EasySOA, [set up git](http://help.github.com/set-up-git-redirect) 
     git push
 
 
-## The peer-to-peer way
-When at some point you want to get more benefits from git, you have to understand how it works - that's peer-to-peer. So let's throw clone & pull out of the window from now, and do it back again from the start.
+## The real deal : the peer-to-peer way
+When at some point you want to get more benefits from git, you have to understand how it works - that's peer-to-peer. So let's throw clone & pull out of the window from now, and do it back again from the start by rather managing "remote" repository references by hand.
 
 ### getting a repo :  
     mkdir easysoa-myrepo  
@@ -65,11 +65,21 @@ or by adding in your .git/config
         merge = refs/heads/master
 
 
-### solving merge conflicts
-A conflict happens when the same file has seen different commits in parallel on its local and remote repository. It can be solved as shown above by doing a merge and committing it. However, there are often better alternatives, especially when it gets complex :
+## Good practices
+
+### Solving merge conflicts
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved as shown above by doing a merge and committing it. But there are often better alternatives, especially when it gets complex.
+
+To avoid merges as much as possible, remove your commits since your last update (but keep your changes in files !) by using [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
+
+    branch.autosetuprebase = always
+
+This also keeps the commit history simple. It is almost mandatory when working less often than other committers in order to avoid big merges for few & small commits. However, you may want to avoid it unless necessary if you're the main committer or you're working temporarily on a big set of consistent commits, such as when doing a comprehensive refactoring.
+
+This being said that in praise of rebase, here is the full list of alternatives to solve merge conflicts :
 
 * if you've not committed yet, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
-* if you've committed but not pushed yet, delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`
+* if you've committed but not pushed yet, use a rebase as said above, or delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`.
 * if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
 
 
@@ -94,7 +104,6 @@ Go in the project where you want to merge another project. Then execute the foll
 
 
 ## FAQ  
-   * when working less often than others, keep the commit history simple and without big merges for small commits, using one of the merge alternatives described above, or [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) to create one big plain commit instead of merging your branch
    * how to mirror a repo : git clone --mirror git@github.com:easysoa/EasySOA.git
  and how to keep it up to date : git fetch -q --all (thanks [redmine](http://www.redmine.org/projects/redmine/wiki/HowTo_keep_in_sync_your_git_repository_for_redmine)
    * git can't work because of an index-lock file in .git/ : with EGit doesn't work, with shell just remove it  
