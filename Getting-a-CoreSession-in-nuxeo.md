@@ -81,7 +81,7 @@ Example from *org.nuxeo.ecm.platform.mail.listener.MailEventListener*:
 
 Note: other login() functions are also available, including `login(String username, Object password)`.
 
-In the case of events triggered by the **scheduler** (Quartz), we can use the username from the EventContext's Principal instance.
+In the case of events triggered by the **scheduler** (Quartz), the login part is unnecessary if you configured an username in your contribution.
 
 ## <a name="runner" />Via an "UnrestrictedSessionRunner"
 
