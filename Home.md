@@ -130,7 +130,7 @@
   * [[Making changes to the SOA model and API]]
   * [[Getting a CoreSession in Nuxeo]]
   * [[Service finder strategies reference]]
-  * [[Nuxeo FAQ]]
+  * [[Nuxeo quick reference]]
 
 ### Other components
 
