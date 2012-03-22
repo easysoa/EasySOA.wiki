@@ -1,7 +1,9 @@
+# Nuxeo quick reference
 * document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
 * [query reference & examples] (https://doc.nuxeo.com/display/NXDOC/NXQL)
 * bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
 * [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
+
 
 # FAQ
 
@@ -12,7 +14,7 @@
 ### How can I reset all Nuxeo data?
 Simply remove the `nxserver/data` folder from Nuxeo (in the EasySOA package, Nuxeo is filed under the `serviceregistry` folder).
 
-## Enabling remote debugging
+### Enabling remote debugging
 
 Open `bin/nuxeo.conf` and uncomment the "DEBUGGING" options line:
 
