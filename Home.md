@@ -128,7 +128,7 @@
 
   * [[Developing on the Service Registry]]
   * [[Making changes to the SOA model and API]]
-  * [[Getting a CoreSession in Nuxeo]]
+  * [[Nuxeo CoreSession and Transactions]]
   * [[Service finder strategies reference]]
   * [[Nuxeo quick reference]]
 
