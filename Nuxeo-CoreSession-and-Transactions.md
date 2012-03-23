@@ -1,4 +1,4 @@
-# Getting a CoreSession in nuxeo
+## Getting a CoreSession in nuxeo
 
 * <a href="#el">Through an event listener's context</a>
 * <a href="#seam">Through a Seam context</a>
@@ -8,7 +8,7 @@
 * <a href="#we">Through the WebEngine context</a>
 * <a href="#test">In tests: by dependency injection</a>
 
-## <a name="el" />Through an event listener's context
+### <a name="el" />Through an event listener's context
 
 Any _document_ event holds an event context which is a **DocumentEventContext** instance. It is then ensured to contain a CoreSession (not always the case with other event contexts). Example:
 
@@ -26,7 +26,7 @@ public class ServiceAPIListener implements EventListener {
 }
 </pre>
 
-## <a name="seam" />Through a Seam context
+### <a name="seam" />Through a Seam context
 
 CoreSessions can be injected on a Bean, example:
 
@@ -45,7 +45,7 @@ public class ScaImportBean {
 }
 </pre>
 
-## <a name="restlet" />Through a Restlet request
+### <a name="restlet" />Through a Restlet request
 
 Example from the EasySOA discovery API (in the *easysoa-registry-rest* bundle):
 
@@ -65,7 +65,7 @@ public class DiscoveryRest {
 }
 </pre>
 
-## <a name="open" />By opening a repository manually
+### <a name="open" />By opening a repository manually
 
 Example from *org.nuxeo.ecm.platform.mail.listener.MailEventListener*:
 
@@ -83,7 +83,7 @@ Note: other login() functions are also available, including `login(String userna
 
 In the case of events triggered by the **scheduler** (Quartz), the login part is unnecessary if you configured an username in your contribution.
 
-## <a name="runner" />Via an "UnrestrictedSessionRunner"
+### <a name="runner" />Via an "UnrestrictedSessionRunner"
 
 Create a class that extends *org.nuxeo.ecm.core.api.UnrestrictedSessionRunner*, then launch it by using the runUnrestricted() method. See for example the *EasySOAInitComponent + DomainInit* use:
 
@@ -104,11 +104,11 @@ public class DomainInit extends UnrestrictedSessionRunner {
 }
 </pre>
 
-## <a name="we" />Through the WebEngine context
+### <a name="we" />Through the WebEngine context
 
 Any Resource registered by a WebEngineModule can access a `WebContext` object which holds a CoreSession.
 
-## <a name="test" />In tests: by dependency injection
+### <a name="test" />In tests: by dependency injection
 
 Use the *@Inject* annotation:
 
@@ -122,3 +122,18 @@ public class DocumentServiceTest {
     ....
 }
 </pre>
+
+
+## Using & configuring transactions in Nuxeo :
+Transactions can be configured in Nuxeo using following ways :
+
+* in seam UI, jboss seam annotations @Transactional
+* in webengine ui, one transaction around each UI request (session in view pattern), save if disabled or XML-configured otherwise on some URL patterns. See http://doc.nuxeo.com/display/NXDOC/Session+And+Transaction+Management
+* in async events, AsyncEventExecutor execute a ReconnectedEventBundleImpl in its transaction thanks to EventBundleTransactionHandler, which uses TransactionHelper with custom retry & timeout.
+* in services, @Transacted method annotation (used nowhere ??) : if TransactedServiceProvider is in use, Framework.getLocalService() will provide an instance of the service that is wrapped by a proxy by TransactedInstanceHandler.newProxy() that does a transaction (using TransactionHelper) around calls to @Transacted-annotated methods.
+* in tests, TransactionalFeature. Uses TransactionHelper.
+
+Additional helpers :
+
+* TransactionHelper : explictly manage user transactions (Nuxeo's JTA Transaction manager's UserTransaction)
+* TransactionalCoreSessionWrapper : Wrapper around a CoreSession that gives it transactional behavior (including events). Uses TransactionHelper.
