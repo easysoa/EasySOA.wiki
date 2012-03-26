@@ -10,15 +10,11 @@
 
 **Discovery scheduling/execution/validation**
 
-* Configure replay scheduling though an XML contribution **(see below)**
+* Configure replay scheduling though an XML contribution **(see <a href="#wiki-a">below</a>)**
 * Run Nuxeo
-* When the scheduled validation is run, a report is made and saved **(see below)**
+* When the scheduled validation is run, a report is made and saved **(see <a href="#wiki-b">below</a>)**
 
-## Recording discovery exchanges
-
-* See [[Exchange record, replay & more]]
-
-## Creating a new scheduled validation
+## <a name="a" />Creating a new scheduled validation
 
 ```xml
   <extension target="org.easysoa.core.service.ValidationSchedulerComponent" point="schedules">
@@ -26,7 +22,7 @@
   </extension>
 ```
 
-## Validation reports
+## <a name="b" />Validation reports
 
 TODO
 
