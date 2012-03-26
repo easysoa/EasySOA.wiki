@@ -30,7 +30,7 @@
 <th>Using services</th>
 <td>[[Service Scaffolder]]</td>
 <td>[[Exchange record, replay & more]]</td>
-<td></td>
+<td>[[Scheduled validation & report]]</td>
 </tr>
 <tr>
 <th>Developing services</th>
