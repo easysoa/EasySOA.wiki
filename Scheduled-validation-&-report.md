@@ -24,7 +24,7 @@
 
 ## <a name="b" />Validation reports
 
-TODO
+Reports can be found stored as **files** attached to the Workspace document.
 
 <img src="https://github.com/easysoa/EasySOA/wiki/img/validation/scheduledValidation.png" />
 
