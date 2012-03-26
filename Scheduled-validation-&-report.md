@@ -2,7 +2,7 @@
 
 ## Recording discovery exchanges
 
-* See [Exchange record, replay & more]
+* See [[Exchange record, replay & more]]
 
 ## Creating a new scheduled validation
 
