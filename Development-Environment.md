@@ -102,10 +102,16 @@ more at http://buildr.apache.org/installing.html
 
 Get Eclipse for Java, Classic or EE (at least check you have the XML editors) and the plugins for :
 
-* **Maven**. To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
-* **EGit** : great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
+* **Maven** (Maven to Eclipse, m2e):  To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
+* **EGit**: great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
 * **SVN** (to work with the development version of Frascati)
-* **Node** : The "Chrome Developer Tools" provides useful debugging features for Node. A full setup tutorial is available [on the node wiki](https://github.com/joyent/node/wiki/using-eclipse-as-node-applications-debugger).
+* **Node**: The "Chrome Developer Tools" provides useful debugging features for Node. A full setup tutorial is available [on the node wiki](https://github.com/joyent/node/wiki/using-eclipse-as-node-applications-debugger).
+
+To import EasySOA's projects in Eclipse after a checkout, just use "File > Import... > Existing Maven Projects" (requires m2e) and select the EasySOA root directory.
+Other projects may have no associated POM, and in these cases explicit import is required. The following projects are concerned (as of 28/03/2012):
+
+* easysoa-web
+* samples/Talend-Airport-Service/Talend-Airport-Service-Tutorial
 
 #### Others
 
