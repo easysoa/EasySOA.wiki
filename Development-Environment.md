@@ -52,16 +52,24 @@ Install JDK 6 : either
 
 * get and build it (requires gcc, autoconf, automake, python)  
 
-do :  
+do:  
 
     git clone --depth 1 https://github.com/joyent/node.git  
+    ./configure  
+    make  
+    sudo make install  
+
+or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.org), unpack it and do as mentionned above:
+
     ./configure  
     make  
     sudo make install  
   
 * OR install it as packages
 
-**Windows** : Official binaries are available from the [[official website]](http://nodejs.org/#download)
+ * **Windows**: Official binaries are available from the [official website](http://nodejs.org/#download)
+
+ * **Linux**: Packages from your distribution's repositories may be outdated. As of 29/03/2012, version 0.2.6 is known not to work with EasySOA, while 0.6.14 does and possibly 0.4.x too.
 
 * _More at https://github.com/joyent/node/wiki/Installation_
 
