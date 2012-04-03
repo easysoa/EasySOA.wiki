@@ -1,3 +1,5 @@
+On this page is explained the repository layout (the project list is not exhaustive).
+
 ## Service registry
 
 ### easysoa-registry
@@ -37,5 +39,5 @@ The project actually embeds 2 servers, since it also holds the web proxy used fo
 ### easysoa-common
 Features transversal resources needed by the projects. Mainly holds Java constants (port numbers, etc.).
 
-### communication
+### resources
 Contains various communication resources (including Logos, slideshow templates, etc.).
