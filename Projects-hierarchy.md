@@ -1,4 +1,4 @@
-On this page is explained the repository layout (the project list is not exhaustive).
+On this page is explained most of the repository layout (the project list is not exhaustive).
 
 ## Service registry
 
@@ -35,6 +35,9 @@ Contains a lightweight EasySOA web server (based on [Node](http://nodejs.org/)),
 The project actually embeds 2 servers, since it also holds the web proxy used for discovery by browsing.
 
 ## Other projects
+
+### easysoa-distribution
+Provides the scripts and resources needed to package the whole EasySOA demo (using Buildr).
 
 ### easysoa-common
 Features transversal resources needed by the projects. Mainly holds Java constants (port numbers, etc.).
