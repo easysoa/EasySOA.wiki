@@ -110,3 +110,13 @@ Sometimes submodules don't have a parent where the FraSCAti repository is define
 
 In this case, FraSCAti dependencies are not downloaded because they are not looked for in the right repository. To solve it, add the FraSCAti repository AND plugin repository definitions in the submodule and tell us about it. See effort towards better integration in build of Inria-contributed submodules in https://github.com/easysoa/EasySOA/issues/90 .
 
+### "Errors when compiling generated Java membrane source" when starting FraSCAti in tests
+Detailed error :
+
+    ...
+    INFO: org.easysoa.proxy.LogIntentFCSCAContentControllerImpl
+    INFO: org.easysoa.proxy.LogIntentFCscaPrimitiveFC330532bd
+    INFO: Compiling...
+    ATTENTION: Errors when compiling generated Java membrane source
+
+Solution : if you're using openjdk, try rather Oracle / Sun's jdk.
