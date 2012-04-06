@@ -27,6 +27,12 @@
 <td>[[Collaborative features]]</td>
 </tr>
 <tr>
+<th></th>
+<td>[[Runtime management]]</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <th>Using services</th>
 <td>[[Service Scaffolder]]</td>
 <td>[[Exchange record, replay & more]]</td>
