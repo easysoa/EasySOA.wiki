@@ -1,8 +1,8 @@
 # Runtime management
 
-By using the EasySOA registry, it is possible to link Application documents ("AppliImpls") to a **runtime server**, i.e. an application server that can launch the services stored in that Application. Once this is done, it is then possible to easily *deploy artifacts* or *start/stop* the server.
+By using the EasySOA registry, it is possible to link Application documents ("AppliImpls") to a **runtime server**, i.e. an application server that can launch the related services. Once this is done, it is possible to easily *deploy artifacts* or *start/stop* the server.
 
-In order to provide the artifacts needed by that server, it is possible to define **deployable providers** as sources for any needed data (for instance, Maven JARs to deploy).
+In order to provide the artifacts needed by that server, we need to define **deployable providers** as sources for any needed data (for instance, Maven JARs to deploy).
 
 **Currently implemented technologies**
 
@@ -19,7 +19,7 @@ In order to provide the artifacts needed by that server, it is possible to defin
 
 ## Runtime configuration
 
-The configuration of all runtime instances & deployable providers is done through XML contributions (see [[Nuxeo quick reference]]), like below:
+The configuration of all runtime instances & deployable providers is done through XML contributions ([[Nuxeo quick reference]]), like below:
 
 ```xml
 <extension target="org.easysoa.runtime.service.RuntimeManagementService" point="runtimeServers">
@@ -42,17 +42,17 @@ The configuration of all runtime instances & deployable providers is done throug
   </extension>
 ```
 
-Once this is done, these entities can be attached to an AppliImpl by using the service registry GUI:
+Once this is done, these can be attached to an AppliImpl by using the service registry GUI:
 
 * Browse to any AppliImpl ;
 * Go to the "Edit" tab ;
-* Choose the runtime & deployable provider, as below.
+* Choose the runtime & deployable provider, like below.
 
 [[/img/runtimeManagement/setRuntime.png]]
 
 ## Setting the required deployables
 
-All we need now before to be able to control the server is to know which deployables are needed. For now, the only reliable way to define deployables is through the [[REST Discovery API|Discovery REST API documentation]]. You can use any REST client to do that (below is used [RESTClient](https://addons.mozilla.org/en-US/firefox/addon/restclient/), a Firefox Extension):
+Now, all we need before to be able to control the server, is to know which deployables are needed. Currently the only reliable way to define deployables is through the [[REST Discovery API|Discovery REST API documentation]]: you can use any REST client to do that (below is used [RESTClient](https://addons.mozilla.org/en-US/firefox/addon/restclient/), a Firefox Extension):
 
 [[/img/runtimeManagement/setDeployables.png]]
 
@@ -62,7 +62,7 @@ Here, the REST request allowed EasySOA to know the exact ID of a Maven artifact 
 
 ## Runtime control
 
-Once everything is configured, it is possible through the AppliImpl view tab to deploy/start/stop the runtime, and view the current runtime state.
+Once everything is configured, we can finally use the AppliImpl "view" tab to deploy/start/stop the runtime, and view the current runtime state.
 
 [[/img/runtimeManagement/controlRuntime.png]]
 
