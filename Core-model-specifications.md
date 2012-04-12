@@ -1,5 +1,7 @@
 # Core model specifications (Work in progress)
 
+    <<< Back to [[Final soa model design]]
+
 > **To the consortium members:** This page is a work in progress ; feel free to edit it and discuss improvements on the EasySOA mailing-lists.
 
 _**!! CURRENTLY WORKED ON BY @mkalam-alami**_
