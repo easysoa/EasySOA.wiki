@@ -2,8 +2,6 @@
 
     <<< Back to [[Final soa model design]]
 
-_**!! CURRENTLY WORKED ON BY @mkalam-alami**_
-
 ## Introduction
 
 This model has been initiated during the April, 11 "codecamp" attended by Open Wide, Nuxeo & EasiFab. Note that:
@@ -81,4 +79,6 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 ## <a name="views" />4. Views
 
-The EasySOA model aims to support several navigation views (~ 1 per role), which have yet to be clearly specified.
+The EasySOA model aims to support several navigation views (~ 1 per role), most of them having yet to be clearly specified.
+
+* **Navigation by project:** Allows all users to explore any resource related to a project. Thus, it gathers arbitrarily all Environments, Deliverables & Requirements that are worked on (through a dashboard?), and helps collaborating around them. 
