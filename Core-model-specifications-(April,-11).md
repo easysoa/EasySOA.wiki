@@ -46,7 +46,7 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 ### Implementation-time concepts
 
-* **Deliverable** (FR=Livrable):
+* **Deliverable** (FR=Livrable): Artifact needed for the implementation of services. It might directly implement one or more services, or be required by these.
   * Deployable artifact location
   * Source code location
   * Datasets / Tests
@@ -57,11 +57,11 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 ### Deployment-time concepts
 
-* **Environment**:
-* **DeployedDeliverable** (FR=Implantation): 
-* **Endpoint**: 
-* **SLA**:
-* **SLM**:
+* **Environment**: Instance of the information system (or a part of it), deployed for a specific purpose (= production, staging, development...)
+* **DeployedDeliverable** (FR=Implantation): An instance of a Deliverable, deployed on an application server, within an Environment.
+* **Endpoint**: A Service made available through the web by a DeployedDeliverable, at a specific URL.
+* **SLA**: Service-Level Agreement. An agreement made between the provider and the consumer of an Endpoint regarding its Quality of Service.
+* **SLM**: Service-Level Reporting(?). Gathers relevant data that mainly ensures that an SLA has been succesfully satisfied.
 
 ![Schema](http://github.com/easysoa/EasySOA/wiki/img/model/codeCampDeployment.png)
 
