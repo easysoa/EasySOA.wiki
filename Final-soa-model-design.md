@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <th>Model extensions</th>
-<td></td>
+<td>[[Workflow integration to the model]]</td>
 <td></td>
 </tr>
 <tr>
