@@ -18,6 +18,7 @@ This model has been initiated during the April, 11 "codecamp" attended by Open W
 3. [Implementation constraints](#wiki-constraints)
   * [Versioning](#wiki-versioning)
   * [Roles and rights](#wiki-rights)
+4. [Views](#wiki-views)
 
 **Resources**
 
@@ -98,3 +99,28 @@ In particular, it does not at all suggest that the system is hypothetical, that 
 ### <a name="versioning" /> Versioning
 
 ### <a name="rights" /> Roles and rights
+
+## <a name="views" />4. Views
+### Dependency hierarchy
+This would be a view in which the root is the system, its children are end-user services, grand-children are the services providers, their own children are (optional) providers' internal implementations as services, whose children are their own providers, and so on.
+
+    MySystem
+    |_ MyService1
+    |  |_ Provider1.1
+    |  |  |_ MappedService1.1
+    |  |     |_ MappedService1.1's provider 1
+    |  |     |_ MappedService1.1's provider 2
+    |  |_ Provider1.2 (outsourced)
+    |_ MyService2
+       |_ Provider2.1 (outsourced)
+       |_ Provider2.2
+          |_ MappedService2.2
+             |_ MappedService2.2's provider 1
+             |_ MappedService2.2's provider 2
+
+This would, in particular, allow to transparently get a hierarchised view like "system > workflow > service", since workflows will probably be services that are only used by end-users
+
+An important question here is: where should we stop ?
+
+* At an arbitrary depth
+* Never, but the user has to unfold a node to dynamically retrieve its children
