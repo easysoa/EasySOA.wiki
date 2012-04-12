@@ -8,7 +8,7 @@
 [[Core model schema]]<br />
 [[Core model user stories]]
 </td>
-<td>[[Discussion|Core model design discussion]]
+<td>[[Core model design discussion]]
 </td>
 </tr>
 <tr>
