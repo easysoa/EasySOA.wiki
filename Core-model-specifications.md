@@ -44,6 +44,23 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 > TODO Schema
 
+#### Comments
+##### System
+* We might want to rename this to "target", or "target system", or "system definition", or "system description". The word "system" alone is most generic and might prove confusing in the future.
+In particular, it does not at all suggest that the system is hypothetical, that it is a system "to be" or "that was planned", much closer to a set of requirements than to a representation of the system, which can have multiple instances, _all of them_ satisfying the requirements.
+
+##### Service
+* Same remarks as above. "Service definition" or "service description" might be a wiser choice.
+* _Note:_ If we used this word in its broadest meaning, a "Service" could be a desktop/web Application, a Web Service, or even an executable workflow.
+
+##### Requirements
+* These could be considered as a simple set of "attachments" to a "service". Indeed, the "service" object (in the "design-time concepts") is a representation of "something that we want to create". Therefore, requirements fit perfectly among the "attributes" of this object.
+* The same reasoning could be used about "System".
+
+##### Provider
+* As we mentionned during the 2012/04/11 meeting, there will probably be two types of "providers": internal (refering to a "Service" object) and external (refering to an outsourced operation). In any case, before identifying the provider (mapping it to a service, or deciding it has to be outsourced), a set of requirements must be agreed on, and should be stored in this object: for instance "this provides information on the current weather, and takes a location as an argument". Therefore we should provide a requirement attribute for Provider as well.
+* From an history point of view, it might be useful to be able to re-use a provider description in another system, for example by copying it and keeping a link to the "source" description. There is probably sometimes frequently used providers, even external ones, and in such case it might prove useful to be able to find what actual provider (which service from which company) was previously used.
+
 ### Implementation-time concepts
 
 * **Deliverable** (FR=Livrable):
