@@ -148,9 +148,9 @@
   * [[Maven tips and good practices]] | [[Video recording process]] | [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
 
 
-
 ## General discussion
 
+  * **[[Final SOA model design]]**
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]]
      * [[Nuxeo and SOAP]]
@@ -162,4 +162,3 @@
   * [[Service use form mock]]
   * Study on [[Code processors]]
   * [[Runtime management architecture]]
-  * [[Final SOA model]]
