@@ -14,7 +14,8 @@
 [[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br />
 [[Core model user stories]]
 </td>
-<td>[[Core model design discussion]]
+<td>[[Unadressed points of the April, 11 version]]<br />
+[[Core model design discussion]]
 </td>
 </tr>
 <tr>
