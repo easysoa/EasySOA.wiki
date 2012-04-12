@@ -1,5 +1,6 @@
 # Final SOA Model design
 
+> IMPORTANT: These pages are a work in progress.
 
 <table>
 <tr>
