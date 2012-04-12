@@ -47,6 +47,8 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 ### Implementation-time concepts
 
 * **Deliverable** (FR=Livrable):
+  * Deployable artifact location
+  * Source code location
   * Datasets / Tests
   * Technical requirements 
   * Developer documentation
