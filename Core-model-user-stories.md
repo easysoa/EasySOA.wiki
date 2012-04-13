@@ -37,5 +37,6 @@
 * In order to set up an integration environment, the developer starts by actually deploying the "Smart Travel Impl" **Deliverable** using the technologies of his choice.
 * In order to keep EasySOA in sync with the deployed app, he creates a new "Integration" **Environment**.
 * He adds "Smart Travel Impl" to this environment, and specifies the parameters that have been given to the "Deployment recipe", in order for EasySOA to compute the SmartTravel **Service** expected **Endpoint**.
-* EasySOA checks that the **Service** is indeed made available at this **Endpoint**.
+  * EasySOA checks that the **Service** is indeed made available at this **Endpoint**.
+  * EasySOA also checks for the 3 SmartTravel **Service**'s dependencies: as they're considered "External", it will only check their presence by testing their URL *(XXX stored where?)*
 * The <u>deployment</u> phase is over, the environment is version-ed.
