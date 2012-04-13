@@ -1,4 +1,4 @@
-# Core model specifications (Work in progress)
+# Core model specifications (April, 11)
 
     <<< Back to [[Final soa model design]]
 
