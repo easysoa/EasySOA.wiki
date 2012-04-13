@@ -20,7 +20,7 @@ This model has been initiated during the April, 11 "codecamp" attended by Open W
 
 **Resources**
 
-  * Screenshot of the [schema produced during the April, 12 codecamp](https://github.com/easysoa/EasySOA/wiki/img/model/codeCampScreen.jpg)
+  * Picture of the [schema produced during the April, 12 codecamp](https://github.com/easysoa/EasySOA/wiki/img/model/codeCampScreen.jpg)
 
 ## <a name="concepts" />1. Concepts
 
