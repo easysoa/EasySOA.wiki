@@ -37,7 +37,9 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 * **Requirements** (FR=Exigences): Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for design documents (both business design and application architecture), and as a collaborative space to work on design-related topics.
 * **Service**: A web service, that can be or not provided by the company hosting the EasySOA instance.
 * **System** *(synonym: ServiceAPI?)*: An coherent set of Services from a business point of view
-* **Provider**: The orgnization that provides a Service.
+* **Provider**: **????**
+  * The organization that provides a Service?
+  * A proxy for a service, used to determine service dependencies + who provides what?
 * **SLR**: Service-Level Requirements, or what is required from a Provider when implementing/deploying a Service.
 
 ![Schema](http://github.com/easysoa/EasySOA/wiki/img/model/codeCampDesign.png)
