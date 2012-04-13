@@ -36,7 +36,7 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 * **Requirements** (FR=Exigences): Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for design documents (both business design and application architecture), and as a collaborative space to work on design-related topics.
 * **Service**: A web service, that can be or not provided by the company hosting the EasySOA instance.
-* **System**: An coherent set of Services from a business point of view.
+* **System** *(synonym: ServiceAPI?)*: An coherent set of Services from a business point of view
 * **Provider**: The orgnization that provides a Service.
 * **SLR**: Service-Level Requirements, or what is required from a Provider when implementing/deploying a Service.
 
@@ -50,7 +50,6 @@ Each facet of the SOA matches different concepts that are, however, linked toget
   * Datasets / Tests
   * Technical requirements 
   * Developer documentation
-  * User documentation
   * Deployment recipes
 
 ### Deployment-time concepts
@@ -63,10 +62,6 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 ![Schema](http://github.com/easysoa/EasySOA/wiki/img/model/codeCampDeployment.png)
 
-## Transversal concepts
-
-* **Project**:
-
 ## <a name="schema" /> 2. Global schema
 
 ![Schema](http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png)
@@ -75,7 +70,26 @@ Each facet of the SOA matches different concepts that are, however, linked toget
 
 ### <a name="versioning" /> Versioning
 
+Versioning is managed independently a 3 levels, that match the 3 categories of information mentioned earlier: design, implementation, and deployment.
+
+* All **design** information is versioned **System**-wise
+* All **implementation** information is versioned **Deliverable**-wise
+* All **deployment** information is versioned **Environment**-wise
+
 ### <a name="rights" /> Roles and rights
+
+* **Business architect**: Initiates an application creation by producing the business requirements of an application.
+  * R/W on Requirements*
+* **Technical architect**:
+  * R/W on Requirements*
+  * All developer rights
+* **Developer**:
+  * R on Requirements
+  * R/W on Deliverable
+
+All rights are granted for documents that are relevant for each user, e.g. two developers might have access to different Requirements/Deliverables.
+
+**A more detailed representation of the rights would require to split Business & Technical requirements into two entities, and set rights accordingly. In the context of EasySOA all requirements are gathered together for the sake of simplicity.*
 
 ## <a name="views" />4. Views
 
