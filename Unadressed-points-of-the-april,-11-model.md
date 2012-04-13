@@ -12,4 +12,4 @@
 * Business user
 * IT Staff
 
-(Should be introduced through relevant use cases)
+(Should be introduced through relevant use cases/scenarii)
