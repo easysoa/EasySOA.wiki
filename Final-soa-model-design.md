@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <th>Core model design<br /></th>
-<td>[[Core model specifications (April, 11)]]<br />
+<td><b>[[Core model specifications (April, 11)]]</b><br />
 [[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br />
 [[Core model user stories]]
 </td>
