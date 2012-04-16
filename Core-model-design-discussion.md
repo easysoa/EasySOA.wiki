@@ -31,7 +31,7 @@ In particular, it does not at all suggest that the system is hypothetical, that 
 
 ## <a name="hierarchy"></a>Dependency hierarchy
 
-This would be a view in which the root is the system, its children are end-user services, grand-children are the services providers, their own children are (optional) providers' internal implementations as services, whose children are their own providers, and so on.
+This would be a developer view in which the root is the system, its children are end-user services, grand-children are the services providers, their own children are (optional) providers' internal implementations as services, whose children are their own providers, and so on.
 
     MySystem
     |_ MyService1
