@@ -33,4 +33,10 @@
 <td></td>
 <td></td>
 </tr>
+<tr>
+<th>Nuxeo Content Model impact</th>
+<td>[[Folder versioning]]</td>
+<td></td>
+</tr>
+
 </table>
