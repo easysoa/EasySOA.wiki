@@ -79,10 +79,28 @@ This facet will be associated to a schema that will be used to store the snapsho
 
 This means the Folder version will hold the snapshot of the sub tree.
 
+Here we have 2 solutions :
+
+ - store all snapshot tree information in the root
+   - this is consistent with EasySOA requirements
+   - but storage structure is more complex
+ - store in each folder version only the direct sub tree
+   - this model is more generic
+   - storage is simple (String Array)
+   - may be simpler to implement (good fit with recusion)
+
+=> we'll see :)
+
 #### Publishing
 
 As a first implementation, at least for now, the only simple solution I see is to have a listener that manages recursion to create a tree of proxies.
 
 This is clearly the fastest solution unless we accept to run on a specific branch of Nuxeo code.
+An other advantage is that :
+
+ - we pay the price of folder versioning at publishing time
+ - it's free at rendering time
+
+
 
 
