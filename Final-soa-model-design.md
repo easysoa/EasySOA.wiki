@@ -16,7 +16,7 @@
 
 <b>Final model design</b> <i>(Work in Progress)</i><br />
 [[Core model user stories]]<br />
-[[Core model properties]]
+[[Core model types & properties]]
 </td>
 <td>
 [[Core model design discussion]]<br />
