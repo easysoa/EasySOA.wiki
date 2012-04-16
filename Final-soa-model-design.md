@@ -10,11 +10,11 @@
 </tr>
 <tr>
 <th>Core model design<br /></th>
-<td><b>April, 11 workshop documents<br />
-<b>[[Core model specifications (April, 11)]]</b><br />
+<td><b>April, 11 workshop documents</b><br />
+[[Core model specifications (April, 11)]]<br />
 [[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br /><br />
 
-<b>Final model design</b> <i>(Work in Progress)</i>
+<b>Final model design</b> <i>(Work in Progress)</i><br />
 [[Core model user stories]]<br />
 [[Core model properties]]
 </td>
