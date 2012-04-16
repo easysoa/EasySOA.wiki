@@ -4,7 +4,7 @@ The definition of the "New EasySOA Model" implies to manage tree versionning ins
 
 Here are just some initial notes about what needs to be done.
 
-## Some notes about the default "Lief versioning" model
+## Some notes about the default "Leaf versioning" model
 
 By default, Nuxeo Content Repository does only manage version of document without versionning its hierachy.
 
