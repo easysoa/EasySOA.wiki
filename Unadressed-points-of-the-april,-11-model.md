@@ -6,7 +6,7 @@ This page lists aspects of EasySOA that have not been thought with the new model
 
 ## Use cases
 
-* `Partner Enterprise Program` **Discovered vs expected* environment validation.
+* `Partner Enterprise Program` **Discovered vs expected** environment validation.
 * **Environment** "templates", environment manipulation (forking, instantiation)
 * **"Connectors"** storage, as clients that use Services & have are related to a Deliverable, don't provide web services.
 * EasySOA Integration: Service **lifecycle**.
