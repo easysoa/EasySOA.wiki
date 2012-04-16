@@ -12,6 +12,7 @@ Below is a list of all model entities and their related properties/relations wit
   * Technical architecture requirements `(Deserves a specific doctype?)`
   * *Systems and Services impacted by the requirements*
 * **Service**
+  * ID (voir Endpoint)
   * Name
   * *Service Provider*
   * *SLR*
@@ -61,5 +62,7 @@ Below is a list of all model entities and their related properties/relations wit
 * **Endpoint**
   * *Source DeployedDeliverable* (Default: "Unknown Deliverable")
   * *Provided Service*
+  * URL
+  * EasySOA Proxy URL (Format; .../*Environment*-name/*Service*-ID?)
   * SLA documentation
   * Service-Level Monitoring data
