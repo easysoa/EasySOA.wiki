@@ -7,7 +7,7 @@ Below is a list of all model entities and their related properties/relations wit
 ## Design
 
 * **Requirements** 
-  * "Sub-project" name
+  * Name
   * Business design requirements `(Deserves a specific doctype?)`
   * Technical architecture requirements `(Deserves a specific doctype?)`
   * *Systems and Services impacted by the requirements*
