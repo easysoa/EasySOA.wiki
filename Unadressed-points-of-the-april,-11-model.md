@@ -4,8 +4,15 @@
 
 ## Use cases
 
-* Discovered vs expected environment validation
-* Environment "templates", environment manipulation (forking, instantiation)
+* *Discovered vs expected** environment validation.
+* **Environment** "templates", environment manipulation (forking, instantiation)
+* **"Connectors"** storage, as clients that use Services & have are related to a Deliverable, don't provide web services.
+* EasySOA Integration: Service **lifecycle**.
+* **User documentation** storage (& generation?)
+* **Services navigation** according to each user role
+* EasySOA **proxies** (fuse/monitoring/etc. are references stored - as Services? - in the model?)
+* **FraSCAti Studio** integration  (EasySOA Light use cases)
+* **Talend ESB** integration
 
 ## User roles
 
