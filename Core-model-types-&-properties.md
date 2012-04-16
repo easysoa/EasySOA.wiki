@@ -6,7 +6,8 @@ Below is a list of all model entities and their related properties/relations wit
 
 ## Design
 
-* **Requirements**
+* **Requirements** 
+  * "Task" name
   * Business design requirements
   * Technical architecture requirements
   * *Systems and Services impacted by the requirements*
@@ -17,8 +18,9 @@ Below is a list of all model entities and their related properties/relations wit
   * *Deliverables that implement it*
   * *Endpoints that make it available*
 * **System**
-  * Related business design requirements
-  * Related technical architecture requirements
+  * Name
+  * *Related business design requirements*
+  * *Related technical architecture requirements*
   * *Related services*
   * *User roles to which the system is of interest*
 * **Provider**
@@ -27,10 +29,13 @@ Below is a list of all model entities and their related properties/relations wit
   * *(Provided Service(s)?)*
 * **SLR**
   * Requirements documentation
+  * *Related Service*
+  * *Related Provider*
 
 ## Implementation
 
 * **Deliverable**
+  * File name / ID
   * Deployable artifact location
   * Source code location
   * Datasets / Tests
@@ -41,7 +46,16 @@ Below is a list of all model entities and their related properties/relations wit
 ## Deployment
 
 * **Environment**
+  * Name
+  * Type (Staging/Personal/...)
+  * *Related DeployedDeliverables*
 * **DeployedDeliverable**
+  * *Related Endpoints*
 * **Endpoint**
+  * *Source DeployedDeliverable* (Default: "Unknown Deliverable")
+  * *Provided Service*
 * **SLA**
+  * *Related Endpoint*
+  * SLA documentation
 * **SLM**
+  * (Monitoring data)
