@@ -2,7 +2,7 @@
 
     <<< Back to [[Final soa model design]]
 
-Below is a list of all model entities and their related properties/relations with other entities.
+Below is a list of all model entities and their related properties/relations with other entities [WORK IN PROGRESS]
 
 ## Design
 
