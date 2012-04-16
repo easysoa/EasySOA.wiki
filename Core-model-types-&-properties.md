@@ -2,21 +2,23 @@
 
     <<< Back to [[Final soa model design]]
 
-Below is a list of all model entities and their related properties/relations with other entities [WORK IN PROGRESS]
+Below is a list of all model entities and their related properties/relations with other entities
 
 ## Design
 
 * **Requirements** 
-  * "Task" name
-  * Business design requirements
-  * Technical architecture requirements
+  * "Sub-project" name
+  * Business design requirements `(Deserves a specific doctype?)`
+  * Technical architecture requirements `(Deserves a specific doctype?)`
   * *Systems and Services impacted by the requirements*
 * **Service**
   * Name
   * *Service Provider*
-  * *SLR documentation*
+  * *SLR*
   * *Deliverables that implement it*
   * *Endpoints that make it available*
+  * Required Services (?)
+  * Additional documentation
 * **System**
   * Name
   * *Related business design requirements*
@@ -35,7 +37,10 @@ Below is a list of all model entities and their related properties/relations wit
 ## Implementation
 
 * **Deliverable**
-  * File name / ID
+  * Name
+  * *Implemented Services*
+  * *Deployed instances (DeployedDeliverables)*
+  * ID / File name
   * Deployable artifact location
   * Source code location
   * Datasets / Tests
@@ -50,12 +55,11 @@ Below is a list of all model entities and their related properties/relations wit
   * Type (Staging/Personal/...)
   * *Related DeployedDeliverables*
 * **DeployedDeliverable**
+  * *Related Deliverable*
   * *Related Endpoints*
+  * Technology-specific deployment parameters
 * **Endpoint**
   * *Source DeployedDeliverable* (Default: "Unknown Deliverable")
   * *Provided Service*
-* **SLA**
-  * *Related Endpoint*
   * SLA documentation
-* **SLM**
-  * (Monitoring data)
+  * Service-Level Monitoring data
