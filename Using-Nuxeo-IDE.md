@@ -5,7 +5,7 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 ## Set up
 
 1. Install the plugin thanks to this update site: **http://community.nuxeo.com/static/nuxeo-ide/stable/site/**
-2. Download the Nuxeo SDK from [this adress](community.nuxeo.com/static/latest-release/nuxeo,sdk,zip) ([http://doc.nuxeo.com/display/IDEDOC/Setting+up+a+Nuxeo+SDK](doc)) and unzip it
+2. Download the Nuxeo SDK from [this adress](community.nuxeo.com/static/latest-release/nuxeo,sdk,zip) ([doc](http://doc.nuxeo.com/display/IDEDOC/Setting+up+a+Nuxeo+SDK)) and unzip it
 3. Build the *easysoa-registry* projects, and copy the contents of **easysoa-registry/nuxeo-packaging/lib/** to **(SDK_FOLDER)/lib** (1)
 4. Add the SDK to Eclipse thanks to **Window > Preferences > Nuxeo > Nuxeo SDK**
 5. Open the Nuxeo perspective from Eclipse
