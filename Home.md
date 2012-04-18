@@ -133,6 +133,7 @@
 ### Service registry
 
   * [[Developing on the Service Registry]]
+  * [[Using Nuxeo IDE]]
   * [[Making changes to the SOA model and API]]
   * [[Nuxeo CoreSession and Transactions]]
   * [[Service finder strategies reference]]

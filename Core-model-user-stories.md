@@ -2,7 +2,11 @@
 
     <<< Back to [[Final soa model design]]
 
-## EasySOA Integration: Smart Travel scenario
+## Summary
+
+* [Smart Travel scenario](#wiki-smarttravel)
+
+## <a name="smarttravel"></a> EasySOA Integration: Smart Travel scenario
 
 **Goal**: To design, implement and deploy a new "Smart Travel" application made from scratch. This is done by the intervention of 3 types of users: the Business architect, the Technical architect, and the Developer. Here, we simplify the process by assuming a basic V-model over one iteration.
 
