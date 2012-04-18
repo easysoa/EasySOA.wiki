@@ -27,9 +27,10 @@ One solution is to create a separated project containing only the mock code and 
 See http://stackoverflow.com/questions/174560/sharing-test-code-in-maven#174670
 
 Another solution, which avoid to create a specific project, is to use the following goal :
-<goals>
-    <goal>test-jar</goal>
-</goals>
+
+    <goals>
+        <goal>test-jar</goal>
+    </goals>
 
 See : http://stackoverflow.com/questions/174560/sharing-test-code-in-maven
 
