@@ -37,6 +37,6 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
   * m2e-managed dependencies disappear after Nuxeo project conversion (solution: disable Maven nature, then convert back to Maven project)
   * Other m2e compatiblity issue: since m2e doesn't support the "build-helper-maven-plugin" use to specify several build paths, it does not list "src/main/seam" as a sources folder, making the Nuxeo plugin throw an error on start up (*"src/main/seam" is not on it's project's build path*) - despite the path being actually right in the POM.
 * When the project deployment fails on Nuxeo startup (e.g. Seam build path error), launch is not aborted, and cannot be stopped until the server is fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
-* *Minor thing:* It seems like the plugin can only deploy Nuxeo projects, why does it list everything under Deployment Configurations? I didn't know I had to convert every project I want to deploy.
+* *Minor thing:* It seems like the plugin can only deploy Nuxeo projects, why does it list everything under Deployment Configurations? I didn't know I had to convert every project I want to deploy. (only solution = add "src/main/seam" manually to the build path after every "Maven > Update Configuration")
 
 (1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java", and a few other cases.
