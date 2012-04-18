@@ -20,7 +20,7 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 * Build the projects with either:
   * From easysoa-distribution: `buildr nx_mvn` (options: `test=no offline=yes`)
   * From easysoa-registry: `mvn clean install` (options: `-DskipTests=true -o`)
-* From Eclipse, under the "Nuxeo Server" view, press the **Start the server [in debug mode]** icon
+* From Eclipse, under the "Nuxeo Server" view, press the **Start the server [in debug mode]** icon. The server is then available at http://localhost:8080
 * After editing the projects, re-build the registry and press the **Reload projects on server** icon to hot-reload
 
 ## Using the Nuxeo IDE: Encountered issues
