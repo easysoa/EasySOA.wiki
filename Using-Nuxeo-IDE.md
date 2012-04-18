@@ -6,14 +6,20 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 
 1. Install the plugin thanks to this update site: **http://community.nuxeo.com/static/nuxeo-ide/stable/site/**
 2. Download the Nuxeo SDK from [this adress](community.nuxeo.com/static/latest-release/nuxeo,sdk,zip) ([doc](http://doc.nuxeo.com/display/IDEDOC/Setting+up+a+Nuxeo+SDK)) and unzip it
-3. Build the *easysoa-registry* projects, and copy the contents of **easysoa-registry/nuxeo-packaging/lib/** to **(SDK_FOLDER)/lib** (1)
+3. Build the *easysoa-registry* projects, and copy the contents of **easysoa-registry/nuxeo-packaging/lib/** to **(SDK_FOLDER)/lib** <a href="#wiki-1">(1)</a>
 4. Add the SDK to Eclipse thanks to **Window > Preferences > Nuxeo > Nuxeo SDK**
 5. Open the Nuxeo perspective from Eclipse
-6. Convert the registry bundles projects to Nuxeo projects (easysoa-registry-web must be set as a Seam project) (2)
-6. On the Nuxeo Server view, click the "Select projects" icon and create a "Deployment configuration" with all of the custom bundles you want to deploy.
+6. Convert the registry bundles projects to Nuxeo projects (easysoa-registry-web must be set as a Seam project) <a href="#wiki-2">(2)</a>
+6. On the Nuxeo Server view, click the "Select projects" icon and create a "Deployment configuration" with all of the custom bundles you want to deploy:
 
-(1) You'll need to do this step each time you edit a project used as a library, unless you make Nuxeo manage the libraries itself. In order to do that, go to **Window > Preferences > Nuxeo > Nuxeo User Libraries** and add **easysoa-registry/nuxeo-packaging/lib/XXX.jar** for each library.
-(2) If you're using m2eclipse, you might need to remove and the restore the Maven nature of the projects to let the Maven Dependencies work again.
+![IDE2](img/nuxeoide/ide2.png)
+
+<a name="1"></a>**(1)** You'll need to do this step each time you edit a project used as a library, unless you make Nuxeo manage the libraries itself. In order to do that, go to **Window > Preferences > Nuxeo > Nuxeo User Libraries** and add **easysoa-registry/nuxeo-packaging/lib/XXX.jar** for each library:
+
+![IDE1](img/nuxeoide/ide1.png)
+
+<a name="2"></a>**(2)** If you're using m2eclipse, you might need to remove and the restore the Maven nature of the projects to let the Maven Dependencies work again.
+
 
 ## Building/launching
 
