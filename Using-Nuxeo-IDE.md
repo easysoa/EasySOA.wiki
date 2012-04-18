@@ -31,11 +31,12 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 
 ## Using the Nuxeo IDE: Encountered issues
 
-* Impossible to add several libraries at once on "Nuxeo User Libraries" form, which is not practical.
-* I had to close every 
+* It is impossible to add several libraries at once on "Nuxeo User Libraries" form, which is not practical.
 * "easysoa-registry" import issues:
   * Error when deploying Seam projects (here easysoa-registry-web): "src/main/seam" was missing from the build path. I had to move the sources to "src/main/seam", while letting both "src/main/java" and "src/main/seam" on the build path.
-  * m2e managed dependencies diseappear after Nuxeo project conversion (solution: disable Maven nature, then convert back to Maven project)
-* When the project deployment fails on Nuxeo startup (e.g. Seam build path error), the launching is not aborted, and cannot be stopped until fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
+  * m2e-managed dependencies disappear after Nuxeo project conversion (solution: disable Maven nature, then convert back to Maven project)
+  * Other m2e compatiblity issue: since m2e doesn't support the "build-helper-maven-plugin" use to specify several build paths, it does not list "src/main/seam" as a sources folder, making the Nuxeo plugin throw an error on start up (*"src/main/seam" is not on it's project's build path*) - despite the path being actually right in the POM.
+* When the project deployment fails on Nuxeo startup (e.g. Seam build path error), launch is not aborted, and cannot be stopped until the server is fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
+* *Minor thing:* It seems like the plugin can only deploy Nuxeo projects, why does it list everything under Deployment Configurations? I didn't know I had to convert every project I want to deploy.
 
-(1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java".
+(1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java", and a few other cases.
