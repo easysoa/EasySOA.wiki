@@ -10,7 +10,7 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 4. Add the SDK to Eclipse thanks to **Window > Preferences > Nuxeo > Nuxeo SDK**
 5. Open the Nuxeo perspective from Eclipse
 6. Convert the registry bundles projects to Nuxeo projects (easysoa-registry-web must be set as a Seam project) <a href="#wiki-2">(2)</a>
-6. On the Nuxeo Server view, click the "Select projects" icon and create a "Deployment configuration" with all of the custom bundles you want to deploy:
+6. On the Nuxeo Server view, click the "Select projects" icon and create a "Deployment configuration" with all of the custom bundles you want to deploy (see below). Note: if your bundles require other non-default one that you don't want to hot-reload, you'll have to copy them manually to **(SDK_FOLDER)/nxserver/bundles**.
 
 ![IDE2](img/nuxeoide/ide2.png)
 
@@ -31,12 +31,18 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 
 ## Using the Nuxeo IDE: Encountered issues
 
+### Configuration
+
 * It is impossible to add several libraries at once on "Nuxeo User Libraries" form, which is not practical.
-* "easysoa-registry" import issues:
+* Issues during "easysoa-registry" import:
   * Error when deploying Seam projects (here easysoa-registry-web): "src/main/seam" was missing from the build path. I had to move the sources to "src/main/seam", while letting both "src/main/java" and "src/main/seam" on the build path.
   * m2e-managed dependencies disappear after Nuxeo project conversion (solution: disable Maven nature, then convert back to Maven project)
   * Other m2e compatiblity issue: since m2e doesn't support the "build-helper-maven-plugin" use to specify several build paths, it does not list "src/main/seam" as a sources folder, making the Nuxeo plugin throw an error on start up (*"src/main/seam" is not on it's project's build path*) - despite the path being actually right in the POM.
-* When the project deployment fails on Nuxeo startup (e.g. Seam build path error), launch is not aborted, and cannot be stopped until the server is fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
 * *Minor thing:* It seems like the plugin can only deploy Nuxeo projects, why does it list everything under Deployment Configurations? I didn't know I had to convert every project I want to deploy. (only solution = add "src/main/seam" manually to the build path after every "Maven > Update Configuration")
+
+### Launch
+
+* When the project deployment fails on Nuxeo startup (e.g. Seam build path error), launch is not aborted, and cannot be stopped until the server is fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
+* *Minor thing:* It seems like the EasySOA branding contributions are not taken in account by the SDK version of Nuxeo. Exact same plugins + libs work fine on a normal Nuxeo CAP(+DM+SC), but not on the SDK. Apart from the branding, I didn't see yet any functional differences between the two though.
 
 (1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java", and a few other cases.
