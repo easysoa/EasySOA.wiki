@@ -35,6 +35,7 @@ Another solution, which avoid to create a specific project, is to use the follow
 See : http://stackoverflow.com/questions/174560/sharing-test-code-in-maven
 
 ## How to build a submodule whitout its parent :
+
 Use the "-N" Maven option (-N,--non-recursive: Do not recurse into sub-projects). This is useful to focus on build problems in a submodule when you've checked it out for the first time in a while (and therefore don't have the parent installed yet). NB. alternatively, you might use separate parent pom and module aggregator pom.
 
 ## How to solve m2e "Plugin execution not covered by lifecycle configuration" problem in pom.xml :
