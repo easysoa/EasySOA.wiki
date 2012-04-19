@@ -29,6 +29,10 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 * From Eclipse, under the "Nuxeo Server" view, press the **Start the server [in debug mode]** icon. The server is then available at http://localhost:8080
 * After editing the projects, re-build the registry and press the **Reload projects on server** icon to hot-reload
 
+### Debugging
+
+By default, launching the server in debug mode will make Nuxeo listen for remote debugging on the 8000 port. This can be changed at **Window > Preferences > Nuxeo > Run/Debug**.
+
 ## Using the Nuxeo IDE: Encountered issues
 
 ### Configuration
