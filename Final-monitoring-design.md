@@ -33,6 +33,7 @@ For their own treatments they need some informations which are divised in two ca
 It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
 * ResponseTime
 It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
+
 ![zzzzz](img/architecture/temps.png)
 
 #### Data needed to be picked up from Talend Database:
