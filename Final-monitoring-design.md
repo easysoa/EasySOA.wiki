@@ -21,9 +21,9 @@ This handler's role is to generate web services calls's informations(SOALatency 
 ### EasiFab / Jasmine needs
 For their own treatments they need some informations which are: 
 
-SOALatency int 
-responseTime int 
-MonitoringTimeStamp Date YY/MM/DD/hhmmss
+#####SOALatency int 
+#####responseTime int 
+#####MonitoringTimeStamp Date YY/MM/DD/hhmmss
 
 
 #### 
