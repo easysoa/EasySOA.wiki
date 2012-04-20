@@ -18,7 +18,7 @@ This one does service discovery by monitoring : it counts service call events an
 
 ### EventHandler
 
-This one will allow to call other services.
+This one will allow to call other services that have registered EventListeners.
 
 ### MonitoringHandler
 
@@ -33,8 +33,8 @@ For their own treatments they need some information which are divised in two cat
 * or in an external dedicated database like Jasmine's
 
 #### Data that have to be computed by aggregating events:
-* SOALatency : It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated.
-* ResponseTime : It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
+* SOALatency : It's an integer, which is computed by MonitoringHandler. It's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated.
+* ResponseTime : It's an integer, which is computed by MonitoringHandler. It's the difference between t4 and t1.
 
 ![zzzzz](img/architecture/temps.png)
 
@@ -45,9 +45,7 @@ type: varchar	 Descrition: Service operation name of event creator
 type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of JASMINe's Collector.
 
 ##### Some questions
-* The monitoring TimeStamp: we tought it would be a problem because for the SOALatency we use the datetime of the two computers which send and receive the request. 
-There is no problem about the result's fiability because it's not the datetime which matters but the time  between the emission and the reception of a call, so t4 - t1 will be correct because these datetimes are calculated in the same computer which send the request and receive the answer, this logic is also true for the SOALatency because t2-t1+t4-t3 equals (t4-t1)+(t2-t3) and we remark that (t2-t3) is calculated by the same computer.
-But one probleme has been remarked about the different time(t1....t4). it's that the sender could only have the t1 and t4 and the receiver t2 and t3. 
+* The monitoring TimeStamp depends on which computer it comes from. We tought it would be a problem because for the SOALatency we use the datetime of the two computers which send and receive the request. There is no problem about the result's fiability because it's not the datetime which matters but the time  between the emission and the reception of a call, so t4 - t1 will be correct because these datetimes are calculated in the same computer which send the request and receive the answer, this logic is also true for the SOALatency because t2-t1+t4-t3 equals (t4-t1)+(t2-t3) and we remark that (t2-t3) is calculated by the same computer.
 * Another problem is about the t2 and t3 values, because t1 and t4 are calculed in one java virtual machine but t2 and t3 in another one. So one of the two part(client or provider) would give their datetime's information to the other one for the SOALatency calcul.
 
 ### Talend compatibility
@@ -57,7 +55,7 @@ Monitored fields may come from :
 
 * monitored exchange (ex. HTTP : headers, content, or further extracted ex. from content XML / JSON)
 * probe execution (ex. OS process id, host name & ip)
-* probe configuration (ex. filters on monitored exchanges, setup info ex. environment)
+* probe configuration (ex. filters on monitored exchanges, setup info ex. environment) : probe identity (what it probes)
 
 ExchangeEvent :
 
