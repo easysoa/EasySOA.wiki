@@ -49,7 +49,7 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 * Another problem is about the t2 and t3 values, because t1 and t4 are calculed in one java virtual machine but t2 and t3 in another one. So one of the two part(client or provider) would give their datetime's information to the other one for the SOALatency calcul. **=> should we emit 4 events (simpler) and let them be aggregated in Jasmine, or should we already aggregate request and response on both sides ?**
 * finally, **who computes their mean value (Jasmine)**, so we can collect "one QoSEvent every second" ?
 * identification of service : 
-* request-response correlation : done by the Proxy service engine. Asynchronous message responses should be correlated through requests by using the engine's appropriate programming model.
+* request-response correlation : done by the Proxy service engine. Asynchronous message responses should be correlated through requests by using the engine's appropriate programming model, ex. using Java Futures in JAXWS / CXF.
 * message correlation across client and server : done at protocol level. HTTP (**priority**) : a dedicated header put by the consumer probe at emission, read by the provider probe at reception etc. SOAP (later) : could be the standard [WSA-Adressing's MessageId](http://www.w3.org/TR/ws-addr-soap/)
 
 ### Talend compatibility
