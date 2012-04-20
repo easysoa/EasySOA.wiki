@@ -13,7 +13,7 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
 The work of this handler is exclusively to record the calls for replaying. **TODO** see how we go from there to templatized replay, assertions and simulation.
 
 ### DiscoveryHandler TODO rename
-This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
+This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference). NB. We may add other information if it appears necessary.
 
 ### EventHandler
 This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
