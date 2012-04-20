@@ -47,9 +47,10 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 ##### Some questions
 * The monitoring TimeStamp depends on which computer it comes from. We tought it would be a problem because for the SOALatency we use the datetime of the two computers which send and receive the request. There is no problem about the result's fiability because it's not the datetime which matters but the time  between the emission and the reception of a call, so t4 - t1 will be correct because these datetimes are calculated in the same computer which send the request and receive the answer, this logic is also true for the SOALatency because t2-t1+t4-t3 equals (t4-t1)+(t2-t3) and we remark that (t2-t3) is calculated by the same computer.
 * Another problem is about the t2 and t3 values, because t1 and t4 are calculed in one java virtual machine but t2 and t3 in another one. So one of the two part(client or provider) would give their datetime's information to the other one for the SOALatency calcul. **=> should we emit 4 events (simpler) and let them be aggregated in Jasmine, or should we already aggregate request and response on both sides ?**
-* finally, who computes their mean value, so we can collect "one QoSEvent every second" ?
-* ws id
-* message id
+* finally, **who computes their mean value (Jasmine)**, so we can collect "one QoSEvent every second" ?
+* identification of service : 
+* request-response correlation : done by the Proxy service engine. Asynchronous message responses should be correlated through requests by using the engine's appropriate programming model.
+* message correlation across client and server : done at protocol level, for HTTP a dedicated header put by the consumer probe at emission, read by the provider probe at reception etc.
 
 ### Talend compatibility
 
