@@ -41,7 +41,7 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 
 ### Configuration
 
-* The skin is not deployed unless it is manually included in the build path (see FAQ).
+* When a project is converted into a Nuxeo project, the WebEngine resources won't be deployed because the skin has to be manually included in the build path (see FAQ).
 * It is impossible to add several libraries at once on "Nuxeo User Libraries" form, which is not practical.
 * Issues during "easysoa-registry" import:
   * Error when deploying Seam projects (here easysoa-registry-web): "src/main/seam" was missing from the build path. I had to move the sources to "src/main/seam", while letting both "src/main/java" and "src/main/seam" on the build path.
