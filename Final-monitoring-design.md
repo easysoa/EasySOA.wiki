@@ -10,7 +10,7 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
  The work of this handler is exclusively to record the calls for replaying.
 
 ### EventHandler
-This one is used for events counting. The rest of this roles is not defined yet.
+This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
 
 ### MonitoringHandler
 This handler'role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
