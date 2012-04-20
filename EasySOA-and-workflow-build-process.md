@@ -1,4 +1,3 @@
-
 Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main functionality is about documenting.
 The notation is loosely based on UML. Here is the meaning of each construct:
 
@@ -25,18 +24,20 @@ In other words, actors spend some time working on data just to organize it, with
 
 # First solution: light integration
 
+This solution involves only little changes to editors with few chances of unfeasibility. On the other hand, it does not provide a full integration with EasySOA.
+
 [[img/model/bpm/informationflow_easysoa_autorelease.png]]
 
 Here, the process is improved in several ways:
 
-* Versioning is made easier thanks to the Nuxeo platform. Whenever a file is ready for release, it is transfered to EasySOA (directly from the editor, or if not compatible manually using a web import form) and is stored along with older versions. 
+* Versioning is made easier thanks to the Nuxeo platform. Whenever a file is ready for release, it is transfered to EasySOA (directly from the editor, or -- if not compatible -- manually using a web import form) and is stored along with older versions. 
 * EasySOA helps in documenting workflows. Files can be commented, organized. (See [[Final soa model design]] for more information)
 * Workflow editors can capitalize on EasySOA's services repository to fill services information automatically. Technical architects only have to choose which service in the current IS they want to use.
 
-Some non-trivial features could capitalize on these added information in EasySOA (Using workflow definitions, or data provided by editors when exporting). Here are some: 
+Non-trivial features could capitalize on these added information in EasySOA (Using workflow definitions, or data provided by editors when exporting). Here are some: 
 
 * **Automatic business process hierarchy extraction.** Links between processes and sub-processes could be modeled in EasySOA.
-* **Automatic service dependency extraction** Links between processes and services they use could be modeled as well.
+* **Automatic service dependency extraction.** Links between processes and services they use could be modeled as well.
 
 Still, another problem persists: import (and potentially export) are manual. This stems from the editors, which typically use local storage to access (read, write) their files.
 We could go a step beyond and use EasySOA as a storage provider.
