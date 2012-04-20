@@ -27,7 +27,8 @@ This handler's role is to generate web services calls's informations(SOALatency,
 ## Monitoring event model
 
 ### EasiFab / Jasmine needs
-For their own treatments they need some informations which are divised in two categories. Those we can give. and those which need to be picked up in the database(Talend or Jasmine).  
+For their own treatments they need some information which are divised in two categories. Some are available directly when monitoring exchanges, and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available (in memory, or in an embedded database like Talend, or in a dedicated database like Jasmine's).
+
 #### Data we can provide by our calculs:
 * SOALatency : It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
 * ResponseTime : It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
