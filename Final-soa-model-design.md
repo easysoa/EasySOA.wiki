@@ -19,7 +19,7 @@
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
 [[Full model design choices]]<br />
 
-<b>(Outdated)</b>
+<br /><b>(Outdated)</b><br />
 [[Core model types & properties]]
 </td>
 <td>
