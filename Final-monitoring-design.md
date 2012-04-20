@@ -19,18 +19,19 @@ This handler's role is to generate web services calls's informations(SOALatency 
 ## Monitoring event model
 
 ### EasiFab / Jasmine needs
-For their own treatments they need some informations which are: 
-
-#####SOALatency
+For their own treatments they need some informations which are divised in two categories. Those we can give. and those which need to be picked up in the database(Talend or Jasmine).  
+#### Data we can provide by our calculs:
+##### SOALatency
 It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
-#####ResponseTime
+##### ResponseTime
 It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
-#####MonitoringTimeStamp Date YY/MM/DD/hhmmss
 ![zzzzz](img/architecture/temps.png)
-
-#### 
-
-TODO from ppt + xls
+#### Data needed to be picked up from Talend Database:
+##### MI_OPERATION_NAME	 from Talend
+type: varchar	 Descrition: Service operation name of event creator
+##### SourceTimeStamp from Jasmine
+type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of JASMINe's Collector.
+#####
 
 ### Talend compatibility
 
