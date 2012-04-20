@@ -16,10 +16,10 @@ The work of this handler is exclusively to record the calls for replaying. **TOD
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference). NB. We may add other information if it appears necessary.
 
 ### EventHandler
-This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
+This one will allow to call other services.
 
 ### MonitoringHandler
-This handler's role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
+This handler's role is to generate web services calls's informations(SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It embeds a Jasmine Collector that puts monitoring events in the Jasmine event database.
 
 ## Monitoring event model
 
