@@ -2,6 +2,7 @@
 
 The EsaySOA Monitoring  will process like this:
 
+![zzzzz](img/architecture/monitoringachitecture.png)
 
 The Proxy will handle all the calls and give them to the Handler Manager. This one will call all these Handle component which implements the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
 The three handlers predefined are RecordHandler, EventHandler and MonitoringHandler.
@@ -13,11 +14,19 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
 This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
 
 ### MonitoringHandler
-This handler'role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
+This handler's role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
 
 ## Monitoring event model
 
 ### EasiFab / Jasmine needs
+For their own treatments they need some informations which are: 
+
+#####SOALatency int 
+#####responseTime int 
+#####MonitoringTimeStamp Date YY/MM/DD/hhmmss
+
+
+#### 
 
 TODO from ppt + xls
 
