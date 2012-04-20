@@ -4,11 +4,16 @@ The EsaySOA Monitoring  will process like this:
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
-The Proxy will handle all the calls and give them to the Handler Manager. This one will call all these Handle component which implements the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
+* The Proxy will handle all the calls and give them to the Handler Manager.
+* This one will call all these Handler components which implement the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
+
 The three handlers predefined are RecordHandler, EventHandler and MonitoringHandler.
 
 ### RecordHandler
- The work of this handler is exclusively to record the calls for replaying.
+The work of this handler is exclusively to record the calls for replaying. **TODO** see how we go from there to templatized replay, assertions and simulation.
+
+### DiscoveryHandler TODO rename
+This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
 
 ### EventHandler
 This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
