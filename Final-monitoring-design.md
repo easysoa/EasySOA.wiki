@@ -9,14 +9,14 @@ The EsaySOA Monitoring  will process like this:
 
 The three handlers predefined are RecordHandler, EventHandler and MonitoringHandler.
 
-* RecordHandler
+### RecordHandler
 
 The work of this handler is exclusively to record the calls for replaying. **TODO** see how we go from there to templatized replay, assertions and simulation.
 
 ### DiscoveryHandler TODO rename
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference). NB. We may add other information if it appears necessary.
 
-* EventHandler
+### EventHandler
 
 This one will allow to call other services.
 
@@ -29,10 +29,8 @@ This handler's role is to generate web services calls's informations(SOALatency,
 ### EasiFab / Jasmine needs
 For their own treatments they need some informations which are divised in two categories. Those we can give. and those which need to be picked up in the database(Talend or Jasmine).  
 #### Data we can provide by our calculs:
-* SOALatency
-It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
-* ResponseTime
-It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
+* SOALatency : It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
+* ResponseTime : It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
 
 ![zzzzz](img/architecture/temps.png)
 
