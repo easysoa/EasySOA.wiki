@@ -34,6 +34,7 @@ It's an integer. which is calculated by MonitoringHandler. it's the result of th
 * ResponseTime
 It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
 ![zzzzz](img/architecture/temps.png)
+
 #### Data needed to be picked up from Talend Database:
 * MI_OPERATION_NAME	 from Talend
 type: varchar	 Descrition: Service operation name of event creator
