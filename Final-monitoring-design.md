@@ -14,11 +14,18 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
 This one is used for events counting. We will add other roles if necessary. But it is not defined yet.
 
 ### MonitoringHandler
-This handler'role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
+This handler's role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
 
 ## Monitoring event model
 
 ### EasiFab / Jasmine needs
+For their own treatments they need some informations which are: 
+SOALatency int 
+responseTime int 
+MonitoringTimeStamp Date YY/MM/DD/hhmmss
+
+
+#### 
 
 TODO from ppt + xls
 
