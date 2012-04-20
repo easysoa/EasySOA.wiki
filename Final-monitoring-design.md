@@ -1,7 +1,7 @@
 ## Monitoring architecture
 
 The EsaySOA Monitoring  will process like this:
-![zzzzz](/img/architecture/monitoringachitecture.png)
+![zzzzz](BrowsingAPI.png.png)
 
 The Proxy will handle all the calls and give them to the Handler Manager. This one will call all these Handle component which implements the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
 The three handlers predefined are RecordHandler, EventHandler and MonitoringHandler.
