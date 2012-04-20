@@ -38,7 +38,7 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 * A: By default, launching the server in debug mode will make Nuxeo listen for remote debugging on the 8000 port. This can be changed at *Window > Preferences > Nuxeo > Run/Debug*.
 
 * **Q: How do I get FreeMarker syntax highlighting?**
-* A: An Eclipse plugin called "FreeMarker IDE" is available from the JBoss tools update site: *http://download.jboss.org/jbosstools/updates/stable/helios/*
+* A: An Eclipse plugin called "FreeMarker IDE" is available through the JBoss tools update site: **http://download.jboss.org/jbosstools/updates/stable/helios/**
 
 ## Using the Nuxeo IDE: Encountered issues
 
