@@ -33,6 +33,15 @@ type: varchar	 Descrition: Service operation name of event creator
 type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of JASMINe's Collector.
 #####
 
+
+
+
+##### Some questions
+###### The monitoringTimeSpam we tought  it should be a problem because for the SOALatency we use he datetime od the two computer which send and receive the request. 
+There is no problems about the result's fiability because it's not the datetime which matters but the time  between the emission and the reciption of a call, so t4 - t1 will be correct because  these datetimes are calculated in the same computer which send the request and receive the answer, this logic is also true for the SOALatency because  t2-t1+t4-t3 equals (t4-t1)+(t2-t3) and we remark that (t2-t3) is calculated by the same computer.
+But one probleme has been remarked about the different time(t1....t4). it's that the sender could only have the t1 and t4 and the receiver t2 and t3. 
+
+
 ### Talend compatibility
 
 ### Final model
