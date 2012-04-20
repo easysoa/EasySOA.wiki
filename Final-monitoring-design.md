@@ -10,11 +10,10 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
  The work of this handler is exclusively to record the calls for replaying.
 
 ### EventHandler
-This one is used for events counting. The rest of his role is not defined yet.
+This one is used for events counting. The rest of this roles is not defined yet.
 
-### 
-
-le proxy enverra les appels au handlermanager(frascati component) qui aura pour but d'appeller une liste de component (RecordHandler, EventHandler et MonitorignHandler qui implemente la même interface HandlerManager). On pourra ajouter d'autres handler dans cette liste. les 3 handlers dejà defini auont les roles suivant: le recordhandler aura pour but d'enregistrer kes appels afin de les rejouer. le event handler.... le monitoring handler va generer les données liées aux appels pour les donner à easifab.
+### MonitoringHandler
+This handler'role is to generate web services calls's informations(SOALatency responseTime...) for EasiFab. 
 
 ## Monitoring event model
 
