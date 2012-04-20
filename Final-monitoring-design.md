@@ -10,7 +10,7 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
  The work of this handler is exclusively to record the calls for replaying.
 
 ### EventHandler
-This one is use for the count the event. the rest of this role is not defined yet.
+This one is used for events counting. The rest of his role is not defined yet.
 
 ### 
 
