@@ -20,7 +20,7 @@ This one does service discovery by monitoring : it counts service call events an
 
 This one will allow to call other services.
 
-* MonitoringHandler
+### MonitoringHandler
 
 This handler's role is to generate web services calls's informations(SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It embeds a Jasmine Collector that puts monitoring events in the Jasmine event database.
 
