@@ -21,10 +21,12 @@ This handler's role is to generate web services calls's informations(SOALatency 
 ### EasiFab / Jasmine needs
 For their own treatments they need some informations which are: 
 
-#####SOALatency int 
-#####responseTime int 
+#####SOALatency
+It's an integer. which is calculated by MonitoringHandler. it's the result of this calcul: t2-t1+t4-t3.
+#####ResponseTime
+It's an integer. which is calculated by MonitoringHandler. it's the difference between t4 and t1. 
 #####MonitoringTimeStamp Date YY/MM/DD/hhmmss
-
+![zzzzz](img/architecture/temps.png)
 
 #### 
 
