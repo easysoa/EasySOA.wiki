@@ -6,7 +6,13 @@ This page serves as a legend for the [full model schema](http://github.com/easys
 <img src="http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png" width="900" />
 </a>
 
-## Design
+## Summary
+
+* [Design](#wiki-1)
+* [Implementation](#wiki-2)
+* [Deployment](#wiki-3)
+
+## <a name="1" />Design
 
 ### Requirements
 
@@ -37,5 +43,13 @@ The distinction between *Services* and *Clients* is necessary to clarify the fac
 We need to know which organization is responsible for a specific Service. It might be implemented as user groups, allowing to display the related Service differently if a user is part of the Provider group or not (= potential consumer).
 
 ### ServiceReferences
+
+> TODO
+
+## <a name="2" />Design
+
+> TODO
+
+## <a name="3" />Deployment
 
 > TODO
