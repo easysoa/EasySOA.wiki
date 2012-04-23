@@ -13,7 +13,9 @@ The three handlers predefined are RecordHandler, EventHandler and MonitoringHand
 
 The work of this handler is exclusively to record the calls for replaying. **TODO** see how we go from there to templatized replay, assertions and simulation.
 
-### DiscoveryHandler TODO rename
+### DiscoveryHandler
+**TODO** rename accordingly in code
+
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference). NB. We may add other information if it appears necessary.
 
 ### EventHandler
@@ -46,7 +48,7 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 
 ##### Questions about timestamps and aggregation
 * source timestamp is equals to event collection / monitoring timestamp if individual events are put synchronously in Jasmine database. **=> are they ? or rather several at a time (event list, more efficient) ?**
-* The monitoring TimeStamp depends on which computer it comes from. We tought it would be a problem because for the SOALatency we use the datetime of the two computers which send and receive the request. There is no problem about the result's fiability because it's not the datetime which matters but the time  between the emission and the reception of a call, so t4 - t1 will be correct because these datetimes are calculated in the same computer which send the request and receive the answer, this logic is also true for the SOALatency because t2-t1+t4-t3 equals (t4-t1)+(t2-t3) and we remark that (t2-t3) is calculated by the same computer.
+* The monitoring TimeStamp is relative to the computer it comes from. However both time deltas t4-t1 and t3-t2 are absolute, therefore ResponseTime and SOALatency also are. **LATER** absolute timestamps could be useful to map service call ordering within processes, and for this they could be made absolute using a single global timestamp server.
 * Another problem is about the t2 and t3 values, because t1 and t4 are calculed in one java virtual machine but t2 and t3 in another one. So one of the two part(client or provider) would give their datetime's information to the other one for the SOALatency calcul. **=> should we emit 4 events (simpler) and let them be aggregated in Jasmine, or should we already aggregate request and response on both sides ?**
 * finally, **who computes their mean value (only Jasmine can ?!)**, so we can collect "one QoSEvent every second" ?
 * other, higher-level monitoring events are computed in Jasmine by rules : ServiceEvent, ServiceState
