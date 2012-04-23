@@ -44,7 +44,9 @@ We need to know which organization is responsible for a specific *Service*. It m
 
 ### ServiceReferences
 
-Usually when a *Service* (or a *ServiceClient*) is created, *ServiceReferences* are also created to know what other *Services* are required. According to the constraints of each reference, it translates to one Service or another. **(XXX This link might be impractical to resolve constraints to implementation/deployment-specific information)**
+Usually when a *Service* (or a *ServiceClient*) is created, *ServiceReferences* are also created to know what other *Services* are required. According to the constraints of each reference, it translates to one Service or another.
+
+**(XXX This link might be impractical to resolve constraints to implementation/deployment-specific information)**
 
 ## <a name="2" />Implementation
 
@@ -64,10 +66,12 @@ _Deliverables_ that are not directly related to a _ServiceConsumer_ (= _Service_
 
 When a Service is made available with a certain Service-Level Agreement, it is made from a *Provider* to a *Consumer*, on a specific *Endpoint*. That's what we decided to follow in the model, by storing SLA data on the *Endpoint* node, and by attaching a *Consumer* to the *Endpoint*.
 
-Consumers can be viewed as user groups, allowing to member of each organization to gain access to Endpoint documentation via EasySOA.
+Consumers can be viewed as user groups, allowing members of each organization to gain access to Endpoint documentation via EasySOA.
 
-**XXX A Consumer might be a Provider of something else, and vice versa. Maybe we need only one "Organization" entity.**
+**(XXX: A Consumer might be a Provider of something else, and vice versa. Maybe we need only one "Organization" entity.)**
 
 ### TestSuite / DataSet
 
-Thanks to *Endpoints* monitoring, we are available to store *RecordedDatasets* (= set of web service exchanges), which can be then reused for *TestSuites* - either as-is, or after Templatization. TestSuites, as they only test (web-)Services), can only be run on DeployedDeloverables. **(XXX: But we might want to store the results at Deliverable level?)**
+Thanks to *Endpoints* monitoring, we are available to store *RecordedDatasets* (= set of web service exchanges), which can be then reused for *TestSuites* - either as-is, or after Templatization. TestSuites, as they only test (web-)Services), can only be run on DeployedDeloverables.
+
+**(XXX: But we might want to store the results at Deliverable level?)**
