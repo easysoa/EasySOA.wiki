@@ -1,3 +1,4 @@
+## Analysis
 Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main functionality is about documenting.
 The notation is loosely based on UML. Here is the meaning of each construct in this particular notation:
 
@@ -22,15 +23,14 @@ We can see a few problems here:
 
 In other words, actors spend some time working on data just to organize it, with mixed results. This is simply a waste of time, since automated tools could do most of the job. 
 
-# EasySOA as a solution
+## EasySOA as a solution
 
 [[img/model/bpm/informationflow_easysoa_import_export.png]]
 
 As we can see, EasySOA becomes the central hub of business process information.
 At all times, the information about the business/technical workflows is accessible (and up-to-date) in EasySOA, which then provides a full-featured online storage facility.
 
-The process is improved in several ways:
-
+### Improvements
 * Automatic import and export come naturally, since the files are centralized in EasySOA.
   * Whenever a file is saved, it is transfered to EasySOA directly from the editor and is stored along with older versions.
   * Whenever someone needs to import a file, he knows where to find it: on EasySOA. A natural, efficient way of organizing documents shall be provided by the platform.
@@ -43,8 +43,7 @@ Additional, non-trivial features could capitalize on these added information in 
 * **Automatic business process hierarchy extraction.** Links between processes and sub-processes could be modeled in EasySOA.
 * **Automatic service dependency extraction.** Links between processes and services they use could be modeled as well.
 
-There are some dangers to this solution, though.
-
+### Risks/drawbacks
 * **Editors modification** In order to provide seamless integration with EasySOA, editors have to be modified. This means that:
   * Not every editors can be integrated, for multiple reasons (license, lack of plugin system, cost, ...).
   * Therefore, manual import/export features must be provided alongside heavily integrated features.
@@ -52,7 +51,7 @@ There are some dangers to this solution, though.
   * This kind of architecture prevents offline editing of diagrams, since nobody wants to work on something they are not sure they are going to be able to save. 
   * Even if the online storage feature is kept compatible with offline storage, the resulting system would lose its consistency: it would not promote online storage, resulting in some files beeing stored locally, some others online...
 
-# Features
+## Features
 Here is a list of the added features on which we shall work:
 
 * [[Import and export of workflow files from/to EasySOA]]
