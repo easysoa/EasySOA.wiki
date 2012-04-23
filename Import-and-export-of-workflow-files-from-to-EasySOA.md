@@ -32,16 +32,17 @@ This page is about technical solutions to provide seamless import/export of work
 "Mount" a remote Nuxeo "view" on the user's filesystem. Then, editors would work as usual, and users could browse this filesystem to import or export the files at relevant places.
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
-### Links
-[WebDAV in Nuxeo](http://doc.nuxeo.com/display/NXDOC/WebDAV) and [Working with WebDAV in Nuxeo](http://doc.nuxeo.com/display/DMDOC/Working+with+WebDAV+and+WSS)
-
 ### Detail
-Since mounting filesystems on one another is typically an operating system job, the solution will depend on the user's OS.
+Since mounting filesystems on one another is typically an operating system job, the client-side solution will depend on the user's OS.
 
 * On Windows, [network drives](http://support.microsoft.com/kb/308582/en-us)
 * On Linux, [davfs](http://linux.die.net/man/8/mount.davfs) with possibly other solutions, including graphical front-ends (in GNOME's Nautilus for example)
 * On Mac OS X, Finder seems to support WebDAV mounting natively.
 * On other platforms, well, who knows?
+
+[WebDAV seems supported in Nuxeo](http://doc.nuxeo.com/display/NXDOC/WebDAV). There is some documentation about [working with WebDAV in Nuxeo](http://doc.nuxeo.com/display/DMDOC/Working+with+WebDAV+and+WSS), too.
+
+Working this way would probably induce some limitations ; for example, we may need to create "Workflow" items in Nuxeo before beeing able to create workflow diagrams at the right place.
 
 ### Offline mode
 
