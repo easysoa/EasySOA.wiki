@@ -40,16 +40,34 @@ The distinction between *Services* and *Clients* is necessary to clarify the fac
 
 ### Providers
 
-We need to know which organization is responsible for a specific Service. It might be implemented as user groups, allowing to display the related Service differently if a user is part of the Provider group or not (= potential consumer).
+We need to know which organization is responsible for a specific *Service*. It might be implemented as user groups, allowing to display the related Service differently if a user is part of the Provider group or not (= potential consumer).
 
 ### ServiceReferences
 
-> TODO
+Usually when a *Service* (or a *ServiceClient*) is created, *ServiceReferences* are also created to know what other *Services* are required. According to the constraints of each reference, it translates to one Service or another. **(XXX This link might be impractical to resolve constraints to implementation/deployment-specific information)**
 
-## <a name="2" />Design
+## <a name="2" />Implementation
 
-> TODO
+### Deliverable
+
+One *Deliverable* matches one artifact, that can potentially be deployed by EasySOA (if the technology is supported), and can expose or not a web service, according to if it implements a Service or ServiceClient.
+
+_Deliverables_ that are not directly related to a _ServiceConsumer_ (= _Service_ or _ServiceClient_) won't be stored in the model. Instead, we'll use the specificities of each supported technology during deployment ; e.g. Maven POMs will be parsed when we want to deploy the dependencies, instead of storing these dependencies within the model.
 
 ## <a name="3" />Deployment
 
-> TODO
+### Environment / DeployedDeliverable / Endpoint
+
+*DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (*ServiceClient*), one or more *Services*, each one being made available on one *Endpoint*.
+
+### Consumer
+
+When a Service is made available with a certain Service-Level Agreement, it is made from a *Provider* to a *Consumer*, on a specific *Endpoint*. That's what we decided to follow in the model, by storing SLA data on the *Endpoint* node, and by attaching a *Consumer* to the *Endpoint*.
+
+Consumers can be viewed as user groups, allowing to member of each organization to gain access to Endpoint documentation via EasySOA.
+
+**XXX A Consumer might be a Provider of something else, and vice versa. Maybe we need only one "Organization" entity.**
+
+### TestSuite / DataSet
+
+Thanks to *Endpoints* monitoring, we are available to store *RecordedDatasets* (= set of web service exchanges), which can be then reused for *TestSuites* - either as-is, or after Templatization. TestSuites, as they only test (web-)Services), can only be run on DeployedDeloverables. **(XXX: But we might want to store the results at Deliverable level?)**
