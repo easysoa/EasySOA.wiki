@@ -17,7 +17,7 @@ This page is about technical solutions to provide seamless import/export of work
 <tr>
 <th><a href="#issue1solution1">Solution #1</a></th>
 <td>+</td>
-<td>--</td>
+<td>?</td>
 <td>++</td>
 </tr>
 <th><a href="#issue1solution2">Solution #2</a></th>
@@ -27,16 +27,29 @@ This page is about technical solutions to provide seamless import/export of work
 </tr>
 </table>
 
-### <a name="issue1solution1" /> Solution #1: WebDAV mountpoint
-#### Idea
+## <a name="issue1solution1" /> Solution #1: WebDAV mountpoint
+### Idea
 "Mount" a remote Nuxeo "view" on the user's filesystem. Then, editors would work as usual, and users could browse this filesystem to import or export the files at relevant places.
+To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
-As a variant, one could add wizards in editors to create the files in the right folder (based on the project name, workflow name, and so on).
-
-#### Links
+### Links
 [WebDAV in Nuxeo](http://doc.nuxeo.com/display/NXDOC/WebDAV) and [Working with WebDAV in Nuxeo](http://doc.nuxeo.com/display/DMDOC/Working+with+WebDAV+and+WSS)
 
-#### Example
+### Detail
+Since mounting filesystems on one another is typically an operating system job, the solution will depend on the user's OS.
+
+* On Windows, [network drives](http://support.microsoft.com/kb/308582/en-us)
+* On Linux, [davfs](http://linux.die.net/man/8/mount.davfs) with possibly other solutions, including graphical front-ends (in GNOME's Nautilus for example)
+* On Mac OS X, Finder seems to support WebDAV mounting natively.
+* On other platforms, well, who knows?
+
+### Offline mode
+
+On Windows, the [Briefcase](http://support.microsoft.com/kb/307885/en-us) ("Porte-documents" in french) enables working on cached versions of online documents. According to [Alfresco's documentation](http://docs.alfresco.com/4.0/index.jsp?topic=%2Fcom.alfresco.enterprise.doc%2Ftasks%2Ftuh-maptodrive.html), simply mounting a WebDAV space as a shared network drive would do the trick (this seems _too_ simple, though).
+
+On Linux and Mac OS, we still need to find a solution.
+
+### Example
 Nuxeo view (might be completely different):
 
     .
@@ -81,15 +94,13 @@ Nuxeo view mounted on user's FS:
                 ├── service1
                 └── service2
 
-### <a name="issue1solution2" /> Solution #2: dedicated library
+## <a name="issue1solution2" /> Solution #2: dedicated library
 We could build a library performing file transfer with Nuxeo (import and export). This library would be integrated in editors (with some UI modifications) and would then enable users to use remote files.
 For editors which can't be modified, Nuxeo's web interface would be used to upload or download files.
 
-## Issue #2: offline mode
-How could we provide a seamless experience to the user, be he offline or online?
-
-### Solution #1: offline Nuxeo
-We could put a local instance of Nuxeo on each designer's machine, and keep it in sync with the central instance when the network is on.
+## Miscelaneous
+### Offline Nuxeo
+In order to add offline support to any solution, we could set up a local instance of Nuxeo on each designer's machine, and keep it in sync with the central instance when the network is on.
 
 It doesn't seem feasible, since an [old version of Nuxeo's documentation](http://community.nuxeo.com/5.3/books/nuxeo-book/html/admin-synch.html) mentions it but in _read-only_ mode.
 I (fenrhil) could not find a matching page in the [current documentation](http://doc.nuxeo.com/display/MAIN/Nuxeo+Documentation+Center+Home)), though. The closest matches were:
