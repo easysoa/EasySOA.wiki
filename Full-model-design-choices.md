@@ -68,7 +68,7 @@ When a Service is made available with a certain Service-Level Agreement, it is m
 
 Consumers can be viewed as user groups, allowing members of each organization to gain access to Endpoint documentation via EasySOA.
 
-**(XXX: A Consumer might be a Provider of something else, and vice versa. Maybe we need only one "Organization" entity.)**
+**(XXX: A Consumer might be a Provider of something else, and vice versa -> Maybe we need only one "Organization" entity.)**
 
 ### TestSuite / DataSet
 
