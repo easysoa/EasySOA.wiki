@@ -34,19 +34,19 @@ For their own treatments they need some information which are divised in two cat
 * either in MonitoringHandler memory or embedded database like Talend. Limitations: can't aggregate events across several MonitoringHandlers and proxies, can only do simple aggregations (even correlating request and response can be hard in the case of an asynchronous message)
 * or in an external dedicated database like Jasmine's
 
-#### Data that have to be computed by aggregating events:
+### Data that have to be computed by aggregating events:
 * SOALatency : It's an integer, which is computed by MonitoringHandler. It's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated.
 * ResponseTime : It's an integer, which is computed by MonitoringHandler. It's the difference between t4 and t1.
 
 ![zzzzz](img/architecture/temps.png)
 
-#### Data that have to be stored and made available in memory:
+### Data that have to be stored and made available in memory:
 * MI_OPERATION_NAME	 (Talend)
 type: varchar	 Descrition: Service operation name of event creator
 * SourceTimeStamp (Jasmine)
 type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of JASMINe's Collector.
 
-##### Questions about timestamps and aggregation
+### Questions about timestamps and aggregation
 * source timestamp is equals to event collection / monitoring timestamp if individual events are put synchronously in Jasmine database. **=> are they ? or rather several at a time (event list, more efficient) ?**
 * The monitoring TimeStamp is relative to the computer it comes from. However both time deltas t4-t1 and t3-t2 are absolute, therefore ResponseTime and SOALatency also are. **LATER** absolute timestamps could be useful to map service call ordering within processes, and for this they could be made absolute using a single global timestamp server.
 * Another problem is about the t2 and t3 values, because t1 and t4 are calculed in one java virtual machine but t2 and t3 in another one. So one of the two part(client or provider) would give their datetime's information to the other one for the SOALatency calcul. **=> should we emit 4 events (simpler) and let them be aggregated in Jasmine, or should we already aggregate request and response on both sides ?**
