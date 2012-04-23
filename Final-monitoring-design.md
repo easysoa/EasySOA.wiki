@@ -35,12 +35,10 @@ This handler's role is to generate web services calls's informations(SOALatency,
 * proxy configuration (ex. filters on monitored exchanges, setup info ex. environment) : probe identity (what it probes)
 * Jasmine probe configuration or execution
 
-In addition, they can be aggregated : within the same proxy (ex. response with the corresponding request), or across several proxies (ex. SOALatency).
-
 ### EasiFab / Jasmine needs
-For their own treatments they need some information which are divised in two categories. Some are available directly when monitoring exchanges, and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available :
+For their own treatments they need some information which are divised in two categories. Some are available directly in monitored exchanges, and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available :
 
-* either in MonitoringHandler memory or embedded database like Talend. Limitations: can't aggregate events across several MonitoringHandlers and proxies, can only do simple aggregations (even correlating request and response can be hard in the case of an asynchronous message)
+* either in MonitoringHandler memory or embedded database like Talend. Limitations: can't aggregate events across several MonitoringHandlers / proxies, can only do simple aggregations. In the case of asynchronous message, correlating request and response can be left to the proxy's service engine)
 * or in an external dedicated database like Jasmine's
 
 ### Data that have to be computed by aggregating events:
