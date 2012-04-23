@@ -16,7 +16,7 @@ This page is about technical solutions to provide seamless import/export of work
 </tr>
 <tr>
 <th><a href="#issue1solution1">Solution #1</a></th>
-<td>-</td>
+<td>+</td>
 <td>--</td>
 <td>++</td>
 </tr>
@@ -27,11 +27,14 @@ This page is about technical solutions to provide seamless import/export of work
 </tr>
 </table>
 
-###  <a name="issue1solution1" /> Solution #1: WebDAV mountpoint
+### <a name="issue1solution1" /> Solution #1: WebDAV mountpoint
 #### Idea
 "Mount" a remote Nuxeo "view" on the user's filesystem. Then, editors would work as usual, and users could browse this filesystem to import or export the files at relevant places.
 
 As a variant, one could add wizards in editors to create the files in the right folder (based on the project name, workflow name, and so on).
+
+#### Links
+[WebDAV in Nuxeo](http://doc.nuxeo.com/display/NXDOC/WebDAV) and [Working with WebDAV in Nuxeo](http://doc.nuxeo.com/display/DMDOC/Working+with+WebDAV+and+WSS)
 
 #### Example
 Nuxeo view (might be completely different):
