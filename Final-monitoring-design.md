@@ -28,6 +28,15 @@ This handler's role is to generate web services calls's informations(SOALatency,
 
 ## Monitoring event model
 
+### Monitored fields may come from :
+
+* monitored exchange (ex. HTTP : headers, content, or further extracted ex. from content XML / JSON)
+* proxy execution (ex. Java context information (security : Principal, transaction), OS process id, host name & ip)
+* proxy configuration (ex. filters on monitored exchanges, setup info ex. environment) : probe identity (what it probes)
+* Jasmine probe configuration or execution
+
+In addition, they can be aggregated : within the same proxy (ex. response with the corresponding request), or across several proxies (ex. SOALatency).
+
 ### EasiFab / Jasmine needs
 For their own treatments they need some information which are divised in two categories. Some are available directly when monitoring exchanges, and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available :
 
@@ -65,11 +74,6 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 see example http://jira.talendforge.org/browse/TESB-1682
 
 ### Final model
-Monitored fields may come from :
-
-* monitored exchange (ex. HTTP : headers, content, or further extracted ex. from content XML / JSON)
-* probe execution (ex. Java context information (security : Principal, transaction), OS process id, host name & ip)
-* probe configuration (ex. filters on monitored exchanges, setup info ex. environment) : probe identity (what it probes)
 
 ExchangeEvent :
 
