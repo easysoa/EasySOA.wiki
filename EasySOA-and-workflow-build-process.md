@@ -4,7 +4,7 @@ The notation is loosely based on UML. Here is the meaning of each construct in t
 
 * Actors are human users
 * Components are pieces of software performing automated tasks and interacting with users
-* Arrows represent flow of information between these components and actors
+* Arrows represent flows of information between these components and actors
 
 As for the vocabulary, here are some quick definitions:
 
