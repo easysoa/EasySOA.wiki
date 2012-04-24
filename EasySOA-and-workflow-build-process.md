@@ -58,7 +58,7 @@ Here is a list of the added features on which we shall work:
   * Architects should be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
   * Constraints:
       * shall be available when using "vanilla" (not EasySOA-branded) editors, at least in a "fallback", less user-friendly mode.
-      * (optional) should provide an offline mode, while keeping the data's consistency -- avoiding to spread data on several storages.
+      * (optional) should provide an offline mode, while keeping the data's consistency -- to avoid spreading data on several storages.
       * (optional) should not require any change to the editors
 * [[Versioning of workflow files]]
   * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
