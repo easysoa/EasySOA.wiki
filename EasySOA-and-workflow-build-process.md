@@ -68,8 +68,8 @@ Here is a list of the added features on which we shall work:
 * [[Service connector settings retrieval]]
   * On modified editors, it shall be possible to retrieve service information based on the service name: endpoint URL, port name, operations, ...
   * One shall be able to use the retrieved information to automatically fill service connectors settings.
-* [[Data extraction from workflow files]]
-  * EasySOA could automatically extract model information from the uploaded files
+* [[Information extraction to EasySOA Core Model]]
+  * EasySOA shall automatically extract model information from the editors
   * This informations includes:
       * business process hierarchy
       * service use by (technical) workflows
