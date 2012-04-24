@@ -1,4 +1,4 @@
-This page is about technical solutions to extract workflow information from editors to EasySOA Core. The goals, extracted from [[EasySOA and workflow build process]], are the following:
+This page is about technical solutions to extract workflow information from workflow editors to EasySOA Core. The goals, extracted from [[EasySOA and workflow build process]], are the following:
 
 * EasySOA shall automatically extract model information from the editors
 * This informations includes:
