@@ -6,7 +6,6 @@ This page is about technical solutions to provide seamless import/export of work
   * (optional) should provide an offline mode, while keeping the data's consistency -- to avoid spreading data on several storages.
   * (optional) should not require any change to the editors
 
-## Issue #1: file transfer
 <table>
 <tr>
 <th></th>
