@@ -29,7 +29,7 @@ This page is about technical solutions to provide seamless import/export of work
 
 ## <a name="issue1solution1" /> Solution #1: WebDAV mountpoint
 ### Idea
-"Mount" a remote Nuxeo "view" on the user's filesystem. Then, editors would work as usual, and users could browse this filesystem to import or export the files at relevant places.
+Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to import or export the files at relevant places.
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
 ### Detail
@@ -96,8 +96,8 @@ Nuxeo view mounted on user's FS:
                 └── service2
 
 ## <a name="issue1solution2" /> Solution #2: dedicated library
-We could build a library performing file transfer with Nuxeo (import and export). This library would be integrated in editors (with some UI modifications) and would then enable users to use remote files.
-For editors which can't be modified, Nuxeo's web interface would be used to upload or download files.
+Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export). The plugins integrate the library in editors (with some UI modifications) and thus enable users to use remote files.
+For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
 ## Miscelaneous
 ### Offline Nuxeo
