@@ -32,11 +32,11 @@ This page is about technical solutions to provide seamless import/export of work
 Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to import or export the files at relevant places.
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
-### Detail
+### Details
 Since mounting filesystems on one another is typically an operating system job, the client-side solution will depend on the user's OS.
 
 * On Windows, [network drives](http://support.microsoft.com/kb/308582/en-us)
-* On Linux, [davfs](http://linux.die.net/man/8/mount.davfs) with possibly other solutions, including graphical front-ends (in GNOME's Nautilus for example)
+* **CHECKED** On Linux, [davfs](http://linux.die.net/man/8/mount.davfs) with possibly other solutions, including graphical front-ends (in GNOME's Nautilus for example)
 * On Mac OS X, Finder seems to support WebDAV mounting natively.
 * On other platforms, well, who knows?
 
