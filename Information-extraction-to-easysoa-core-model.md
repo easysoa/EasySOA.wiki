@@ -14,7 +14,9 @@ TODO
 ## Solution #2: in-editor data transformation
 ### Idea
 Plugins are added to editors, which add an "export" feature in this editor allowing to:
+
 1. Transform the data from an internal format to a standard one (using [Eclipse Mangrove](http://www.eclipse.org/mangrove/), for example)
 2. Transfer this data to EasySOA Core, maybe along with the workflow diagram file.
+
 ### Risks/Drawbacks
 TODO
