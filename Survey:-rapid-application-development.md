@@ -47,4 +47,4 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * Asynchronous calls and Internationalization
 * Maven compatible
 * Powerful Web Service client 
-* More features(http://www.playframework.org/documentation/1.2/libs)
+* More features (http://www.playframework.org/documentation/1.2/libs)
