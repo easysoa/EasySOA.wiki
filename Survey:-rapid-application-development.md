@@ -40,12 +40,12 @@ On commence néanmoins à trouver des frameworks plus complets et cohérents, no
 * ORM (Mongo, CouchDB, Redis, etc). - component 'Resourceful'
 
 ## Play Framework (http://www.playframework.org/)
+
 * MVC (The same way like Symfony , CakePHP or Rails but in Java)
 * ORM (JPA, Hibernate, EJB... compatible)
 * Routing file which uses Url rewriting (for nice Url)
 * Templating (with Scala)
 * MultiDatabase support (MySQL, PostGreSQL...)
 * Authentication and Authorization (by roles)
-* Internationalization
-* Asynchronous calls
+* Asynchronous calls and Internationalization
 * Maven compatible
