@@ -38,3 +38,13 @@ On commence néanmoins à trouver des frameworks plus complets et cohérents, no
 * Routing - component 'Director'
 * Templating - component 'Plates'
 * ORM (Mongo, CouchDB, Redis, etc). - component 'Resourceful'
+
+## Play Framework (http://www.playframework.org/)
+* MVC 
+* Routing file
+* ORM
+* Templating (with Scala)
+* MultiDatabase support (MySQL, PostGreSQL...)
+* Authentication and Authorization (by roles)
+* Internationalization
+* Asynchronous calls
