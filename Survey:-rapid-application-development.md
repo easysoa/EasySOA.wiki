@@ -1,5 +1,20 @@
 # Survey: rapid application development
 
+## POTL use case requirements
+TODO extract to its own project ; and first of all, user stories :
+
+* As a collaborator on a multi-company, temporary, variable geometry project or process (such as a commercial proposal by several companies), I want to have a publicly-accessible ("Doodle-like") collaborative TODO list (list of tasks to do by company or employee)
+* I want to create it easily : email / wiki syntax / online...
+* I want easy display & access : public, through emails, online...
+* I want to be notified, ex. of task completion by email...
+* If my company's own internal collaborative process and solution is compatible, I want to be able to use it to work with the TODO list (at least "view" & "done", less interesting are "list" and even less "create").
+   * EasySOA will be used in order to ease such integration by : 1. modeling, documenting, publishing and easing test of the POTL API, 2. by allowing POTL to react on the company's internal service calls, notably using Proxy-emitted Events (see Monitoring).
+* As POTL project owner, I want it to be developed in an agile way so it can improve and find its audience, and notably using **a RAD / RoR-like platform (auto deployment, MVC, convention over configuration, auto model design to persistence, UI scaffolding...)**.
+
+
+## Dedicated EasySOA requirements
+
+## JS/Node alternatives
 Currently the tendency for JS/Node technologies is to use various modules or libraries according to our needs, and integrate them together manually. A few projects offer starting points for web applications by packaging some libraries together:
 
 * [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio)
@@ -7,7 +22,7 @@ Currently the tendency for JS/Node technologies is to use various modules or lib
 
 As of early 2012 we start to find more coherent and complete frameworks, among them GettyJS and RailwayJS (the first one seems a bit more mature, the other more feature-loaded), both largely inspired by Ruby on Rails. **[Apr. 2012 update: See also [Chaplin](https://github.com/moviepilot/chaplin), released in February, based on Backbone]**
 
-## RailwayJS (http://railwayjs.com/)
+### RailwayJS (http://railwayjs.com/)
 
 * Full MVC stack
 * Resource-based routing
@@ -19,7 +34,7 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * Debugging: railway console
 * Templating (EJS, Jade)
 
-## GettyJS (http://geddyjs.org/)
+### GettyJS (http://geddyjs.org/)
 
 * MVC
 * Resource-based routing
@@ -29,14 +44,16 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * No ORM, but data validation
 * Basic testing
 
-## FlatironJS (http://flatironjs.org)
+### FlatironJS (http://flatironjs.org)
 
 * Split in independent components
 * Routing - component 'Director'
 * Templating - component 'Plates'
 * ORM (Mongo, CouchDB, Redis, etc). - component 'Resourceful'
 
-## Play Framework (http://www.playframework.org/)
+## Java alternatives
+
+### Play Framework (http://www.playframework.org/)
 
 * MVC (The same way like Symfony , CakePHP or Rails but in Java)
 * ORM (JPA, Hibernate, EJB... compatible)
@@ -48,3 +65,7 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * Maven compatible
 * Powerful Web Service client 
 * More features (http://www.playframework.org/documentation/1.2/libs)
+
+## Others
+
+RoR, Django...
