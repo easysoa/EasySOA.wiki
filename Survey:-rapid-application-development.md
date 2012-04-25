@@ -1,4 +1,4 @@
-> ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Nuvola_France_flag.svg/50px-Nuvola_France_flag.svg.png) Article written in French
+> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Nuvola_France_flag.svg/50px-Nuvola_France_flag.svg.png" height="20" /> Article written in French
 
 # Veille Node.JS
 
