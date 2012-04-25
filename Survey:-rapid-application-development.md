@@ -5,10 +5,10 @@
 Pour le moment la tendance est surtout à prendre les modules que l'on veut et les intégrer ensemble selon ses besoins.
 Il y a quelques repos qui proposent des points de départ pour des applications web en packageant quelques modules ensemble:
 
-* [https://github.com/datapimp/backbone-express-mongoose-socketio backbone-express-mongoose-socketio]
-* [http://cliftonc.github.com/express-mvc-bootstrap/ express-mvc-bootstrap]
+* [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio)
+* [express-mvc-bootstrap](http://cliftonc.github.com/express-mvc-bootstrap/)
 
-On commence néanmoins à trouver des frameworks plus complets et cohérents, notamment GettyJS et RailwayJS (le premier est un peu plus mature, le second plus complet), qui s'inspirent tous deux de Ruby on Rails. [MàJ: Voir aussi [https://github.com/moviepilot/chaplin Chaplin], basé sur Backbone]
+On commence néanmoins à trouver des frameworks plus complets et cohérents, notamment GettyJS et RailwayJS (le premier est un peu plus mature, le second plus complet), qui s'inspirent tous deux de Ruby on Rails. [MàJ: Voir aussi [Chaplin](https://github.com/moviepilot/chaplin), basé sur Backbone]
 
 ## RailwayJS (http://railwayjs.com/)
 
