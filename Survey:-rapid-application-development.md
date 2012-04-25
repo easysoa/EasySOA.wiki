@@ -14,6 +14,8 @@ TODO extract to its own project ; and first of all, user stories :
 
 ## Dedicated EasySOA requirements
 
+
+
 ## JS/Node alternatives
 Currently the tendency for JS/Node technologies is to use various modules or libraries according to our needs, and integrate them together manually. A few projects offer starting points for web applications by packaging some libraries together:
 
