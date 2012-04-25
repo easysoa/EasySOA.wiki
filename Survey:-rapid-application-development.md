@@ -1,14 +1,11 @@
-> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Nuvola_France_flag.svg/50px-Nuvola_France_flag.svg.png" height="20" /> Article written in French
+# Survey: rapid application development
 
-# Veille Node.JS
-
-Pour le moment la tendance est surtout à prendre les modules que l'on veut et les intégrer ensemble selon ses besoins.
-Il y a quelques repos qui proposent des points de départ pour des applications web en packageant quelques modules ensemble:
+Currently the tendency for JS/Node technologies is to use various modules or libraries according to our needs, and integrate them together manually. A few projects offer starting points for web applications by packaging some libraries together:
 
 * [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio)
 * [express-mvc-bootstrap](http://cliftonc.github.com/express-mvc-bootstrap/)
 
-On commence néanmoins à trouver des frameworks plus complets et cohérents, notamment GettyJS et RailwayJS (le premier est un peu plus mature, le second plus complet), qui s'inspirent tous deux de Ruby on Rails. **[MàJ: Voir aussi [Chaplin](https://github.com/moviepilot/chaplin) sorti en février, basé sur Backbone]**
+As of early 2012 we start to find more coherent and complete frameworks, among them GettyJS and RailwayJS (the first one seems a bit more mature, the other more feature-loaded), both largely inspired by Ruby on Rails. **[Apr. 2012 update: See also [Chaplin](https://github.com/moviepilot/chaplin), released in February, based on Backbone]**
 
 ## RailwayJS (http://railwayjs.com/)
 
