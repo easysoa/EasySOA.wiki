@@ -8,7 +8,7 @@ Il y a quelques repos qui proposent des points de départ pour des applications 
 * [backbone-express-mongoose-socketio](https://github.com/datapimp/backbone-express-mongoose-socketio)
 * [express-mvc-bootstrap](http://cliftonc.github.com/express-mvc-bootstrap/)
 
-On commence néanmoins à trouver des frameworks plus complets et cohérents, notamment GettyJS et RailwayJS (le premier est un peu plus mature, le second plus complet), qui s'inspirent tous deux de Ruby on Rails. [MàJ: Voir aussi [Chaplin](https://github.com/moviepilot/chaplin), basé sur Backbone]
+On commence néanmoins à trouver des frameworks plus complets et cohérents, notamment GettyJS et RailwayJS (le premier est un peu plus mature, le second plus complet), qui s'inspirent tous deux de Ruby on Rails. **[MàJ: Voir aussi [Chaplin](https://github.com/moviepilot/chaplin) sorti en février, basé sur Backbone]**
 
 ## RailwayJS (http://railwayjs.com/)
 
