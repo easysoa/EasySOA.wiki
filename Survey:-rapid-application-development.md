@@ -46,3 +46,5 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * Authentication and Authorization (by roles)
 * Asynchronous calls and Internationalization
 * Maven compatible
+* Powerful Web Service client 
+* More features(http://www.playframework.org/documentation/1.2/libs)
