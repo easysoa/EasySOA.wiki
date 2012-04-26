@@ -4,11 +4,34 @@
 
 a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
 
-* As EasySOA module owner, I want to develop a module's UI & business logic, or even persisted model, and integrate with EasySOA's Core display, query and populate SOA model repository & service registry, make my module useful in Service Use Portal, or use further EasySOA features (use Light proxies...). However, service logic (new Light features...) have to be done elsewhere (ex. on FraSCAti).
-   * 1. UI & its configuration
-   * 2. logic & its configuration
-   * 3. Integration with EasySOA Core i.e. Nuxeo (document services, UI, authentication), but also FraSCAti
-   * 4. maven integration etc.
-   * 5. model & its persistence
+* **As EasySOA module owner...**
 
-Web RAD is not the first, all-around choice for this, but could be for small modules or to prototype new ones.
+* **...I want to...**
+  * Create a small SOA module for EasySOA
+  * Prototype a full-featured EasySOA module
+
+* **...By...**
+  * Providing a UI & its business logic
+  * Using a persisted model
+  * Being integrated with EasySOA's Core UI
+     * Service registry
+     * Service use portal
+  * Querying and populating the SOA model repository & service registry
+  * Using further EasySOA features
+     * Light proxies, etc.
+     * Other, non-registry related service logic (ex. based on FraSCAti)
+
+* **...So I need the following features:**
+   * UI & its configuration
+   * Logic & its configuration
+   * Integration with EasySOA Core
+     * EasySOA registry (Nuxeo)
+       * Document services
+       * UI
+       * Authentication
+       * Runtime management
+     * FraSCAti
+       * Light proxies
+       * FraSCAti Studio UI (?)
+   * Maven integration, etc.
+   * Model & its persistence
