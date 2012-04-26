@@ -9,7 +9,13 @@ TODO extract to its own project ; and first of all, user stories :
 * I want to be notified, ex. of task completion by email...
 * If my company's own internal collaborative process and solution is compatible, I want to be able to use it to work with the TODO list (at least "view" & "done", less interesting are "list" and even less "create").
    * EasySOA will be used in order to ease such integration by : 1. modeling, documenting, publishing and easing test of the POTL API, 2. by allowing POTL to react on the company's internal service calls, notably using Proxy-emitted Events (see Monitoring).
-* As POTL project owner, I want it to be developed in an agile way so it can improve and find its audience, and notably using **a RAD / RoR-like platform (auto deployment, MVC, convention over configuration, auto model design to persistence, UI scaffolding...)**.
+* As POTL project owner, I want it to be developed in an agile way so it can improve and find its audience, and notably using **a RAD / RoR-like platform** :
+   * rapid code to deployment cycle, with ex. auto deployment, scripting language & templates
+   * convention over configuration (light setup using established design patterns)
+   * automatic model persistence
+   * default / backoffice UI (scaffolding : static or dynamic generated)
+   * simple UI MVC ex. with routes and templates
+   * (optional, required for development in the Cloud, less so for companies having their own IT & tools) all-in-one, online development, ex. embedded development environment, development framework command line shell, code editor
 
 
 ## Dedicated EasySOA Core requirements
