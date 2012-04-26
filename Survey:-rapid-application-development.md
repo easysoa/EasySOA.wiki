@@ -15,16 +15,17 @@ TODO extract to its own project ; and first of all, user stories :
 ## Dedicated EasySOA Core requirements
 a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
 
+Web RAD is not the first, all-around choice for this, but could be for small modules or to prototype new ones.
 
-
-## Dedicated EasySOA Light requirements
+## (optional) Dedicated EasySOA Light requirements
 a.k.a. what brings web RAD to EasySOA Light
 
-* 0 - either use SOA / services as persistence layer (ex. resteasy crud module),
-* 1 - or (provider) use it to develop / prototype new services def & impl in an agile manner (with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
-TODO id route conf file disco
-* 2 - or (consumer) as business ui for componentized, injected, remoted, business integration logic ; with @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0.1/releasenotes#ajavax.inject.Injectsupporta
+There are several use cases : use web RAD to
 
+* 0 - prototype web applications on top of existing SOA, be it :
+    * CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module),
+    * RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0.1/releasenotes#ajavax.inject.Injectsupporta )
+* 1 - prototype new services (definition & implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
 
 
 ## JS/Node alternatives
