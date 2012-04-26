@@ -102,6 +102,8 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 Analysis:
 
 * POTL: 
+ Play framework is based on some practices which are used by all the las version programming languages. It tries o be powefull by covering all the parts a web framework must do. It provides many of the POTL requirements except one of them. The only one is the IDE, there is no IDE specially fo Play framework so we must adapt other IDE(Eclipse, Netbeans ...). Pla framework provides: Web Services's calls, persistence by ORM, design patterns, templating. So it's a great choice for he POTL's requirements.
+
 * EasySOA Core :
 * EasySOA Light :
 
