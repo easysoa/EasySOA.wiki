@@ -24,7 +24,6 @@ In my case (Jeremie) : Make a try with the online FraSCAti studio.
 * **Medium**: When an application is deployed, a new page with FraSCAti explorer is opened. How to retrieve/reopen this page once this one has been closed. There is no button or I don't find it.
 * **Minor**: In the "Modify my informations" page, the town is not correctly displayed (eg : org.easysoa.model.Town@37350d59).
 * **Medium**: In the "Find application" page : When entering a keyword in the search field, the returned result is correct but it is not possible to do anything with the result. I think a good idea will be to return a link to open the application.
-* **Minor**: In the "Friend service" page : There is a problem with the page title : "$friend.getUserName() $friend.getSurname() services" is displayed instead of the friend name.
 * **Minor**: In the 'Friend request' page, there is a problem with the display of town and country (Town : org.easysoa.model.Town@37350d59, Country : $friendRequest.getOriginUser().getCountry()).
 
 ## Vocabulary
