@@ -12,10 +12,11 @@ TODO extract to its own project ; and first of all, user stories :
 * As POTL project owner, I want it to be developed in an agile way so it can improve and find its audience, and notably using **a RAD / RoR-like platform** :
    * 1. rapid code to deployment cycle, with ex. auto deployment, scripting language & templates
    * 2. convention over configuration (light setup using established design patterns)
-   * 3. automatic model persistence
+   * 3. automatic model persistence (ex: ORM)
    * 4. default / backoffice UI (scaffolding : static or dynamic generated)
    * 5. simple UI MVC ex. with routes and templates
    * 6. (optional, required for development in the Cloud, less so for companies having their own IT & tools) all-in-one, online development, ex. embedded development environment, development framework command line shell, code editor
+   * 7. (for using EasySOA to ease POTL integration in entreprises) define, implement & deploy web services (REST or SOAP)
 
 
 ## R2 Dedicated EasySOA Core requirements
@@ -94,6 +95,12 @@ As of early 2012 we start to find more coherent and complete frameworks, among t
 * Maven compatible
 * Powerful Web Service client 
 * More features (http://www.playframework.org/documentation/1.2/libs)
+
+Analysis:
+
+* POTL: 
+* EasySOA Core :
+* EasySOA Light :
 
 ## Others
 
