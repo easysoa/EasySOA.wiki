@@ -21,7 +21,7 @@ TODO extract to its own project ; and first of all, user stories :
 
 ## R2 Dedicated EasySOA Core requirements
 
-> See also [@mkalam-alami fork](Survey: rapid application development Draft) 
+> See also [@mkalam-alami fork](Rapid application development reqs draft) 
 
 a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
 
