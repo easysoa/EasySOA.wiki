@@ -20,6 +20,9 @@ TODO extract to its own project ; and first of all, user stories :
 
 
 ## R2 Dedicated EasySOA Core requirements
+
+> See also [@mkalam-alami fork](Survey: rapid application development Draft) 
+
 a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
 
 * As EasySOA module owner, I want to develop a module's UI & business logic, or even persisted model, and integrate with EasySOA's Core display, query and populate SOA model repository & service registry, make my module useful in Service Use Portal, or use further EasySOA features (use Light proxies...). However, service logic (new Light features...) have to be done elsewhere (ex. on FraSCAti).
