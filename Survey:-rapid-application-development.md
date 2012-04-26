@@ -18,14 +18,13 @@ a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI 
 Web RAD is not the first, all-around choice for this, but could be for small modules or to prototype new ones.
 
 ## (optional) Dedicated EasySOA Light requirements
-a.k.a. what brings web RAD to EasySOA Light
+a.k.a. what brings web RAD to EasySOA Light.
 
 There are several use cases : use web RAD to
 
-* 0 - prototype web applications on top of existing SOA, be it :
-    * CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module),
-    * RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0.1/releasenotes#ajavax.inject.Injectsupporta )
-* 1 - prototype new services (definition & implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+* 0 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module)
+* 1 - prototype new services (definition as well as implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+* 2 - prototype full web applications that need to use existing SOA RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
 
 
 ## JS/Node alternatives
