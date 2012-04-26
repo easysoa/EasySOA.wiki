@@ -1,4 +1,4 @@
-# Survey: rapid application development
+# Survey: rapid web application development (web RAD)
 
 ## POTL use case requirements
 TODO extract to its own project ; and first of all, user stories :
@@ -12,7 +12,18 @@ TODO extract to its own project ; and first of all, user stories :
 * As POTL project owner, I want it to be developed in an agile way so it can improve and find its audience, and notably using **a RAD / RoR-like platform (auto deployment, MVC, convention over configuration, auto model design to persistence, UI scaffolding...)**.
 
 
-## Dedicated EasySOA requirements
+## Dedicated EasySOA Core requirements
+a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
+
+
+
+## Dedicated EasySOA Light requirements
+a.k.a. what brings web RAD to EasySOA Light
+
+* 0 - either use SOA / services as persistence layer (ex. resteasy crud module),
+* 1 - or (provider) use it to develop / prototype new services def & impl in an agile manner (with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+TODO id route conf file disco
+* 2 - or (consumer) as business ui for componentized, injected, remoted, business integration logic ; with @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0.1/releasenotes#ajavax.inject.Injectsupporta
 
 
 
