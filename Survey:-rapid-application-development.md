@@ -106,7 +106,12 @@ Analysis:
  Play framework is based on some practices which are used by all the latest programming languages. It tries to be powefull by covering all the parts a web framework must do. It provides many of the POTL requirements except one of them. The only one is the IDE, there is no IDE specially for Play framework so we must adapt others(Eclipse, Netbeans ...). Pla framework provides: Web Services's calls, persistence by ORM, design patterns, templating... So it's a great choice for the POTL's requirements.
 
 * EasySOA Core :
+
+Play framework also provides all of the EasySOA Core's requirements. It's Maven compatible, wrote in Java, this framework will be very usefull for use Nuxeo's data which is hundred par cent Java oriented. It is also FraSCAti compatible which is also Java oriented. Another point which matters is that Play framework's business logic is very simple to configure, it's all in Java methods and it's very easy build and manage.  
+
 * EasySOA Light :
+Play framework is an agile famework. It separates the code in many folders in function of their roles(MVC). Then many people who work on the same project can work individually respecting the agile method which improves programming quality. This framework give us te possibility to build a backend interface for manage the application and a frontend interface for the users. 
+
 
 ## Others
 
