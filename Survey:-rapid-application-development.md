@@ -1,6 +1,6 @@
 # Survey: rapid web application development (web RAD)
 
-## POTL use case requirements
+## R1. POTL use case requirements
 TODO extract to its own project ; and first of all, user stories :
 
 * As a collaborator on a multi-company, temporary, variable geometry project or process (such as a commercial proposal by several companies), I want to have a publicly-accessible ("Doodle-like") collaborative TODO list (list of tasks to do by company or employee)
@@ -18,19 +18,23 @@ TODO extract to its own project ; and first of all, user stories :
    * (optional, required for development in the Cloud, less so for companies having their own IT & tools) all-in-one, online development, ex. embedded development environment, development framework command line shell, code editor
 
 
-## Dedicated EasySOA Core requirements
+## R2 Dedicated EasySOA Core requirements
 a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI & persistence, such as Service Exchange Event subscribers management.
+
+* As EasySOA module owner, I want to develop a module's UI & business logic, or even persisted model, and integrate with EasySOA's Core
+   * display, query and populate SOA model repository & service registry, make my module useful in Service Use Portal, or use further EasySOA features (use Light proxies...).
+   * However, service logic (new Light features...) have to be done elsewhere (ex. on FraSCAti).
 
 Web RAD is not the first, all-around choice for this, but could be for small modules or to prototype new ones.
 
-## (optional) Dedicated EasySOA Light requirements
+## R3 (optional) Dedicated EasySOA Light requirements
 a.k.a. what brings web RAD to EasySOA Light.
 
 There are several use cases : use web RAD to
 
-* 0 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module)
-* 1 - prototype new services (definition as well as implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
-* 2 - prototype full web applications that need to use existing SOA RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
+* 1 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module). Note that FraSCAti Studio allows it, but here it provides better UI and is more palatable for web RAD developers.
+* 2 - prototype new services (definition as well as implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+* 3 - prototype full web applications that need to use existing SOA RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
 
 
 ## JS/Node alternatives
