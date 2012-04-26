@@ -23,21 +23,24 @@ a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI 
 
 * As EasySOA module owner, I want to develop a module's UI & business logic, or even persisted model, and integrate with EasySOA's Core display, query and populate SOA model repository & service registry, make my module useful in Service Use Portal, or use further EasySOA features (use Light proxies...). However, service logic (new Light features...) have to be done elsewhere (ex. on FraSCAti).
    * UI & its configuration
-   * model & its persistence
    * logic & its configuration
-   * authentication integration
-   * maven integration
+   * Integration with EasySOA Core i.e. Nuxeo (document services, UI, authentication), but also FraSCAti
+   * maven integration etc.
+   * model & its persistence
 
 Web RAD is not the first, all-around choice for this, but could be for small modules or to prototype new ones.
 
-## R3 (optional) Dedicated EasySOA Light requirements
+## R3 (optional) EasySOA Light dedicated requirements
 a.k.a. what brings web RAD to EasySOA Light.
 
 There are several use cases : use web RAD to
 
-* 1 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer (ex. Play! : resteasy crud module). Note that FraSCAti Studio allows it, but here it provides better UI and is more palatable for web RAD developers.
-* 2 - prototype new services (definition as well as implementation) with a bonus easy UI (ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
-* 3 - prototype full web applications that need to use existing SOA RPC (SOAP) services, by using them in componentized, injected, remoted, business integration logic through injection (ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
+* 1 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer. Note that FraSCAti Studio allows it, but here it provides better UI and is more palatable for web RAD developers.
+   * 1. CRUD REST services as persistence layer. ex. Play! : resteasy crud module
+* 2 - prototype new services (definition as well as implementation) with a bonus easy UI
+   * 1. define, develop and deploy REST or SOAP services. ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+* 3 - prototype full web applications that need to use existing SOA RPC (SOAP) services
+   * 1. through (remote) service injection. ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
 
 
 ## JS/Node alternatives
