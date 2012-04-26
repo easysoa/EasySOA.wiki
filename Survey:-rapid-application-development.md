@@ -111,7 +111,7 @@ Play framework also provides all of the EasySOA Core's requirements. It's Maven 
 
 * EasySOA Light :
 
-Play framework is an agile famework. It separates the code in many folders in function of their roles(MVC). Then many people who work on the same project can work individually respecting the agile method which improves programming quality. This framework give us te possibility to build a backend interface for manage the application and a frontend interface for the users. 
+Play framework is an agile famework. It separates the code in many folders in function of their roles(MVC). Then many people who work on the same project can work individually respecting the agile method which improves programming quality. This framework give us te possibility to build a backend interface for manage the application and a frontend interface for the users. So there is no inconvenience working with Play framework on the EasySOA Light layer.
 
 
 ## Others
