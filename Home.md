@@ -86,6 +86,12 @@
 <td>[[SCA Import]]</td>
 </tr>
 <tr>
+<th></th>
+<td>[[Runtime management|Runtime management architecture]]</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <th>Other components</th>
 <td>[[EasySOA Light]]</td>
 <td>[[Discovery by Monitoring architecture]]</td>
