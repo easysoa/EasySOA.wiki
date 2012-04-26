@@ -107,7 +107,7 @@ Play framework is based on some practices which are used by all the latest progr
 
 * EasySOA Core :
 
-Play framework also provides all of the EasySOA Core's requirements. It's Maven compatible, wrote in Java, this framework will be very usefull for use Nuxeo's data which is hundred par cent Java oriented. It is also FraSCAti compatible which is also Java oriented. Another point which matters is that Play framework's business logic is very simple to configure, it's all in Java methods and it's very easy build and manage.  
+Play framework also provides all of the EasySOA Core's requirements. It's Maven compatible, wrote in Java, this framework will be very usefull for use Nuxeo's data which is hundred par cent Java oriented. It is also FraSCAti compatible which is also Java oriented. Another point which matters is that Play framework's business logic is very simple to configure, it's all in Java methods and it's very easy builded and managed.  
 
 * EasySOA Light :
 
