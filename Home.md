@@ -7,8 +7,8 @@
 <table>
 <tr>
 <td><b>[[Using the EasySOA demo v0.3|Demo v0.3 Doc]]</b></td>
-<td>[[v0.2|Demo v0.3 Doc]]</td>
-<td>[[v0.1|Demo v0.3 Doc]]</td>
+<td>[[v0.2|Demo v0.2 Doc]]</td>
+<td>[[v0.1|Demo v0.1 Doc]]</td>
 </tr>
 </table>
 
@@ -84,6 +84,12 @@
 <td>[[Model overview]]</td>
 <td>[[Discovery API]]</td>
 <td>[[SCA Import]]</td>
+</tr>
+<tr>
+<th></th>
+<td>[[Runtime management|Runtime management architecture]]</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <th>Other components</th>
@@ -165,3 +171,5 @@
   * Study on [[Code processors]]
   * [[Runtime management architecture]]
   * [[EasySOA and workflow build process]]
+  * [[Survey: Rapid Application Development]]
+  * [[FraSCAti Studio feedback]]

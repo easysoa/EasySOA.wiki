@@ -16,8 +16,11 @@
 
 <b>Final model design</b> <i>(Work in Progress)</i><br />
 [[Core model user stories]]<br />
-[[Core model types & properties]]<br />
-[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br /><
+[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
+[[Full model design choices]]<br />
+
+<br /><b>(Outdated)</b><br />
+[[Core model types & properties]]
 </td>
 <td>
 [[Core model design discussion]]<br />

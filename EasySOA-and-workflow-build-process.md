@@ -1,10 +1,10 @@
-
+## Analysis
 Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main functionality is about documenting.
-The notation is loosely based on UML. Here is the meaning of each construct:
+The notation is loosely based on UML. Here is the meaning of each construct in this particular notation:
 
 * Actors are human users
 * Components are pieces of software performing automated tasks and interacting with users
-* Arrows represent flow of information between these components and actors
+* Arrows represent flows of information between these components and actors
 
 As for the vocabulary, here are some quick definitions:
 
@@ -16,46 +16,60 @@ As for the vocabulary, here are some quick definitions:
 
 We can see a few problems here:
 
+* **Files are exported/imported manually.** Where to find a file depends on who last edited this file. Maybe someone forgot to upload it on the shared storage, or gave it the wrong name, and so on. Coupled with versioning problems, this may add a great deal of complexity to the process.
+* **Versioning has to be managed manually by architects.** SCM systems are overkill for these files (which are mostly either binary or XML-based), and are mostly aimed at technical users.  
 * **Users have no centralized place for written communication about workflows.** Classical solutions for commenting (like adding ".doc" files along with the models) bring up new issues when using them collaboratively.
-* **Versioning has to be managed manually by architects.** SCM systems are overkill for these files (which are mostly either binary or XML-based), and are mostly aimed at technical users. 
-* **Files are exported/imported manually.** Coupled with versioning problems, this may add a great deal of complexity to the process. 
-* **Services information is provided manually by the technical architect.** This involves many painstaking copy/paste, and any typo can make the description completely unusable, involving potential runtime errors.
+* **Service connector settings are provided manually by the technical architect.** This involves many painstaking copy/paste, and any typo can make the description completely unusable, involving potential runtime errors.
 
 In other words, actors spend some time working on data just to organize it, with mixed results. This is simply a waste of time, since automated tools could do most of the job. 
 
-# First solution: light integration
-
-[[img/model/bpm/informationflow_easysoa_autorelease.png]]
-
-Here, the process is improved in several ways:
-
-* Versioning is made easier thanks to the Nuxeo platform. Whenever a file is ready for release, it is transfered to EasySOA (directly from the editor, or if not compatible manually using a web import form) and is stored along with older versions. 
-* EasySOA helps in documenting workflows. Files can be commented, organized. (See [[Final soa model design]] for more information)
-* Workflow editors can capitalize on EasySOA's services repository to fill services information automatically. Technical architects only have to choose which service in the current IS they want to use.
-
-Some non-trivial features could capitalize on these added information in EasySOA (Using workflow definitions, or data provided by editors when exporting). Here are some: 
-
-* **Automatic business process hierarchy extraction.** Links between processes and sub-processes could be modeled in EasySOA.
-* **Automatic service dependency extraction** Links between processes and services they use could be modeled as well.
-
-Still, another problem persists: import (and potentially export) are manual. This stems from the editors, which typically use local storage to access (read, write) their files.
-We could go a step beyond and use EasySOA as a storage provider.
-
-# Second solution: heavy integration
+## EasySOA as a solution
 
 [[img/model/bpm/informationflow_easysoa_import_export.png]]
 
 As we can see, EasySOA becomes the central hub of business process information.
 At all times, the information about the business/technical workflows is accessible (and up-to-date) in EasySOA, which then provides a full-featured online storage facility.
 
-There are some drawbacks to this solution, though.
+### Improvements
+* Automatic import and export come naturally, since the files are centralized in EasySOA.
+  * Whenever a file is saved, it is transfered to EasySOA directly from the editor and is stored along with older versions.
+  * Whenever someone needs to import a file, he knows where to find it: on EasySOA. A natural, efficient way of organizing documents shall be provided by the platform.
+* Versioning is made easier thanks to the Nuxeo platform. (See [[Folder versioning]] for more information)
+* EasySOA helps in documenting workflows. Files can be commented, organized. (See [[Final soa model design]] for more information)
+* Workflow editors can capitalize on EasySOA's services repository to fill service connectors settings automatically. Technical architects only have to choose which service among those documented in EasySOA they want to use.
 
+Additional, non-trivial features could capitalize on these added information in EasySOA (using workflow definitions, or data provided by editors when exporting). Here are some: 
+
+* **Automatic business process hierarchy extraction.** Links between processes and sub-processes could be modeled in EasySOA.
+* **Automatic service dependency extraction.** Links between processes and services they use could be modeled as well.
+
+### Risks/drawbacks
 * **Editors modification** In order to provide seamless integration with EasySOA, editors have to be modified. This means that:
   * Not every editors can be integrated, for multiple reasons (license, lack of plugin system, cost, ...).
   * Therefore, manual import/export features must be provided alongside heavily integrated features.
 * **Network dependency** Since EasySOA is probably not running on the same machine as the editor, you must be connected to the same network in order to save a workflow-related file. Thus:
   * This kind of architecture prevents offline editing of diagrams, since nobody wants to work on something they are not sure they are going to be able to save. 
   * Even if the online storage feature is kept compatible with offline storage, the resulting system would lose its consistency: it would not promote online storage, resulting in some files beeing stored locally, some others online...
-* **ROI** The added ease of use (no need to take care of local files) might not be enough to justify such works. A careful study on several editors has to be carried out before starting to work.
 
-Such a solution would make much more sense if implemented in a radical way, but in this case it would probably become somewhat impractical.
+## Features
+Here is a list of the added features on which we shall work:
+
+* [[Import and export of workflow files from/to EasySOA]]
+  * Architects should be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
+  * Constraints:
+      * shall be available when using "vanilla" (not EasySOA-branded) editors, at least in a "fallback", less user-friendly mode.
+      * (optional) should provide an offline mode, while keeping the data's consistency -- to avoid spreading data on several storages.
+      * (optional) should not require any change to the editors
+* [[Versioning of workflow files]]
+  * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
+  * A new version shall occur at least when a user chooses to "release" it, at best for every single upload of this file.
+* [[Meta-data, user comments on workflow files]]
+  * We should still work on which meta-data may be useful to users.
+* [[Service connector settings retrieval]]
+  * On modified editors, it shall be possible to retrieve service information based on the service name: endpoint URL, port name, operations, ...
+  * One shall be able to use the retrieved information to automatically fill service connectors settings.
+* [[Workflow information extraction to EasySOA Core model]]
+  * EasySOA shall automatically extract model information from the editors
+  * This informations includes:
+      * business process hierarchy
+      * service use by (technical) workflows

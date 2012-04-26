@@ -57,4 +57,4 @@ Nuxeo provides an Eclipse plugin that allows to launch server/deploy & hot reloa
 * When the project deployment fails on Nuxeo startup (e.g. Seam build path error), launch is not aborted, and cannot be stopped until the server is fully started. Also, when (re)loading the projects hangs (1), Nuxeo cannot be stopped or anything (only solution = Restart Eclipse).
 * *Minor thing:* It seems like the EasySOA branding contributions are not taken in account by the SDK version of Nuxeo. Exact same plugins + libs work fine on a normal Nuxeo CAP(+DM+SC), but not on the SDK. Apart from the branding, I didn't see yet any functional differences between the two though.
 
-(1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java", and a few other cases.
+(1) Happened when easysoa-registry-web had an OK build path but the Beans were still under "src/main/java". Other cases make stopping Nuxeo very slow (frozen until a timeout?), like if Nuxeo has been killed before (posix signals/remote debugging/etc.).
