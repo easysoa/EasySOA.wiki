@@ -7,6 +7,7 @@
   * **Minor**: I can create several components with the same name, which leads to some minor issues
   * **To reproduce**: The browser froze (infinite JS loop?) while clicking around some buttons (no clear report, sorry)
 * **Blocking**: The 'friends services' page don't work (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error3.png))
+* **Major**: Unclear error while deploying a test app  (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error4.png)). For example, see the "temp" app. by user "Marwane KalamAlami", generated from a WSDL.
 
 ## User experience
 
