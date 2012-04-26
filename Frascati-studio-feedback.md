@@ -12,6 +12,7 @@
 
 * **Medium**: Tried to create app with the ProxyWSDL template. It threw an unclear error message (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error1.png)) when I clicked Create application, because I didn't get I had to click the "load" button to choose a service before to create the app.
 * **Minor**: On account creation, errors should be displayed in red (it took me some time to figure out Studio didn't want to create my account because I used a dash in the name)
+* **Minor**: Each time a page loads, some raw text (black on white Times New Roman) is displayed for a short time (User name + My space/Logout links), which is not very aesthetic.
 
 ## Vocabulary
 
