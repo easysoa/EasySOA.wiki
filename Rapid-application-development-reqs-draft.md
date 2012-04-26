@@ -30,8 +30,7 @@ a.k.a. web RAD for developing additional, specific EasySOA Core modules with UI 
       * Document services
       * UI
       * Authentication
-      * Runtime management (?)
-      * Testing tooling (?)
+      * Development/deployment cycle (?)
     * FraSCAti
       * Light/monitoring proxies
       * FraSCAti Studio UI (?)
