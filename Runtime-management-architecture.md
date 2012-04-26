@@ -7,9 +7,9 @@
    * <a href="#wiki-nc">Core technologies to support</a>
 * <a href="#wiki-s">Current architecture</a>
    * <a href="#wiki-sa">Abstract model</a>
-   * <a href="#wiki-sc">Core technologies to support</a>
+   * <a href="#wiki-sc">Core supported technologies</a>
    * <a href="#wiki-si">Interfaces</a>
-   * <a href="#wiki-se">Example implementations</a>
+   * <a href="#wiki-se">Appendix: List of possible implementations</a>
 
 ## <a name="n" />Initial needs
 
@@ -165,7 +165,7 @@ EasySOA uses what is called **DeployableControllers** to handle the management o
 
 While DeployableControllers can be used programmatically, they are primarily used within EasySOA, combined with extension points to provide an easy way to define servers & providers that can be used through the EasySOA UI. For more information, see [[Runtime management]].
 
-### <a name="se" />List of possible implementations
+### <a name="se" />Appendix: List of possible implementations
 
 * **Deployable**
   * MavenArtifact
