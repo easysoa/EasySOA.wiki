@@ -1,4 +1,4 @@
-# FraSCAati Studio feedback
+# FraSCAti Studio feedback
 
 ## Bugs
 * **Minor**: When using the ProxyWSDL template to create an app, got a stacktrace when clicking 'load' when the URL is empty (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error2.png))
