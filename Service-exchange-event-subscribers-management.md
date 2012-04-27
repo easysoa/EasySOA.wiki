@@ -11,7 +11,6 @@ Example 1 : A = Online Shop and its order management, B = CRM and its ContactSer
 
 Example 2 : A = Task management ex. Google Calendar or Zimbra, B = Collaborative solution ex. Nuxeo
 
-Example 3 : A = T
 **US1** As business user of my company's application B but also EasySOA Light user,
 I want to be notified when application B's service BSService is called (by application A, or even others)
 in order to react when it is called and enrich B with additional behaviour (such as an EasySOA Light mashup)
@@ -77,7 +76,7 @@ primordial to know who subscribed from the subscription table.
 
 * Type - Subscription
 
-this association will we use by the system for check which kind of subscription was subscribed by the current user.
+This association will we use by the system for check which kind of subscription was subscribed by the current user.
 
 * Subscription – Web Service
 
