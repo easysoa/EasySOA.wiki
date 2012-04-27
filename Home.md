@@ -149,6 +149,7 @@
 
   * [[Packaging Talend services samples]]
   * [[Create mock for WSDL web services]]
+  * [[Service Exchange Event subscribers management]]
 
 ### Miscellaneous
 
