@@ -49,9 +49,11 @@ EasySOA requires a maximum of flexibility so we choose to separe informations li
  
 
 More explications about the schema:	
+
 ###The tables:
 
 * User's table
+
 It contains the information we need to store about the connected user of the EasySOA system (id, user name …) but something is crucial for keep this schema's coherence. It's the userID. We think first to generate our own userID for manage subscriptions but It was not a good idea because if the same user changes his user name or first name he will not be recognized by our subscription's system and the system will generate him a new ID and he will loose all the subscription he made before. For resolve this problem we will take the userID from the nuxeo session using the “PrincipalUser” class, so we will be sure to know who's really connected.
 
 * Web service's table
@@ -69,14 +71,18 @@ This table is the center table. One line of this table must have many informatio
 ###The associations
 
 * User - Subscription
+
 This association will be used whe the system will check the subscription of the connected user, so it's 
 primordial to know who subscribed from the subscription table.
 
 * Type - Subscription
+
 this association will we use by the system for check which kind of subscription was subscribed by the current user.
 
 * Subscription – Web Service
+
 This link is use by the system to retrieve which web service is concerned by the subscription. 
 
 * User - Web Service
+
 This link is used to retrieve who added each web service in the EasySOA system.
