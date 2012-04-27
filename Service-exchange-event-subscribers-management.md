@@ -44,7 +44,7 @@ See also Survey
 ## Architecture
 
 EasySOA requires a maximum of flexibility so we choose to separe informations like the next schema:
-
+![v](img/architecture/subscription.png)
  
 
 More explications about the schema:	
