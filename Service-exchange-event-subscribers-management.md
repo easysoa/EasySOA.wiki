@@ -34,8 +34,16 @@ Example 2: Another example, in a company two workmates working in the same produ
 
 ### Features
 As a EasySOA Light user,
-I want to subscribe to an existing service
-in order to do additional Light behaviour when it is called
+* I want to login in TODO from Nuxeo's Service Use Portal...
+* I want to register my EasySOA-known custom behaviour service on an existing service S1, so that it'll trigger its call
+* (optional) I want to register my EasySOA-known custom behaviour service on an existing reference (service S1 called by another one S2), so that it'll trigger its call
+* I want to unregister...
+* I want to list my registered subscriptions
+
+As a EasySOA Light user registering my subscription,
+* I want to choose the service (reference) on which to register it among a list / tree / browse it
+* and the type of subscription
+
 
 ## Technical Requirements
 See also Survey
