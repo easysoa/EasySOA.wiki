@@ -43,3 +43,40 @@ See also Survey
 
 
 ## Architecture
+
+EasySOA requires a maximum of flexibility so we choose to separe informations like the next schema:
+
+ 
+
+More explications about the schema:	
+###The tables:
+
+* User's table
+It contains the information we need to store about the connected user of the EasySOA system (id, user name …) but something is crucial for keep this schema's coherence. It's the userID. We think first to generate our own userID for manage subscriptions but It was not a good idea because if the same user changes his user name or first name he will not be recognized by our subscription's system and the system will generate him a new ID and he will loose all the subscription he made before. For resolve this problem we will take the userID from the nuxeo session using the “PrincipalUser” class, so we will be sure to know who's really connected.
+
+* Web service's table
+
+This table contains information about web services registered in EasySOA system. We can include: the date time(when the service was registered in the system), an ID, a userID(the id of the user who registered the service in the system), a description of the service and other informations susceptible to be useful.
+
+* Type's table
+
+This table is used for store the different type of subscription. It provide us the possibility to add other subscription type. We can imagine that at the beginning a user can subscribe to be informed when a web service is call more than 10 time a day by EasySOA. This case is represented in EasySOA by one type in this table. So we can use another case like every a user a report is send to a user... This table give us the possibility to add incrementally new functions to the EasySOA users.
+
+* The subscription's table: 
+
+This table is the center table. One line of this table must have many information about who's concerned b the subscription? Which kind of subscription does he need? When did he subscribe?... So this table is the principal link of all these tables.
+
+###The associations
+
+* User - Subscription
+This association will be used whe the system will check the subscription of the connected user, so it's 
+primordial to know who subscribed from the subscription table.
+
+* Type - Subscription
+this association will we use by the system for check which kind of subscription was subscribed by the current user.
+
+* Subscription – Web Service
+This link is use by the system to retrieve which web service is concerned by the subscription. 
+
+* User - Web Service
+This link is used to retrieve who added each web service in the EasySOA system.
