@@ -32,14 +32,28 @@ Example 1 : We can imagine that we have a web service which role is to receive a
 
 Example 2: Another example, in a company two workmates working in the same production process. the first one (Francois) and the second one (Nicolas).Francois need to access to some datas, works on it and after that, he need to discuss with Nicolas who worked with other datas. They should done their work  before the meeting. So a way to use EasySOA for resolving this dependency is : When Francois access to the data by a web service's call, an alert is send to Nicolas telling him to be ready because Francois will be ok shortly. This for inform each of them on the state the workmate for impoving productivity.  
 
+
+**US3** As a company manager i want to receive information about the datas access.
+Exemple 1: Daily, the manager want to receive a report of the data accessed by his employees. He wants many kinds of information. The first one is the data which is more useful for the employees, the second one is to know when someone access to secured informations. 
+Using the subscription's type, EasySOA will make difference between each task, generate the daily report of the useful informations and inform the manager when an information is accessed by anyone else. These two types will be registered in the type's table for being used by the system when necessay.
+
+business user of my company's application A ex. Nuxeo calling B ex. Zimbra but also EasySOA Light user,
+
 ### Features
 As a EasySOA Light user,
-I want to subscribe to an existing service
-in order to do additional Light behaviour when it is called
+* I want to login in TODO from Nuxeo's Service Use Portal...
+* I want to register my EasySOA-known custom behaviour service on an existing service S1, so that it'll trigger its call
+* (optional) I want to register my EasySOA-known custom behaviour service on an existing reference (service S1 called by another one S2), so that it'll trigger its call
+* I want to unregister...
+* I want to list my registered subscriptions
+
+As a EasySOA Light user registering my subscription,
+* I want to choose the service (reference) on which to register it among a list / tree / browse it
+* and the type of subscription
+
 
 ## Technical Requirements
 See also Survey
-
 
 ## Architecture
 
