@@ -15,7 +15,15 @@ I want to be notified when application B's service BSService is called (by appli
 in order to react when it is called and enrich B with additional behaviour (such as an EasySOA Light mashup)
 
 =>
-Example 1 : schedule a phone call for CRM users to check customer satisfaction about the order (identified by its number)
+Example 1 : Schedule a phone call for CRM users to check customer satisfaction about the order (identified by its number)
+
+Example 2 : Delete a document in Zimbra when it's done in Nuxeo. It will synchronize the data states between Zimbra and Nuxeo.
+
+Example 3 : Update tasks's state in google calendar when it's made in Zimbra'one.
+
+
+
+
 
 **US2** As business user of my company's application A ex. Nuxeo calling B ex. Zimbra but also EasySOA Light user,
 I want to be notified when application A calls application B's BService
