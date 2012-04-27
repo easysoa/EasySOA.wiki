@@ -33,9 +33,9 @@ Example 1 : We can imagine that we have a web service which role is to receive a
 Example 2: Another example, in a company two workmates working in the same production process. the first one (Francois) and the second one (Nicolas).Francois need to access to some datas, works on it and after that, he need to discuss with Nicolas who worked with other datas. They should done their work  before the meeting. So a way to use EasySOA for resolving this dependency is : When Francois access to the data by a web service's call, an alert is send to Nicolas telling him to be ready because Francois will be ok shortly. This for inform each of them on the state the workmate for impoving productivity.  
 
 
-**US3** As a company manager i want to receive information about the datas access.
-Exemple 1: Daily, the manager want to receive a report of the data accessed by his employees. He wants many kinds of information. The first one is the data which is more useful for the employees, the second one is to know when someone access to secured informations. 
-Using the subscription's type, EasySOA will make difference between each task, generate the daily report of the useful informations and inform the manager when an information is accessed by anyone else. These two types will be registered in the type's table for being used by the system when necessay.
+
+**US3** As a company manager i want to be informed by the EasySOA system when a user try to access to a data. I also want to import in EasySOA my own behavior. The EasySOA system will separe these two tasks in two types. the first type will be the library which represents all the behaviors deployed by default and the other type will be the behaviors added by the users.
+
 
 business user of my company's application A ex. Nuxeo calling B ex. Zimbra but also EasySOA Light user,
 
