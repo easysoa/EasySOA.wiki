@@ -1,5 +1,6 @@
 ## Monitoring architecture
 
+### Proxy architecture
 EasySOA Monitoring will happen in an extensible Proxy architecture :
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
@@ -83,7 +84,9 @@ Participant : NOT KNOWN IN THE EXCHANGE EVENT though could be inferred from matc
 
 QoSEvent Interface : key-value map or dedicated class (or both) ?
 
-Message API or Code invocation API or both ?
+Message API or Code invocation API, or both (for convenience but also "as close as possible") ?
+
+Monitoring architecture has to be flexible, so that it can be fed by QoSEvents from any service runtime. This is possible by developing a service runtime-specific Jasmine Collector (**TODO** Probe also ??) collecting QoSEvents from wherever the runtime stores them (**TODO** or even synchronously putting them in Jasmine's database). Then they are able to use Jasmine rules & EasySOA information to trigger higher-level SOA events.
 
 ### Talend compatibility
 see example http://jira.talendforge.org/browse/TESB-1682
