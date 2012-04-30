@@ -81,9 +81,9 @@ Service id in EasySOA : depends on the model, probably System(Path)(+Env(Name))+
 
 Participant : NOT KNOWN IN THE EXCHANGE EVENT though could be inferred from matching its info (Java thread Principal, proxy conf) with EasySOA's, ex. through an (LdapPrincipal)ExchangeParticipantInferrer / in a Jasmine rule.
 
-Interface : key-value map or dedicated class (or both) ?
+QoSEvent Interface : key-value map or dedicated class (or both) ?
 
-Message API vs Code invocation API :
+Message API or Code invocation API or both ?
 
 ### Talend compatibility
 see example http://jira.talendforge.org/browse/TESB-1682
