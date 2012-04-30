@@ -13,7 +13,7 @@ EasySOA Monitoring will happen in an extensible Proxy architecture :
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
 * The Proxy will handle all the calls and give them to the Handler Manager.
-* The Handler Manager will in turn call all Handler components using. **TODO** methods in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out) ; order ; interceptors ex. security, transactions.
+* The Handler Manager will in turn call all Handler components using. **TODO methods** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
 * Handlers work on the Message API and / or Code invocation API **TODO**
 * Extension : It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file. Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 
@@ -43,7 +43,7 @@ This one will allow to call other services that have registered ServiceExchangeE
 
 ### MonitoringHandler
 
-This handler's role is to provide web services calls' information (including for later computing SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It builds the basic MonitoringEvent interface and then delegates its handling to another MonitoringEventHandler.
+This handler's role is to provide web services calls' information (including for later computing SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It builds the basic MonitoringEvent interface (see below) and then delegates its handling to another MonitoringEventHandler.
 
 The default MonitoringEventHandler **TODO** embeds a Jasmine Collector that puts monitoring events in the Jasmine event database. Alternate implementations could for instance store them in memory or / and an intermediate database.
 
@@ -112,6 +112,7 @@ see example http://jira.talendforge.org/browse/TESB-1682
 
 ### Final model
 
-ExchangeEvent :
+ExchangeMonitoringEvent :
+
 
 * ...
