@@ -1,16 +1,13 @@
 ## Monitoring architecture
 
-The EasySOA Monitoring will happen in an extensible architecture :
+EasySOA Monitoring will happen in an extensible Proxy architecture :
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
-* 
+* Deployment : By default (EasySOA Light) the proxy is integrated and deployed as an HTTP proxy or tunnel on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where the proxy should be integrated and deployed within its actual service engine. **TODO** next we'll also try in FraSCAti's CXF (useful in SmartTravel use case, also in FraSCAti Studio, interesting in CXF on its own).
 * The Proxy will handle all the calls and give them to the Handler Manager.
-* The Handler Manager will call all Handler components using interface methods **TODO** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out).
-
-
-
-It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file. Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
+* The Handler Manager will in turn call all Handler components using interface methods **TODO** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out).
+* Extension : It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file. Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 
 ### RecordHandler
 
