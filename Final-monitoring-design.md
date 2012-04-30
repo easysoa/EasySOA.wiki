@@ -7,7 +7,7 @@ The EsaySOA Monitoring  will process like this:
 * The Proxy will handle all the calls and give them to the Handler Manager.
 * This one will call all these Handler components which implement the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
 
-The three handlers predefined are RecordHandler, EventHandler and MonitoringHandler.
+Predefined  handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 
 ### RecordHandler
 
@@ -17,6 +17,8 @@ The work of this handler is exclusively to record the calls for replaying. **TOD
 **TODO** rename accordingly in code
 
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference). NB. We may add other information if it appears necessary.
+
+The default implementation does it dumbly all in memory. An alternate one using Esper's capabilities will be provided in another, GPL'd project.
 
 ### EventHandler
 
@@ -71,7 +73,15 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 * message correlation across client and server : done at protocol level. HTTP (**priority**) : a dedicated header put by the consumer probe at emission, read by the provider probe at reception etc. SOAP (later) : could be the standard [WSA-Adressing's MessageId](http://www.w3.org/TR/ws-addr-soap/)
 * correlation between several messages of a same process : custom correlated id has to be put in protocol by service engine (just like message id), and forwarded (or not) according to process perimeter (delimited by process engine, ex. Talend flow => FLOW_ID, Bonita workflow...)
 
-### Questions about 
+### Other questions / to be validated
+
+Service id in EasySOA : depends on the model, probably System(Path)(+Env(Name))+ServiceNameOrURL
+
+Participant : NOT KNOWN IN THE EXCHANGE EVENT though could be inferred from matching its info (Java thread Principal, proxy conf) with EasySOA's, ex. through an (LdapPrincipal)ExchangeParticipantInferrer / in a Jasmine rule.
+
+Interface : key-value map or dedicated class (or both) ?
+
+###
 
 ### Talend compatibility
 see example http://jira.talendforge.org/browse/TESB-1682
