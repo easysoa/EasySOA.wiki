@@ -25,7 +25,7 @@ Here's how it processes service calls :
 
 About handlers :
 
-* **TODO methods**. filter or evented ? Ex. in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
+* **TODO methods**. filter (no postForwardRequest or preForwardResponse) or evented ? Ex. in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
 * About CXF & JAXWS handlers, FraSCAti intents : EasySOA Proxy Handlers differ from them in that they are more focused on proxying. But they could / should use them (as well as other engine-specific features), ex. for ordering proxy handlers vs security interceptors.
 
 ### RecordHandler
@@ -41,7 +41,7 @@ For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP 
 
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference) **TODO** asynchronously. We may add other information if it appears necessary.
 
-For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). However it could be embedded on HTTP server or client (consumer / service reference proxy) side.
+For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). However it could be embedded on HTTP server or client (consumer / service reference proxy) side. Can be called anytime, but more interesting after client response so there's more information (as for monitoring).
 
 The default implementation does it dumbly all in memory. An alternate one using Esper's capabilities will be provided in another, GPL'd project.
 
@@ -55,7 +55,7 @@ This handler's role is to provide web services calls' information (including for
 
 The default MonitoringEventHandler **TODO** embeds a Jasmine Collector that puts monitoring events in the Jasmine event database. Alternate implementations could for instance store them in memory or / and an intermediate database.
 
-If embedded in server, to have all info, it should be done "deep" enough : ex. within authentication interceptor to have Principal.
+If embedded in server, to have all info, it should be done "deep" enough (ex. within authentication interceptor to have Principal) but also "late" enough to be sure client response went OK (can be done by updating already created MonitoringEvent in the case of error).
 
 
 ## Monitoring event model
