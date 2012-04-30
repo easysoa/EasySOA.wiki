@@ -14,13 +14,17 @@ EasySOA Monitoring will happen in an extensible Proxy architecture :
 
 The default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side. **TODO** next we'll also try in FraSCAti's CXF (useful in SmartTravel use case, also in FraSCAti Studio, interesting in CXF on its own).
 
+Here's how it processes service calls :
+
 * The Proxy handles calls and give them to the Handler Manager.
 * The Handler Manager will in turn call all Handler components. 
 * Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.x
 * It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file.
 
 About handlers :
-* **TODO methods** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...**TODO methods** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
+
+* **TODO methods** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
+* **TODO** Handlers work using Message API or / and Code invocation API
 * About CXF & JAXWS handlers, FraSCAti intents : EasySOA Proxy Handlers differ from them in that they are more focused on proxying. But they could / should use them (as well as other engine-specific features), ex. for ordering proxy handlers vs security interceptors.
 
 ### RecordHandler
