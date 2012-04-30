@@ -7,6 +7,7 @@ EasySOA Monitoring will happen in an extensible Proxy architecture :
 
 * The Proxy will handle all the calls and give them to the Handler Manager.
 * The Handler Manager will in turn call all Handler components using. **TODO** methods in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out) ; order ; interceptors ex. security, transactions.
+* Handlers work on the Message API and / or Code invocation API **TODO**
 * Extension : It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file. Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 
 * Deployment : the default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side. **TODO** next we'll also try in FraSCAti's CXF (useful in SmartTravel use case, also in FraSCAti Studio, interesting in CXF on its own).
@@ -16,7 +17,7 @@ EasySOA Monitoring will happen in an extensible Proxy architecture :
 
 The work of this handler is exclusively to record the HTTP calls for replaying by HTTP miner.
 
-For now it is deployed as an intermediate HTTP proxy and works on inbound calls. However it could be embedded on HTTP server or even client side.
+For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). It could be embedded on HTTP server or client side ; then it should be called after (resp. server or client) HTTP response production.
 
 **TODO** see how we go from there to templatized replay, assertions and simulation.
 
@@ -25,13 +26,13 @@ For now it is deployed as an intermediate HTTP proxy and works on inbound calls.
 
 This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference) **TODO** asynchronously. We may add other information if it appears necessary.
 
-For now it is deployed as an intermediate HTTP proxy and works on inbound calls. However it could be embedded on HTTP server or even client (consumer / service reference proxy) side.
+For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). However it could be embedded on HTTP server or client (consumer / service reference proxy) side.
 
 The default implementation does it dumbly all in memory. An alternate one using Esper's capabilities will be provided in another, GPL'd project.
 
-### EventHandler
+### ServiceExchangeEventHandler
 
-This one will allow to call other services that have registered EventListeners.
+This one will allow to call other services that have registered ServiceExchangeEventListeners.
 
 ### MonitoringHandler
 
