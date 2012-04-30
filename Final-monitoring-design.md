@@ -49,8 +49,8 @@ For their own treatments they need some information which are divided in two cat
     * in MonitoringHandler memory. Limitations: as above, and can only do simple aggregations.
 
 ### Data that have to be computed by aggregating events:
-* SOALatency : It's an integer, which is computed by MonitoringHandler. It's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated.
-* ResponseTime : It's an integer, which is computed by MonitoringHandler. It's the difference between t4 and t1.
+* SOALatency : It's an integer, which is computed by MonitoringHandler. It's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated. **Only makes sense** if both proxies / probes are as close as possible to client & server.
+* ResponseTime : It's an integer, which is computed by MonitoringHandler. It's the difference between t4 and t1. ** Only accurate** if proxy / probe is as close as possible to what it measures for (server or client).
 
 ![zzzzz](img/architecture/temps.png)
 
