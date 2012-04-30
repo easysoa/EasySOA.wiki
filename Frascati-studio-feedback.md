@@ -1,5 +1,7 @@
 # FraSCAti Studio feedback
 
+## Tested features
+
 In my case (Jeremie) : Make a try with the online FraSCAti studio.
 - Account creation : No problem to report.
 - Application creation : Using the w3schools temperature converter example available at http://www.w3schools.com/webservices/tempconvert.asmx. No problem to report.
