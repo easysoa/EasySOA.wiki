@@ -33,13 +33,16 @@ This handler's role is to generate web services calls's informations(SOALatency,
 * monitored exchange (ex. HTTP : headers, content, or further extracted ex. from content XML / JSON)
 * proxy execution (ex. Java context information (security : Principal, transaction), OS process id, host name & ip)
 * proxy configuration (ex. filters on monitored exchanges, setup info ex. environment) : probe identity (what it probes)
-* Jasmine probe configuration or execution
+* Jasmine probe configuration or execution (could also be in the previous entry, since here the probe is the proxy)
 
 ### EasiFab / Jasmine needs
-For their own treatments they need some information which are divised in two categories. Some are available directly in monitored exchanges, and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available :
+For their own treatments they need some information which are divided in two categories.
 
-* either in MonitoringHandler memory or embedded database like Talend. Limitations: can't aggregate events across several MonitoringHandlers / proxies, can only do simple aggregations. In the case of asynchronous message, correlating request and response can be left to the proxy's service engine)
-* or in an external dedicated database like Jasmine's
+* Some are available directly in monitored exchanges,
+* and others have to be computed afterwards by aggregating several exchange monitoring events, which have to be still available either :
+    * in an external dedicated database like Jasmine's
+    * in an embedded database like Talend. Limitations: can't aggregate events across several MonitoringHandlers / proxies
+    * in MonitoringHandler memory. Limitations: as above, and can only do simple aggregations.
 
 ### Data that have to be computed by aggregating events:
 * SOALatency : It's an integer, which is computed by MonitoringHandler. It's the result of this calcul: t2-t1+t4-t3. Has to be computed in an external database, since those values come from several MonitoringHandlers. However (t4-t1) and (t3-t2) could be computed in memory by each MonitoringHandler, if request and response are correlated.
@@ -48,8 +51,10 @@ For their own treatments they need some information which are divised in two cat
 ![zzzzz](img/architecture/temps.png)
 
 ### Data that have to be stored and made available in memory:
+**TODO** from EasiFab requirements (xls & ppt) and Talend model (http://jira.talendforge.org/browse/TESB-1682)
+
 * MI_OPERATION_NAME	 (Talend)
-type: varchar	 Descrition: Service operation name of event creator
+type: varchar	 Description: Service operation name of event creator
 * SourceTimeStamp (Jasmine)
 type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of JASMINe's Collector.
 
