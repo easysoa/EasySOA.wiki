@@ -1,13 +1,16 @@
 ## Monitoring architecture
 
-The EsaySOA Monitoring  will process like this:
+The EasySOA Monitoring will happen in an extensible architecture :
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
+* 
 * The Proxy will handle all the calls and give them to the Handler Manager.
-* This one will call all these Handler components which implement the same java interface named HandlerManager. It will be possible for the user to add his own component by adding it from java code or adding the component in the appropriate composite file.
+* The Handler Manager will call all Handler components using interface methods **TODO** in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out).
 
-Predefined  handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
+
+
+It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file. Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 
 ### RecordHandler
 
