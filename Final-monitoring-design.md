@@ -1,5 +1,12 @@
 ## Monitoring architecture
 
+### Goals
+by order of priority :
+
+* EasySOA Light use cases : discovery, record & more, service call event subscribers
+* EasiFab SOA monitoring feedback loop on Bull's Jasmine
+* Wider deployment integration & targets (CXF, Talend...)
+
 ### Proxy architecture
 EasySOA Monitoring will happen in an extensible Proxy architecture :
 
@@ -90,9 +97,9 @@ type: Date(YY/MM/DD hhmmss) Description: These are the data in the input file of
 
 ### Other questions / to be validated
 
-Service id in EasySOA : depends on the model, probably System(Path)(+Env(Name))+ServiceNameOrURL
+Service id in EasySOA : depends on the new model, probably System(Path)(+Env(Name))+ServiceNameOrURL
 
-Participant : NOT KNOWN IN THE EXCHANGE EVENT though could be inferred from matching its info (Java thread Principal, proxy conf) with EasySOA's, ex. through an (LdapPrincipal)ExchangeParticipantInferrer / in a Jasmine rule.
+Participant : NOT KNOWN IN THE EXCHANGE EVENT though could be inferred from matching its info (authenticated Java thread Principal, proxy conf) with EasySOA's, ex. through an (LdapPrincipal)ExchangeParticipantInferrer / in a Jasmine rule.
 
 QoSEvent Interface : key-value map or dedicated class (or both) ?
 
