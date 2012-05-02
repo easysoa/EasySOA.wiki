@@ -54,12 +54,14 @@ Additional, non-trivial features could capitalize on these added information in 
 ## User stories
 * Bob defines the design context (TODO define)
 * Bob defines the business process
-* Bob adds a web service application
+* Bob adds a web service application (modeling a provided service known in easysoa)
   * a wizard appears, containing all available services (in the given context)
   * Bob filters the web services (by name, by subsystem, ...)
   * Bob selects the service he wants to add
 
 * Bob saves his model to EasySOA
+
+alternate story : Bob creates wsapps modeling only references known (or to be created) in easysoa
 
 ## Suggestion of implementation
 export :
