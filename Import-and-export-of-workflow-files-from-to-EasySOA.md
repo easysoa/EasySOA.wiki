@@ -20,7 +20,14 @@ This page is about technical solutions to provide seamless import/export of work
 <td>?</td>
 <td>++</td>
 </tr>
+<tr>
 <th><a href="#issue1solution2">Solution #2</a></th>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+</tr>
+<tr>
+<th><a href="#issue1solution3">Solution #3</a></th>
 <td>-</td>
 <td>?</td>
 <td>--</td>
@@ -31,6 +38,8 @@ This page is about technical solutions to provide seamless import/export of work
 ### Idea
 Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to import or export the files at relevant places.
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
+
+Note (mdutoo): better for integrating ECM into applications
 
 ### Details
 Since mounting filesystems on one another is typically an operating system job, the client-side solution will depend on the user's OS.
@@ -95,7 +104,14 @@ Nuxeo view mounted on user's FS:
                 ├── service1
                 └── service2
 
-## <a name="issue1solution2" /> Solution #2: dedicated library
+## <a name="issue1solution2" /> Solution #1: CMIS
+### Idea
+Use CMIS technology to allow the editor to access Nuxeo.
+
+**TODO**: refine this idea.
+Note (mdutoo): better for integrating ECM into applications
+
+## <a name="issue1solution3" /> Solution #2: dedicated library
 Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export). The plugins integrate the library in editors (with some UI modifications) and thus enable users to use remote files.
 For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
