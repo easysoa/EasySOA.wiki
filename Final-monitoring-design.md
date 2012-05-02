@@ -7,7 +7,7 @@ by order of priority :
 * EasiFab SOA monitoring feedback loop on Bull's Jasmine
 * Wider deployment integration & targets (CXF, Talend...)
 
-### Proxy architecture
+### Generic proxy architecture
 EasySOA Monitoring will happen in an extensible Proxy architecture. Here's how it processes service calls :
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
@@ -15,17 +15,23 @@ EasySOA Monitoring will happen in an extensible Proxy architecture. Here's how i
 * The Proxy is tied to the service engine. It forwards calls and gives them to the Handler Manager.
 * The Handler Manager will in turn call all Handler components.
 * To do their specific job, Handlers ask the Proxy for service exchange information. For now Handlers work using Message API. **TODO** later they could also use Code invocation API (FraSCAti Intents).
-* the Proxy provides - if necessary extracts from protocol & caches - service exchange information accordingly
+* the Proxy provides - if necessary extracts from protocol & caches - service exchange information accordingly (Message API...)
 * Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 * It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file.
 
+### About proxy implementation
 The default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel (required for HTTPS) on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side.
 
-Therefore next we'll also try to put it in **TODO** in FraSCAti's CXF. Not only is it useful in SmartTravel use case and also in FraSCAti Studio, but it is interesting in CXF on its own and will help us refine the monitoring architecture when being inside the actual monitoring runtime.
+Therefore next we'll also try to put it in **TODO** in FraSCAti's CXF. Not only is it useful in SmartTravel use case and also in FraSCAti Studio and Talend ESB, but it is interesting in CXF on its own and will help us refine the monitoring architecture when being inside the runtime of the actual SOA.
 
-About handlers :
+This proxy mindset gives us an overview over the whole business of HTTP handling by engines. Overall, all proxies can be seen as an aggregation of atomic proxies / filter. In inbound HTTP-to-Java proxies, first come HTTP-level filters (ex. on Message API), then Java-level filters (ex. Code Invocation such as FraSCAti Intents). In advanced HTTP service engines such as CXF, the HTTP filter implementation can be an evented one (CXF Interceptors, similar to JAXWS handlers) which allows more detailed handling of service standards and implementations to which all handlers collaborate.
 
-* **TODO methods**. filter (no postForwardRequest or preForwardResponse) or evented ? Ex. in : preForward(in), postForward(in), out : preResponse((in,)out) and postResponse((in,) out). **TODO order** interceptors ex. security, transactions : done specifically in service runtimes that support ordering ex. CXF. **TODO error handling** depends on HTTP or SOAP error, but can impact method call...
+### About handlers implementation
+
+* **TODO methods**. filter (no postForwardRequest or preForwardResponse) or evented ? Ex. in : preForwardRequest(in), postForwardRequest(in), out : preResponse((in,)out) and postResponse((in,) out). In a proxy mindset, postForwardRequest and preResponse provide the same kind of information as preForward and postResponse and so are not really useful. Therefore a filter, in the spirit of Servlet / WSGI / Intents, would be enough ; and the evented alternative would be specific to service engines natively supporting it.
+* **TODO** shared context information : in our default HTTP proxy, the Message API. Other needs, WSGi dictionary / CXF context like ?
+* **TODO order** interceptors ex. security, transactions : some can be done at HTTP (SSL security) or Code (transactions) level, otherwise and mainly done specifically in service runtimes that support ordering ex. CXF.
+* **TODO error handling** depends on HTTP or SOAP error, but can impact method call... The main need is to let handlers update their reaction on the exchange. This requires detecting the error at the right level and telling them.
 * About CXF & JAXWS handlers, FraSCAti intents : EasySOA Proxy Handlers differ from them in that they are more focused on proxying. But they could / should use them (as well as other engine-specific features), ex. for ordering proxy handlers vs security interceptors.
 
 ### RecordHandler
