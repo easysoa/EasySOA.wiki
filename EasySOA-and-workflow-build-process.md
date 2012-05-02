@@ -1,4 +1,11 @@
-## Analysis
+## Summary
+* <a href="#analysis">Analysis</a>
+* <a href="#solution">EasySOA as a solution</a>
+* <a href="#userstories">User stories</a>
+* <a href="#features">Features</a>
+* <a href="#jwt">Impact on JWT</a>
+
+## <a name="analysis" /> Analysis
 Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main functionality is about documenting.
 The notation is loosely based on UML. Here is the meaning of each construct in this particular notation:
 
@@ -23,7 +30,7 @@ We can see a few problems here:
 
 In other words, actors spend some time working on data just to organize it, with mixed results. This is simply a waste of time, since automated tools could do most of the job. 
 
-## EasySOA as a solution
+## <a name="solution" /> EasySOA as a solution
 
 [[img/model/bpm/informationflow_easysoa_import_export.png]]
 
@@ -51,7 +58,7 @@ Additional, non-trivial features could capitalize on these added information in 
   * This kind of architecture prevents offline editing of diagrams, since nobody wants to work on something they are not sure they are going to be able to save. 
   * Even if the online storage feature is kept compatible with offline storage, the resulting system would lose its consistency: it would not promote online storage, resulting in some files beeing stored locally, some others online...
 
-## User stories
+## <a name="userstories" /> User stories
 ### Actors
 * Bob, business architect
 * Ted, technical architect
@@ -83,7 +90,7 @@ Additional, non-trivial features could capitalize on these added information in 
 3. Optionally, we could provide facilities to add new services to EasySOA directly from JWT.
 4. The exact information about the services stored in JWT are still to be defined. We can store only their name and an ID that EasySOA could understand, or we can also store more technical information, as WSDL URLs, ...
 
-## Features
+## <a name="features" /> Features
 Here is a list of the added features on which we shall work:
 
 * [[Import and export of workflow files from/to EasySOA]]
@@ -106,7 +113,7 @@ Here is a list of the added features on which we shall work:
       * business process hierarchy
       * service use by (technical) workflows
 
-## Impact on JWT
+## <a name="jwt" /> Impact on JWT
 We'll add an integration layer on top of JWT that allows:
 * to browse services in EasySOA's repository directly from within JWT
 * to use EasySOA as a storage provider for "*.workflow" files (import _and_ export)
