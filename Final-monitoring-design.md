@@ -12,12 +12,17 @@ EasySOA Monitoring will happen in an extensible Proxy architecture. Here's how i
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
+Proxy :
+
 * The Proxy is tied to the service engine. It forwards calls and gives them to the Handler Manager.
 * The Handler Manager will in turn call all Handler components.
-* To do their specific job, Handlers ask the Proxy for service exchange information. For now Handlers work using Message API. **TODO** later they could also use Code invocation API (FraSCAti Intents).
-* the Proxy provides - if necessary extracts from protocol & caches - service exchange information accordingly (Message API...)
-* Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
+* Handlers do their specific job using service exchange information provided by the proxy (if necessary extracted from protocol & cached). For now Handlers work using Message API. **TODO** later they could also use Code invocation API (FraSCAti Intents).
+
+Handlers :
+
 * It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file.
+* Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
+* a Handler implementation can have an inner interface (SPI) allowing **TODO** alternative impls & deeper integration in advanced service engines.
 
 ### About proxy implementation
 The default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel (required for HTTPS) on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side.
@@ -29,14 +34,14 @@ This proxy mindset gives us an overview over the whole business of HTTP handling
 ### About handlers implementation
 
 * **TODO methods**. filter (no postForwardRequest or preForwardResponse) or evented ? Ex. in : preForwardRequest(in), postForwardRequest(in), out : preResponse((in,)out) and postResponse((in,) out). In a proxy mindset, postForwardRequest and preResponse provide the same kind of information as preForward and postResponse and so are not really useful. Therefore a filter, in the spirit of Servlet / WSGI / Intents, would be enough ; and the evented alternative would be specific to service engines natively supporting it.
-* **TODO** shared context information : in our default HTTP proxy, the Message API. Other needs, WSGi dictionary / CXF context like ?
+* **TODO** shared context information (such as WSGi dictionary / CXF context) : allows to move information across the different proxy layers, ex. "deep" extract Principal or transaction id and use them "late" (HTTP output). In our default HTTP proxy, the Message API and its parsed innards (XML or JSON).
 * **TODO order** interceptors ex. security, transactions : some can be done at HTTP (SSL security) or Code (transactions) level, otherwise and mainly done specifically in service runtimes that support ordering ex. CXF.
-* **TODO error handling** depends on HTTP or SOAP error, but can impact method call... The main need is to let handlers update their reaction on the exchange. This requires detecting the error at the right level and telling them.
+* **TODO error handling** depends on HTTP or SOAP error, but can impact method call... The main need is to let "deep" handlers update their reaction on the exchange on a late (HTTP output) error. No problem to detect errors them even at the end (HTTP output), since even SOAP Faults have HTTP 500 status, but handlers would need a handleFault() method **TODO**.
 * About CXF & JAXWS handlers, FraSCAti intents : EasySOA Proxy Handlers differ from them in that they are more focused on proxying. But they could / should use them (as well as other engine-specific features), ex. for ordering proxy handlers vs security interceptors.
 
 ### RecordHandler
 
-The work of this handler is exclusively to record the HTTP calls for replaying by HTTP miner.
+The work of this handler is exclusively to record the HTTP calls for replaying by HTTP miner. Its inner interface (SPI) is recordExchange(Message in, Message out).
 
 For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). It could be embedded on HTTP server or client side ; then it should be called after (resp. server or client) HTTP response production.
 
@@ -45,7 +50,7 @@ For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP 
 ### DiscoveryHandler
 **TODO** rename accordingly in code
 
-This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference) **TODO** asynchronously. We may add other information if it appears necessary.
+This one does service discovery by monitoring : it counts service call events and registers services in EasySOA Core along with their callers (service reference) **TODO** asynchronously. We may add other information if it appears necessary. Its inner interface (SPI) is registerService(EasySOA service information).
 
 For now it is deployed on the intermediate HTTP proxy and works on inbound HTTP calls (Message API). However it could be embedded on HTTP server or client (consumer / service reference proxy) side. Can be called anytime, but more interesting after client response so there's more information (as for monitoring).
 
@@ -57,7 +62,7 @@ This one will allow to call other services that have registered ServiceExchangeE
 
 ### MonitoringHandler
 
-This handler's role is to provide web services calls' information (including for later computing SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It builds the basic MonitoringEvent interface (see below) and then delegates its handling to another MonitoringEventHandler.
+This handler's role is to provide web services calls' information (including for later computing SOALatency, responseTime...) for EasiFab's SOA monitoring feedback loop. It builds the basic MonitoringEvent interface (see below) and then delegates its handling to another MonitoringEventHandler.  Its inner interface (SPI) is monitorExchange(BasicMonitoringEvent).
 
 The default MonitoringEventHandler **TODO** embeds a Jasmine Collector that puts monitoring events in the Jasmine event database. Alternate implementations could for instance store them in memory or / and an intermediate database.
 
