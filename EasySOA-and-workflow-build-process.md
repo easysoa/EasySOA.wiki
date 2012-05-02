@@ -51,6 +51,26 @@ Additional, non-trivial features could capitalize on these added information in 
   * This kind of architecture prevents offline editing of diagrams, since nobody wants to work on something they are not sure they are going to be able to save. 
   * Even if the online storage feature is kept compatible with offline storage, the resulting system would lose its consistency: it would not promote online storage, resulting in some files beeing stored locally, some others online...
 
+## User stories
+* Bob defines the design context (TODO define)
+* Bob defines the business process
+* Bob adds a web service application
+  * a wizard appears, containing all available services (in the given context)
+  * Bob filters the web services (by name, by subsystem, ...)
+  * Bob selects the service he wants to add
+
+* Bob saves his model to EasySOA
+
+## Suggestion of implementation
+export :
+* EasySOA / Nuxeo REST APIs : custom, "heavy"
+* webdav or cmis (better for integrating ECM into applications)
+
+context / sync :
+* in a first step, select in browser in RCP & get called with selection info as for Talend Studio in #108 https://github.com/easysoa/EasySOA/issues/108
+
+
+
 ## Features
 Here is a list of the added features on which we shall work:
 
