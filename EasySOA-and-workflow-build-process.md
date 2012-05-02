@@ -105,3 +105,10 @@ Here is a list of the added features on which we shall work:
   * This informations includes:
       * business process hierarchy
       * service use by (technical) workflows
+
+## Impact on JWT
+We'll add an integration layer on top of JWT that allows:
+* to browse services in EasySOA's repository directly from within JWT
+* to use EasySOA as a storage provider for "*.workflow" files (import _and_ export)
+
+Incidentally, we'll need to add some metadata to Activities in order to properly organize them inside EasySOA.
