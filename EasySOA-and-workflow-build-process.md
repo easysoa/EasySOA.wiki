@@ -52,26 +52,36 @@ Additional, non-trivial features could capitalize on these added information in 
   * Even if the online storage feature is kept compatible with offline storage, the resulting system would lose its consistency: it would not promote online storage, resulting in some files beeing stored locally, some others online...
 
 ## User stories
-* Bob defines the design context (TODO define)
-* Bob defines the business process
-* Bob adds a web service application (modeling a provided service known in easysoa)
-  * a wizard appears, containing all available services (in the given context)
-  * Bob filters the web services (by name, by subsystem, ...)
-  * Bob selects the service he wants to add
+### Actors
+* Bob, business architect
+* Ted, technical architect
 
-* Bob saves his model to EasySOA
+### User story #1
+* Bob creates a new BP diagram in his favorite editor [1]
+* Before drawing anything, he defines, in the process properties, the "context information" [2]
+* Bob draws diagrams. He saves periodically the file to EasySOA, where clients can review the models later if they wish.
+* When clients are content with the model, Bob saves the last version and closes his editor.
+* Bob informs Ted that he can start working.
 
-alternate story : Bob creates wsapps modeling only references known (or to be created) in easysoa
+* Ted imports the diagram from EasySOA in his favorite editor [1]. Thus he creates a new, "technical" workflow diagram in EasySOA (**TODO**: is it mandatory? (e.g. in JWT))
+* While working, Ted periodically saves his diagram to EasySOA.
+* Optionally, Ted completes the "context" [2] with technical information
+* Ted reviews the business architecture
+* Optionally, Ted refactors the diagram to reflect the technical architecture. He can split the process into several subprocesses, each one related to a subsystem.
+* Ted adds web service applications (each one modeling a provided service already known in EasySOA [3]). Each time he adds an application:
+  * a wizard appears, listing all available services (in the process context)
+  * Ted filters the web services (by name, by including system, ...)
+  * Ted selects the service he wants to add
+  * A new application appears on the diagram, showing at least some cosmetic information (service name) [4]
+* When he's done, Ted saves one last time
+* Ted exports his model from JWT to an executable format, e.g. Bonita's ".bar" files.
+* Ted closes his editor.
 
-## Suggestion of implementation
-export :
-* EasySOA / Nuxeo REST APIs : custom, "heavy"
-* webdav or cmis (better for integrating ECM into applications)
-
-context / sync :
-* in a first step, select in browser in RCP & get called with selection info as for Talend Studio in #108 https://github.com/easysoa/EasySOA/issues/108
-
-
+### Notes
+1. In our case, we'll start with a simple use case where all users rely on Eclipse JWT
+2. Context information are all information relative to the process, e.g. the system it's related to. The exact information is still to do.
+3. Optionally, we could provide facilities to add new services to EasySOA directly from JWT.
+4. The exact information about the services stored in JWT are still to be defined. We can store only their name and an ID that EasySOA could understand, or we can also store more technical information, as WSDL URLs, ...
 
 ## Features
 Here is a list of the added features on which we shall work:
