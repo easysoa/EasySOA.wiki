@@ -8,11 +8,7 @@ by order of priority :
 * Wider deployment integration & targets (CXF, Talend...)
 
 ### Proxy architecture
-EasySOA Monitoring will happen in an extensible Proxy architecture.
-
-The default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side. **TODO** next we'll also try in FraSCAti's CXF (useful in SmartTravel use case, also in FraSCAti Studio, interesting in CXF on its own).
-
-Here's how it processes service calls :
+EasySOA Monitoring will happen in an extensible Proxy architecture. Here's how it processes service calls :
 
 ![zzzzz](img/architecture/monitoringachitecture.png)
 
@@ -22,6 +18,10 @@ Here's how it processes service calls :
 * the Proxy provides - if necessary extracts from protocol & caches - service exchange information accordingly
 * Predefined handlers are RecordHandler, DiscoveryHandler, EventHandler and MonitoringHandler.
 * It will be possible for the user to add his own handlers by adding it from java code or adding the component in the appropriate composite file.
+
+The default (EasySOA Light) proxy is an intermediate HTTP proxy or tunnel (required for HTTPS) on FraSCAti's Jetty HTTP server. This makes it easy for testing but less interesting in production use, where handlers should be integrated and deployed within a proxy specific to its actual service engine on client & server side.
+
+Therefore next we'll also try to put it in **TODO** in FraSCAti's CXF. Not only is it useful in SmartTravel use case and also in FraSCAti Studio, but it is interesting in CXF on its own and will help us refine the monitoring architecture when being inside the actual monitoring runtime.
 
 About handlers :
 
