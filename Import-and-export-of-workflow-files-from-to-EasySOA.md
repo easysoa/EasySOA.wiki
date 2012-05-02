@@ -104,14 +104,14 @@ Nuxeo view mounted on user's FS:
                 ├── service1
                 └── service2
 
-## <a name="issue1solution2" /> Solution #1: CMIS
+## <a name="issue1solution2" /> Solution #2: CMIS
 ### Idea
 Use CMIS technology to allow the editor to access Nuxeo.
 
 **TODO**: refine this idea.
 Note (mdutoo): better for integrating ECM into applications
 
-## <a name="issue1solution3" /> Solution #2: dedicated library
+## <a name="issue1solution3" /> Solution #3: dedicated library
 Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export). The plugins integrate the library in editors (with some UI modifications) and thus enable users to use remote files.
 For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
