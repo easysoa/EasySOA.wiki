@@ -39,8 +39,6 @@ This page is about technical solutions to provide seamless import/export of work
 Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to import or export the files at relevant places.
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
-Note (mdutoo): better for integrating ECM into applications
-
 ### Details
 Since mounting filesystems on one another is typically an operating system job, the client-side solution will depend on the user's OS.
 
@@ -110,6 +108,9 @@ Use CMIS technology to allow the editor to access Nuxeo.
 
 **TODO**: refine this idea.
 Note (mdutoo): better for integrating ECM into applications
+See also:
+* [EFS](http://wiki.eclipse.org/EFS)
+* [EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/)
 
 ## <a name="issue1solution3" /> Solution #3: dedicated library
 Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export), which itself uses for example REST APIs. The plugins integrate the library in editors (with some UI modifications) and thus enable users to use remote files.
