@@ -117,5 +117,6 @@ Here is a list of the added features on which we shall work:
 We'll add an integration layer on top of JWT that allows:
 * to browse services in EasySOA's repository directly from within JWT
 * to use EasySOA as a storage provider for "*.workflow" files (import _and_ export)
-
-Incidentally, we'll need to add some metadata to Activities in order to properly organize them inside EasySOA.
+* to define a "context" for each Activity
+  * references to objects in EasySOA, e.g. the modeled system
+  * the supporting platform, e.g. scarbo/bonita runtime, a Liferay-based customer portal, or simply human processes
