@@ -113,7 +113,7 @@ See also:
 * [EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/)
 
 ## <a name="issue1solution3" /> Solution #3: dedicated library
-Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export), which itself uses for example REST APIs. The plugins integrate the library in editors (with some UI modifications) and thus enable users to use remote files.
+Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export), which itself uses for example REST APIs. The plugins integrates the library in editors (with some UI modifications) and thus enable users to use remote files.
 For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
 ## Miscelaneous
