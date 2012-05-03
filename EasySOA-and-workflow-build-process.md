@@ -64,54 +64,52 @@ Additional, non-trivial features could capitalize on these added information in 
 * Ted, technical architect
 
 ### User story #1
-* Bob creates a new BP diagram in his favorite editor [1]
-* Before drawing anything, he defines, in the process properties, the "context information" [2]
+* Bob creates a new BP diagram in his favorite editor <a href="userstorynote1">[1]</a>
+* Before drawing anything, he defines, in the process properties, the "context information" <a href="userstorynote2">[2]</a>
 * Bob draws diagrams. He saves periodically the file to EasySOA, where clients can review the models later if they wish.
 * When clients are content with the model, Bob saves the last version and closes his editor.
 * Bob informs Ted that he can start working.
 
-* Ted imports the diagram from EasySOA in his favorite editor [1]. Thus he creates a new, "technical" workflow diagram in EasySOA (**TODO**: is it mandatory? (e.g. in JWT))
+* Ted imports the diagram from EasySOA in his favorite editor <a href="userstorynote1">[1]</a>. Thus he creates a new, "technical" workflow diagram in EasySOA (**TODO**: is it mandatory? (e.g. in JWT))
 * While working, Ted periodically saves his diagram to EasySOA.
-* Optionally, Ted completes the "context" [2] with technical information
+* Optionally, Ted completes the "context" <a href="userstorynote2">[2]</a> with technical information
 * Ted reviews the business architecture
 * Optionally, Ted refactors the diagram to reflect the technical architecture. He can split the process into several subprocesses, each one related to a subsystem.
-* Ted adds web service applications (each one modeling a provided service already known in EasySOA [3]). Each time he adds an application:
+* Ted adds web service applications (each one modeling a provided service already known in EasySOA <a href="userstorynote3">[3]</a>). Each time he adds an application:
   * a wizard appears, listing all available services (in the process context)
   * Ted filters the web services (by name, by including system, ...)
   * Ted selects the service he wants to add
-  * A new application appears on the diagram, showing at least some cosmetic information (service name) [4]
+  * A new application appears on the diagram, showing at least some cosmetic information (service name) <a href="userstorynote4">[4]</a>
 * When he's done, Ted saves one last time
 * Ted exports his model from JWT to an executable format, e.g. Bonita's ".bar" files.
 * Ted closes his editor.
 
 ### Notes
-1. In our case, we'll start with a simple use case where all users rely on Eclipse JWT
-2. Context information are all information relative to the process, e.g. the system it's related to. The exact information is still to do.
-3. Optionally, we could provide facilities to add new services to EasySOA directly from JWT.
-4. The exact information about the services stored in JWT are still to be defined. We can store only their name and an ID that EasySOA could understand, or we can also store more technical information, as WSDL URLs, ...
+1. <a name="userstorynote1"/>In our case, we'll start with a simple use case where all users rely on Eclipse JWT
+2. <a name="userstorynote2"/>Context information are all information relative to the process, e.g. the system it's related to. The exact information is still to do.
+3. <a name="userstorynote3"/>Optionally, we could provide facilities to add new services to EasySOA directly from JWT.
+4. <a name="userstorynote4"/>The exact information about the services stored in JWT are still to be defined. We can store only their name and an ID that EasySOA could understand, or we can also store more technical information, as WSDL URLs, ...
 
 ## <a name="features" /> Features
 Here is a list of the added features on which we shall work:
 
 * [[Import and export of workflow files from/to EasySOA]]
-  * Architects should be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
+  * Architects shall be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
+  * When files are transfered to EasySOA, their content shall be reflected to [EasySOA Core model](Final soa model design). In particular, the folowing information shall be taken into account:
+      * workflow context information (see <a href="userstory">user story</a> #1 above)
+      * business process hierarchy (which processes are called from a given process)
+      * service use by (technical) workflows
   * Constraints:
-      * shall be available when using "vanilla" (not EasySOA-branded) editors, at least in a "fallback", less user-friendly mode.
-      * (optional) should provide an offline mode, while keeping the data's consistency -- to avoid spreading data on several storages.
-      * (optional) should not require any change to the editors
-* [[Versioning of workflow files]]
-  * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
-  * A new version shall occur at least when a user chooses to "release" it, at best for every single upload of this file.
+      * The feature shall be available when using "vanilla" (not EasySOA-branded) editors
+          * at least the solution should provide a "fallback", less user-friendly mode to vanilla editors
+          * at best the solution should not require any change to the editors and thus be fully available to any editor
+      * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
+      * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 * [[Meta-data, user comments on workflow files]]
   * We should still work on which meta-data may be useful to users.
 * [[Service connector settings retrieval]]
   * On modified editors, it shall be possible to retrieve service information based on the service name: endpoint URL, port name, operations, ...
   * One shall be able to use the retrieved information to automatically fill service connectors settings.
-* [[Workflow information extraction to EasySOA Core model]]
-  * EasySOA shall automatically extract model information from the editors
-  * This informations includes:
-      * business process hierarchy
-      * service use by (technical) workflows
 
 ## <a name="jwt" /> Impact on JWT
 We'll add an integration layer on top of JWT that allows:
