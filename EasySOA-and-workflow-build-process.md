@@ -101,8 +101,8 @@ Here is a list of the added features on which we shall work:
       * service use by (technical) workflows
   * Constraints:
       * The feature shall be available when using "vanilla" (not EasySOA-branded) editors
-          * at least the solution should provide a "fallback", less user-friendly mode to vanilla editors
-          * at best the solution should not require any change to the editors and thus be fully available to any editor
+          * at least the solution should provide a "fallback" mode to slightly modified editors, lacking some features but still providing file transfer.
+          * at best the solution should provide partial or full functionality to any editor without requiring any change
       * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
       * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 * [[Meta-data, user comments on workflow files]]

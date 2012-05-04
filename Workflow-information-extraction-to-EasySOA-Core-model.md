@@ -22,6 +22,6 @@ Plugins are added to editors, which add an "export" feature in this editor allow
 
 ### Risks/Drawbacks
 #### Genericity
-Other, non-Eclipse-based editors are a different story. They can be Java-based but not OSGi-based, or even written in Python, C++, and so on. The point here is that such an approach is inherently not generic, from the architectural point of view.
+Non-Eclipse-based editors can be Java-based but not OSGi-based, or even written in Python, C++, and so on. The point here is that such an approach is inherently not generic, from the architectural point of view.
 
 If we only target Eclipse-based editors, though, we may split the code into a reusable, generic part (mostly point 2 above) and a more editor-specific part (mostly point 1). This would offer a good compromise between genericity (limited to the Eclipse world) and maintenance workload.
