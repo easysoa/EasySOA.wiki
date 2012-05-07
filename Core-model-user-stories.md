@@ -46,7 +46,19 @@
 * The <u>deployment</u> phase is over, the environment is version-ed.
 
 
-## *DONE* AXXX - SOA audit
+## (DONE) AXXX - SOA audit
 * As a subcontracted SOA analyst / architect, I want to mine the information system of the entreprise that pays me to discover services (their artifacts, how they are designed & work), so that I can get a full picture of its SOA
+
 * I want to export it, so that I can provide in a single go the whole picture I made of the SOA to the company that pays me
-   * => discovery then export TODO wiki
+
+=> discovery then export TODO wiki
+
+## AXXX - sanity check of consumed soa
+* As an SOA architect or operator, I want to detect changes in / compare how my own unchanged SOA is tied with and behaves with an external, unknown SOA to be sanitized
+
+* I want to be notified when a service definition (WSDL) changes on an external provider's endpoint, so I can ask its provider about it (in nuxeo or not) or patch my code (possibly in a proxy)
+* As a test maintainer, I want to be notified when a functional test involving a given external endpoint fails...
+   * => after auto sanity check, notify (send a link to the report saved in nuxeo to) of errors (to be found in the report) interested people (owners of endpoint or tests...), jenkins-like
+
+* I want to schedule an auto sanity check, so level of SOA sanity will be maintained over time
+   * => UI to control web discovery recording done by dedicated filter
