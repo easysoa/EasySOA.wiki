@@ -228,15 +228,15 @@ We do not want bi-directional synchronization: non-conflicting changes in the EC
 
 In order to build a generic implementation, we need to reduce coupling between the editor's model and the ECM's model. This can be achieved by introducing a well-defined, switchable "transformation layer" between the editor and the actual synchronization layer (which uses CMIS). The transformation layer would map the editor's model to an instance of the [CMIS model](http://docs.oasis-open.org/cmis/CMIS/v1.0/cd04/cmis-spec-v1.0.html#_Toc243712488) which would then be processed by a generic CMIS synchronization layer:
 
-  Editor model ---[ECM-specific transformation]---> client-side, ECM-specific instance of the CMIS model ---[synchronization (CMIS calls)]---> server-side, ECM-specific model
+    Editor model ---[ECM-specific transformation]---> client-side, ECM-specific instance of the CMIS model ---[synchronization (CMIS calls)]---> server-side, ECM-specific model
 
-We can see here that there's probably still some behavior in the export layer, which is specific to the server model. For example, we need to detect objects resolve conflicts automatically. This could be modeled by a set of rules to be provided by the ECM-specific part:
+We can see here that there's probably still some behavior in the export layer, which is specific to the server model. For example, different implementations may need different ways to resolve conflicts automatically. This could be modeled by a set of rules to be provided by the ECM-specific part:
 
-  Editor model ---[ECM-specific transformation]---> client-side instance of the CMIS model --\
-                                                                                             |
-                                                                                             +--[synchronization (CMIS calls)]---> server-side, ECM-specific model
-                                                                                             |
-                                                        ECM-specific synchronisation rules --/
+    Editor model ---[ECM-specific transformation]---> client-side instance of the CMIS model --\
+                                                                                               |
+                                                                                               +--[synchronization (CMIS calls)]---> server-side, ECM-specific model
+                                                                                               |
+                                                          ECM-specific synchronisation rules --/
 
 The next subsections detail the important aspects of the generic synchronization, and details the types of rules to be handled.
 
