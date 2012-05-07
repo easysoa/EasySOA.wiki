@@ -156,7 +156,6 @@ It probably wouldn't be trivial, as the diagram would have to be "split" into se
 
 The "transformation" logic would have to be handled directly in the editor using the CMIS API, since CMIS allows to create/retrieve/update/delete objects and relationships, but not to call "business-specific", server-side methods.
 
-
 #### Example
 **TODO**
 
@@ -213,16 +212,74 @@ I (Y. Rodière) could not find a matching page in the [current documentation](ht
 * a page about [Android sync](http://doc.nuxeo.com/display/NXDOC/Nuxeo+Android+Connector), which mentions "offline usage"
 * a [page with an "offline client" section](http://doc.nuxeo.com/display/NXDOC53/Deployment+options), which, sadly, is empty
 
-### Generic extraction
-The idea is to make the process of extracting information from the editor to an ECM generic, i.e. independent from the ECM model. One way to do this would be to introduce a well-defined, switchable "transformation layer" between the editor and the CMIS library calls.
+### Generic extraction (or "generic unidirectional synchronization")
+We want not only to save workflow files to an ECM, but also to be able to alter the ECM's model to reflect the current workflow configuration. We'll call this process "information extraction".
 
-        Editor model ---[ECM-specific transformation]---> client-side instance of the CMIS model ---[CMIS calls]---> server-side ECM model
+In this section, we discuss how to make the process of extracting information from the editor to an ECM generic, i.e. flexible enough to be able to be adapted to any ECM model.
 
-The goal for the CMIS calls would then be to make the server-side model an exact copy of the client-side model, i.e.:
-* not only to add new information
-* but also to remove obsolete information, such as removed subprocesses or service calls.
+Our goal is to update the ECM-side model to reflect the current state of the editor-specific workflow model, e.g.:
 
-In order to fulfill the second requirement, we would need a way to identify objects to be removed, which by definition are not there anymore. This need stems from the fact we propagate a _partial_ model to the ECM; the content repository may contain other objects which are not linked to automatic extraction. Several approaches can be considered:
-* **ECM-side memory**: Mark objects and relationships that are created in the ECM by automatic extraction with a property linking them to the diagram (hash or so). This way, object/relationships that are not present in the local model anymore the next time we perform extraction will be detected and deleted. This creates constraints on the ECM model.
-* **Invariant rules**: allow the transformation to also output update rules to the CMIS calls layer. For instance, it could specify that the model instance defines **completely** the relationship "easysoa:UseService"; thus, all server-side occurrences of this relationship related to objects in the model instance that are not themselves in the model instance should be deleted.
+* add new information to the ECM
+* but also update existing pieces of information in the ECM (from previous extractions)
+* and remove obsolete pieces of information in the ECM (from previous extractions), such as removed subprocesses or service calls.
+* while keeping user-added pieces of informations (comments added directly on the ECM, ...)
+
+We do not want bi-directional synchronization: non-conflicting changes in the ECM must be preserved (see last bullet point above), but do not have to be propagated to the workflow file.
+
+In order to build a generic implementation, we need to reduce coupling between the editor's model and the ECM's model. This can be achieved by introducing a well-defined, switchable "transformation layer" between the editor and the actual synchronization layer (which uses CMIS). The transformation layer would map the editor's model to an instance of the [CMIS model](http://docs.oasis-open.org/cmis/CMIS/v1.0/cd04/cmis-spec-v1.0.html#_Toc243712488) which would then be processed by a generic CMIS synchronization layer:
+
+  Editor model ---[ECM-specific transformation]---> client-side, ECM-specific instance of the CMIS model ---[synchronization (CMIS calls)]---> server-side, ECM-specific model
+
+We can see here that there's probably still some behavior in the export layer, which is specific to the server model. For example, we need to detect objects resolve conflicts automatically. This could be modeled by a set of rules to be provided by the ECM-specific part:
+
+  Editor model ---[ECM-specific transformation]---> client-side instance of the CMIS model --\
+                                                                                             |
+                                                                                             +--[synchronization (CMIS calls)]---> server-side, ECM-specific model
+                                                                                             |
+                                                        ECM-specific synchronisation rules --/
+
+The next subsections detail the important aspects of the generic synchronization, and details the types of rules to be handled.
+
+#### Object matching
+In order to do proper "updates", as opposed to simply adding new objects in the ECM, we need a way to identify the server objects that "are the same" as local objects. These objects may be renamed, and potentially a lot of properties can change between two saves.
+
+Solutions:
+* Use pre-existing editor-specific IDs in the ECM. Requires changes in the ECM model.
+* Use CMIS IDs already available in the ECM and store them in the workflow file. Requires changes in the editor model.
+
+#### Model consistency
+We need a way to keep the server model consistent, i.e. we should not only add & update information, but also remove obsolete information.
+
+In order to do this, we need a clear definition of what's only automatically-generated data (which should be automatically removed if necessary) and what might be user-generated data (which should be left alone unless instructed otherwise).
+
+Solutions:
+* Per-type rules: this type of relationship (or document, or property) is automatically generated, that one is not. May be incompatible with some models where some relationships are both modified by users and automatic processes.
+* Per-object rules: this object matches the rules (a property has the correct value), so it's been generated. May require ECM model modification to add dedicated properties (e.g. "isGenerated").
+
+In practice, a combination of both might be ideal. We could then specify "general rules" per type and "exceptions" per object.
+
+#### Conflict resolution
+The behavior to adopt when automatically generated data (from the editor model) conflicts with potentially user-defined data might change from a user to another, and from an entity (document, relationship, property, ...) to another.
+
+We can imagine at least three potential behaviors:
+
+* resolve in favor of the editor (overwrite)
+* resolve in favor of the ECM (don't change)
+* ask the user to choose
+
+### Eclipse editors (JWT) save process
+When a save is requested for a given part, org.eclipse.ui.ISaveablePart.doSave(IProgressMonitor monitor) is called.
+For WEEditor, the method then calls org.eclipse.emf.ecore.resource.Resource.save(Map<?, ?> options) on both the diagram and the model resource. Here is an extract of this method's Javadoc:
+
+  An implementation typically uses the URI converter of the containing
+  resource set to create an output stream, and then delegates to
+  save(OutputStream, Map).
+
+The URIConverter interface seems to be implemented by org.eclipse.emf.ecore.resource.impl.ExtensibleURIConverterImpl only, and this class delegates most of its job to org.eclipse.emf.ecore.resource.URIHandler. URIHandlers are mainly responsible for creating input and output streams as well as deleting the content pointed by a URI. Default URIHandlers are the following:
+
+* ArchiveURIHandlerImpl (archive:/ , for zipped files?)
+* EFSURIHandlerImpl (Eclipse File System)
+* FileURIHandlerImpl (file:/)
+* PlatformResourceURIHandlerImpl (platform:/)
+
 
