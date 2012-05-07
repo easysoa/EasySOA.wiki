@@ -1,8 +1,8 @@
 This page is about technical solutions to provide seamless import/export of workflow files from/to EasySOA. The goals, extracted from [[EasySOA and workflow build process]], are the following:
 
-* Architects shall be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
-* When files are transfered to EasySOA, their content shall be reflected to [EasySOA Core model](Final soa model design). In particular, the folowing information shall be taken into account:
-  * workflow context information (see <a href="userstory">user story</a> #1 above)
+* **File saving/loading**: Architects shall be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
+* **Model synchronization**: When files are transfered to EasySOA, their content shall be reflected to [EasySOA Core model](Final soa model design). In particular, the folowing information shall be taken into account:
+  * workflow context information
   * business process hierarchy (which processes are called from a given process)
   * service use by (technical) workflows
 * Constraints:
@@ -11,39 +11,10 @@ This page is about technical solutions to provide seamless import/export of work
       * at best the solution should provide partial or full functionality to any editor without requiring any change
   * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
   * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
-<!--
-## Summary
-<table>
-<tr>
-<th></th>
-<th>Consistency</th>
-<th>Offline mode</th>
-<th>No changes to editor</th>
-</tr>
-<tr>
-<th><a href="#solution1">Solution #1</a></th>
-<td>+</td>
-<td>?</td>
-<td>++</td>
-</tr>
-<tr>
-<th><a href="#solution2">Solution #2</a></th>
-<td>?</td>
-<td>?</td>
-<td>?</td>
-</tr>
-<tr>
-<th><a href="#solution3">Solution #3</a></th>
-<td>-</td>
-<td>?</td>
-<td>--</td>
-</tr>
-</table>
--->
 
 ## <a name="solution1" /> Solution #1: WebDAV mountpoint
 ### Idea
-Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to import or export the files at relevant places.
+Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to save/load files at relevant places.
 
 To improve user-friendliness, we could add wizards in editors to create the files in the right folder (based on the mountpoint, project name, workflow name, and so on).
 
@@ -60,7 +31,7 @@ Since mounting filesystems on one another is typically an operating system job, 
 
 Working this way would probably induce some limitations; for example, we may need to create "Workflow" items in Nuxeo before being able to create workflow diagrams at the right place.
 
-#### Extraction to EasySOA Core model
+#### Synchronization to EasySOA Core model
 **TODO**
 
 * can we use webdav to change file "properties"?
@@ -68,56 +39,14 @@ Working this way would probably induce some limitations; for example, we may nee
   * WebDAV spec: [[http://www.webdav.org/specs/#dav]]
 * Otherwise, there's still workflow definition parsing...
 
-#### Example
-Nuxeo view (might be completely different):
-
-    .
-    └── projects
-        ├── proj1
-        │   ├── service1
-        │   ├── service2
-        │   ├── workflow1
-        │   │   ├── doc1
-        │   │   └── doc2
-        │   └── workflow2
-        │       ├── doc1
-        │       └── doc2
-        └── proj2
-            ├── service1
-            └── service2
-
-User's FS:
-
-    .
-    ├── my_docs
-    ├── programs
-    └── work
-
-Nuxeo view mounted on user's FS:
-
-    .
-    ├── my_docs
-    ├── programs
-    └── work
-        └── projects
-            ├── proj1
-            │   ├── service1
-            │   ├── service2
-            │   ├── workflow1
-            │   │   ├── doc1
-            │   │   └── doc2
-            │   └── workflow2
-            │       ├── doc1
-            │       └── doc2
-            └── proj2
-                ├── service1
-                └── service2
-
 ### Constraints
 #### Compatibility with vanilla editors
-Import & export are fully compatible with any desktop editor.
+Saving & loading are fully compatible with any desktop editor.
 
-**TODO** Extraction to EasySOA Core model
+**TODO** Synchronization to EasySOA Core model
+
+#### Compatibility with other ECMs
+**TODO**
 
 #### Versioning
 Versioning would be handled by Nuxeo, and should work out-of-the-box.
@@ -128,12 +57,12 @@ On Windows, the [Briefcase](http://support.microsoft.com/kb/307885/en-us) ("Port
 On Linux and Mac OS, we still need to find a solution. **TODO**
 
 ### JWT point of view
-**TODO** Extraction to EasySOA Core model
+**TODO** Synchronization to EasySOA Core model
 
 ## <a name="solution2" /> Solution #2: CMIS
 ### Idea
 Use CMIS technology to allow the editor to access Nuxeo.
-Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (import and export), which itself uses CMIS technology. The plugins integrate the library in editors (with some UI modifications) and thus enables users to use remote files.
+Insert a plugin in each editor, which uses a library performing file transfer with Nuxeo (saving and loading but also property/relationship changes), which itself uses CMIS technology. The plugins integrate the library in editors (with some UI modifications) and thus enables users to use remote files.
 
 For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
@@ -143,7 +72,6 @@ Note (mdutoo): better for integrating ECM into applications
 See also:
 * [EFS](http://wiki.eclipse.org/EFS)
 * [EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/)
-* [CMIS overview by Nuxeo](http://www.slideshare.net/nuxeo/cmis-overview)
 * [CMIS in Nuxeo](http://doc.nuxeo.com/display/NXDOC/CMIS+for+Nuxeo)
 * [CMIS Workbench](http://chemistry.apache.org/java/developing/tools/dev-tools-workbench.html) (a CMIS client, useful for tests)
 * [a CMIS tutorial](http://ecmarchitect.com/archives/2009/11/23/1094)
@@ -151,17 +79,24 @@ See also:
 #### Data transfer
 CMIS allows transfering files using either a REST API or a SOAP API.
 
-#### Extraction to EasySOA Core model
+#### Synchronization to EasySOA Core model
 It probably wouldn't be trivial, as the diagram would have to be "split" into several documents in EasySOA, each of them having relationships. These relationships would have to be managed, especially when updating.
 
-The "transformation" logic would have to be handled directly in the editor using the CMIS API, since CMIS allows to create/retrieve/update/delete objects and relationships, but not to call "business-specific", server-side methods.
-
-#### Example
-**TODO**
+The whole "model synchronization" logic would have to be handled directly in the editor using the CMIS API, since CMIS allows to create/retrieve/update/delete objects and relationships, but not to call "business-specific", server-side methods.
 
 ### Constraints
 #### Compatibility with vanilla editors
 By packaging the generic (editor-independent) parts of this feature as a library, we could probably get other Eclipse-based editors to work in a "fallback" mode with minimal, non-intrusive changes. It is highly unlikely, though, that we'll be able to integrate editors without any changes, or to integrate non-Java editors without major workloads.
+
+#### Compatibility with other ECMs
+According to a [CMIS overview by Nuxeo](http://www.slideshare.net/nuxeo/cmis-overview), CMIS is implemented by, at least:
+
+* Nuxeo
+* IBM Filenet
+* EMC Documentum
+* Microsoft Sharepoint
+* Open Text
+* Alfresco
 
 #### Versioning
 Versioning would be handled by Nuxeo, and should work out-of-the-box.
@@ -172,11 +107,11 @@ However, it seems CMIS does not support tree versioning. See [this CMIS tutorial
 **TODO**
 
 ### JWT point of view
-* Apache Chemistry doesn't seem included in Orbit (see [orbit CVS](http://dev.eclipse.org/viewcvs/viewvc.cgi/org.eclipse.orbit/?root=Tools_Project))
+Apache Chemistry's OpenCMIS doesn't seem included in Orbit (see [orbit CVS](http://dev.eclipse.org/viewcvs/viewvc.cgi/org.eclipse.orbit/?root=Tools_Project))
 
 ## <a name="solution3" /> Solution #3: dedicated library
 ### Idea
-Same as <a href="solution2">solution 2</a>, but the plugin would use Nuxeo-specific protocols instead of using the CMIS standard.
+Same as <a href="#solution2">solution 2</a>, but the plugin would use Nuxeo-specific protocols instead of using the CMIS standard.
 
 This would, in particular, allow using [Nuxeo's Content Automation](http://doc.nuxeo.com/display/NXDOC/Content+Automation) in order to move the EasySOA-related business logic to the server side.
 
@@ -184,15 +119,15 @@ This would, in particular, allow using [Nuxeo's Content Automation](http://doc.n
 #### Data transfer
 **TODO**
 
-#### Extraction to EasySOA Core model
-**TODO**
-
-#### Example
+#### Synchronization to EasySOA Core model
 **TODO**
 
 ### Constraints
 #### Compatibility with vanilla editors
-None.
+See same section in <a href="#solution2">solution 2</a>.
+
+#### Compatibility with other ECMs
+Non-existent.
 
 #### Versioning
 Versioning would be handled by Nuxeo, and should work out-of-the-box.
@@ -212,31 +147,31 @@ I (Y. Rodière) could not find a matching page in the [current documentation](ht
 * a page about [Android sync](http://doc.nuxeo.com/display/NXDOC/Nuxeo+Android+Connector), which mentions "offline usage"
 * a [page with an "offline client" section](http://doc.nuxeo.com/display/NXDOC53/Deployment+options), which, sadly, is empty
 
-### Generic extraction (or "generic unidirectional synchronization")
-We want not only to save workflow files to an ECM, but also to be able to alter the ECM's model to reflect the current workflow configuration. We'll call this process "information extraction".
+### Generic, unidirectional model synchronization
+We want not only to save workflow files to an ECM, but also to be able to alter the ECM's model to reflect the current workflow configuration. We'll call this process "model synchronization".
 
-In this section, we discuss how to make the process of extracting information from the editor to an ECM generic, i.e. flexible enough to be able to be adapted to any ECM model.
+In this section, we discuss how to make the process of synchronizing information from the editor to an ECM generic, i.e. flexible enough to be able to be adapted to any server-side model (we'll call it an "implementation").
 
 Our goal is to update the ECM-side model to reflect the current state of the editor-specific workflow model, e.g.:
 
 * add new information to the ECM
-* but also update existing pieces of information in the ECM (from previous extractions)
-* and remove obsolete pieces of information in the ECM (from previous extractions), such as removed subprocesses or service calls.
+* but also update existing pieces of information in the ECM (from previous syncs)
+* and remove obsolete pieces of information in the ECM (from previous syncs), such as removed subprocesses or service calls.
 * while keeping user-added pieces of informations (comments added directly on the ECM, ...)
 
 We do not want bi-directional synchronization: non-conflicting changes in the ECM must be preserved (see last bullet point above), but do not have to be propagated to the workflow file.
 
 In order to build a generic implementation, we need to reduce coupling between the editor's model and the ECM's model. This can be achieved by introducing a well-defined, switchable "transformation layer" between the editor and the actual synchronization layer (which uses CMIS). The transformation layer would map the editor's model to an instance of the [CMIS model](http://docs.oasis-open.org/cmis/CMIS/v1.0/cd04/cmis-spec-v1.0.html#_Toc243712488) which would then be processed by a generic CMIS synchronization layer:
 
-    Editor model ---[ECM-specific transformation]---> client-side, ECM-specific instance of the CMIS model ---[synchronization (CMIS calls)]---> server-side, ECM-specific model
+    Editor model ---[implementation-specific transformation]---> client-side, implementation-specific instance of the CMIS model ---[synchronization (CMIS calls)]---> server-side, implementation-specific model
 
-We can see here that there's probably still some behavior in the export layer, which is specific to the server model. For example, different implementations may need different ways to resolve conflicts automatically. This could be modeled by a set of rules to be provided by the ECM-specific part:
+We can imagine that there's probably still some implementation-specific behavior in the synchronization layer. For example, different implementations may need different ways to resolve conflicts automatically. This could be modeled by a set of rules to be provided by the implementation-specific part:
 
-    Editor model ---[ECM-specific transformation]---> client-side instance of the CMIS model --\
-                                                                                               |
-                                                                                               +--[synchronization (CMIS calls)]---> server-side, ECM-specific model
-                                                                                               |
-                                                          ECM-specific synchronisation rules --/
+    Editor model ---[implementation-specific transformation]---> client-side, implementation-specific instance of the CMIS model --\
+                                                                                                                                   |
+                                                                                                                                   +--[synchronization (CMIS calls)]---> server-side, implementation-specific model
+                                                                                                                                   |
+                                                                                   implementation-specific synchronisation rules --/
 
 The next subsections detail the important aspects of the generic synchronization, and details the types of rules to be handled.
 
@@ -244,7 +179,7 @@ The next subsections detail the important aspects of the generic synchronization
 In order to do proper "updates", as opposed to simply adding new objects in the ECM, we need a way to identify the server objects that "are the same" as local objects. These objects may be renamed, and potentially a lot of properties can change between two saves.
 
 Solutions:
-* Use pre-existing editor-specific IDs in the ECM. Requires changes in the ECM model.
+* Use pre-existing editor-specific IDs in the ECM. Requires changes in the implementation model.
 * Use CMIS IDs already available in the ECM and store them in the workflow file. Requires changes in the editor model.
 
 #### Model consistency
@@ -254,7 +189,7 @@ In order to do this, we need a clear definition of what's only automatically-gen
 
 Solutions:
 * Per-type rules: this type of relationship (or document, or property) is automatically generated, that one is not. May be incompatible with some models where some relationships are both modified by users and automatic processes.
-* Per-object rules: this object matches the rules (a property has the correct value), so it's been generated. May require ECM model modification to add dedicated properties (e.g. "isGenerated").
+* Per-object rules: this object matches the rules (a property has the correct value), so it's been generated. May require implementation model modification to add dedicated properties (e.g. "isGenerated").
 
 In practice, a combination of both might be ideal. We could then specify "general rules" per type and "exceptions" per object.
 
@@ -269,7 +204,7 @@ We can imagine at least three potential behaviors:
 
 ### Eclipse editors (JWT) save process
 When a save is requested for a given part, org.eclipse.ui.ISaveablePart.doSave(IProgressMonitor monitor) is called.
-For WEEditor, the method then calls org.eclipse.emf.ecore.resource.Resource.save(Map<?, ?> options) on both the diagram and the model resource. Here is an extract of this method's Javadoc:
+For WEEditor, the method then calls org.eclipse.emf.ecore.resource.Resource.save(Map<?, ?> options) on both the diagram and the model resource. Here is an excerpt of this method's Javadoc:
 
   An implementation typically uses the URI converter of the containing
   resource set to create an output stream, and then delegates to

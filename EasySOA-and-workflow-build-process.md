@@ -47,8 +47,8 @@ At all times, the information about the business/technical workflows is accessib
 
 Additional, non-trivial features could capitalize on these added information in EasySOA (using workflow definitions, or data provided by editors when exporting). Here are some: 
 
-* **Automatic business process hierarchy extraction.** Links between processes and sub-processes could be modeled in EasySOA.
-* **Automatic service dependency extraction.** Links between processes and services they use could be modeled as well.
+* **Automatic business process hierarchy synchronization.** Links between processes and sub-processes could be modeled in EasySOA.
+* **Automatic service dependency synchronization.** Links between processes and services they use could be modeled as well.
 
 ### Risks/drawbacks
 * **Editors modification** In order to provide seamless integration with EasySOA, editors have to be modified. This means that:
@@ -94,8 +94,8 @@ Additional, non-trivial features could capitalize on these added information in 
 Here is a list of the added features on which we shall work:
 
 * [[Import and export of workflow files from/to EasySOA]]
-  * Architects shall be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
-  * When files are transfered to EasySOA, their content shall be reflected to [EasySOA Core model](Final soa model design). In particular, the folowing information shall be taken into account:
+  * **File saving/loading**:Architects shall be able to work on workflow files (business, technical and executable files) stored on EasySOA as easily as if they were stored locally.
+  * **Model synchronization**:When files are transfered to EasySOA, their content shall be reflected to [EasySOA Core model](Final soa model design). In particular, the folowing information shall be taken into account:
       * workflow context information (see <a href="userstory">user story</a> #1 above)
       * business process hierarchy (which processes are called from a given process)
       * service use by (technical) workflows
