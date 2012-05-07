@@ -203,20 +203,10 @@ We can imagine at least three potential behaviors:
 * ask the user to choose
 
 ### Eclipse editors
-#### Implementation alternatives
-The actual implementation of import/export in an Eclipse editor may take different forms, from the user point of view.
-
-* Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could b handled at different levels:
-  * at editor level. A specific editor which would then provide directly the model to the sync facility
-  * at filesystem level, using Eclipse File System. See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
-* Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
-* Synchronized resources. The ECM would act as a Git or SVN repository. This involves [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) in the plugin.
-
-See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
-
 #### Eclipse editors (JWT) save process
 When a save is requested for a given part, org.eclipse.ui.ISaveablePart.doSave(IProgressMonitor monitor) is called.
-For WEEditor, the method then calls org.eclipse.emf.ecore.resource.Resource.save(Map<?, ?> options) on both the diagram and the model resource. Here is an excerpt of this method's Javadoc:
+
+In WEEditor, the method then calls org.eclipse.emf.ecore.resource.Resource.save(Map<?, ?> options) on both the diagram and the model resource. Here is an excerpt of this method's Javadoc:
 
   An implementation typically uses the URI converter of the containing
   resource set to create an output stream, and then delegates to
@@ -228,4 +218,32 @@ The URIConverter interface seems to be implemented by org.eclipse.emf.ecore.reso
 * EFSURIHandlerImpl (Eclipse File System)
 * FileURIHandlerImpl (file:/)
 * PlatformResourceURIHandlerImpl (platform:/)
+
+#### Eclipse editors (JWT) load process
+When an org.eclipse.ui.part.MultiPageEditorPart is created, the org.eclipse.ui.part.MultiPageEditorPart.createPages method is called.
+
+In WEEditor, this method calls org.eclipse.jwt.we.editors.WEEditor.createModel, which:
+
+* uses the editor input (obtained via getEditorInput()) to determine the files' URIs
+* then uses org.eclipse.jwt.converter.Converter to convert the model file to the newest version. CAUTION, this involves code assuming the file is on the local filesystem.
+* and finally calls org.eclipse.emf.ecore.resource.ResourceSet.getResource to load the files (first the model, then the diagram). As in org.eclipse.emf.ecore.resource.Resource.save, this uses an URIConverter to get the input stream.
+
+#### Implementation alternatives
+The actual implementation of import/export in an Eclipse editor may take different forms, from the user point of view.
+
+* Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could b handled at different levels:
+  * at editor level. A specific editor which would then provide directly the model to the sync facility
+  * at filesystem level, using Eclipse File System. See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
+* Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
+* Synchronized resources. The ECM would act as a Git or SVN repository. This involves [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) in the plugin.
+
+See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
+
+##### Editor-level implementation
+We could use org.eclipse.emf.ecore.resource.ResourceSet.setURIConverter to add our own URIHandler dealing with CMIS (file saving/loading).
+
+In order to synchronize the remote model, we would need to either:
+
+* subclass one or several of the org.eclipse.emf.ecore.resource.Resource implementations, and change the default org.eclipse.emf.ecore.resource.Resource.Factory.Registry of the relevant org.eclipse.emf.ecore.resource.ResourceSet in order to create the subclasses in place of the base class. The subclass would handle the "save" method in a special way, not only saving the file but also connecting to the ECM to update the model.
+* or handle the synchronization in WEEditor.save, after saving the files.
 
