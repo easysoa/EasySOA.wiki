@@ -44,3 +44,11 @@
   * EasySOA checks that the **Service** is indeed made available at this **Endpoint**.
   * EasySOA also checks for the 3 SmartTravel **Service**'s dependencies: as they're considered "External", it will only check their presence by testing their URL *(XXX stored where?)*
 * The <u>deployment</u> phase is over, the environment is version-ed.
+
+
+## DONE axxx - SOA audit
+As a subcontracted SOA analyst / architect, I want to mine the information system of the entreprise that pays me to discover services (their artifacts, how they are designed & work), so that I can get a full picture of its SOA
+
+I want to export it, so that I can provide in a single go the whole picture I made of the SOA to the company that pays me
+
+* => discovery then export TODO wiki
