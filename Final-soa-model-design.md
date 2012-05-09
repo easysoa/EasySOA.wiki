@@ -20,14 +20,14 @@
 <tr>
 <th>Core model design</th>
 <td><b>User stories</b><br />
-[[User story : Application design, development & deployment]]
-[[User story : Service development and testing]]
-[[User story : SOA Audit]]
-[[User story : SOA Monitoring]]
-[[User story : SOA Sanity check]]
+[[User story : Application design, development & deployment]]<br />
+[[User story : Service development and testing]]<br />
+[[User story : SOA Audit]]<br />
+[[User story : SOA Monitoring]]<br />
+[[User story : SOA Sanity check]]<br />
 [[User story : Service connectors]]
 <br /><br />
-<b>Full model<r />
+<b>Full model</b><br />
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
 [[Full model design choices]]<br />
 [[Core model types & properties]] <i>(outdated)</i>
