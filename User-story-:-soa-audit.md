@@ -47,6 +47,11 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * WHEN I start the discovery by browsing tool **(XXX3)**
   * AND I browse to the WS list page,
   * THEN all web services are recognized and stored in EasySOA.
+4. GIVEN that I have used a discovery tool
+  * AND enough time has passed for me to rerun the discovery,
+  * WHEN I want to audit my SOA again,
+  * THEN I can reuse the configurations I previously entered
+  * OR I can plan an scheduled discovery (?).
  
 *Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
 
@@ -83,11 +88,11 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 * Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
 * Discovery tools UIs
-  * SCM exploration (configuration)
   * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
   * By data import (import form)
+  * By SCM exploration (configuration form)
   * *But also...*
-  * By Maven repository exploration (configuration)
+  * By Maven repository exploration (configuration page)
   * By runtime analysis (form to provide the right tool depending on the service stacks -> classpath analysis, services introspection, etc.)
 
 ### Registry
@@ -101,7 +106,16 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 ## <a name="4"></a>Model requirements
 
-TODO
+We need to be able to store:
+
+* Web services (URLs, WSDLs, files) and know their Environment
+* Discovery presets (SCM URL, Maven repository, DBB bookmarks)
+
+We might need, too, to store: **(XXX1)**
+
+* SCA composites, and link them to the related Web services
+* Deployables (sources location)
+* 
 
 ## <a name="5"></a>Model interactions
 
