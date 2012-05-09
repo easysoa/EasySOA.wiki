@@ -8,7 +8,7 @@
   * <a href="#wiki-3">UI requirements</a>
   * <a href="#wiki-4">Model requirements</a>
 * <a href="#wiki-5">Model interactions</a>
-* <a href="#wiki-6">Missing information</a>
+* <a href="#wiki-6">XXXs: Missing information</a>
 * <a href="#wiki-7">(Draft)</a>
 
 ## <a name="1"></a>Introduction
@@ -24,7 +24,7 @@
      * Exposed web services
   * Export of all gathered information **(XXX2)**
 
-*Note: AXXX use case*
+*Note: A### use case*
 
 ## <a name="2"></a>User story
 
@@ -33,9 +33,10 @@
 As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get a map of my SOA.
 
 1. I am invited by EasySOA to use discovery tools to gather information
-  1. SCM exploration, by providing a public SCM URL (or restricted-access URL + credentials)
-  2. Discovery by browsing 
-  
+  * SCM exploration, by providing a public SCM URL (or restricted-access URL + credentials)
+  * Discovery by browsing **(XXX3)**
+  * Discovery by data import
+  * *Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.*
 
 ## <a name="3"></a>UI requirements
 
@@ -43,11 +44,17 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * SCM exploration (configuration)
   * Maven repository (configuration)
   * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
-  * 
+  * By data import (import form)
+  * By runtime analysis (form to provide the right tool depending on the service stacks)
 * Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
 
 ## <a name="4"></a>Model requirements
+
+TODO
+
 ## <a name="5"></a>Model interactions
+
+TODO
 
 ## <a name="6"></a>Missing information
 
@@ -57,7 +64,7 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * Webapp = required proxy doesn't work with HTTP, is annoying to setup and could be hard to set up on certain environments because of company policies
   * Bookmarklet = Only supports GET requests
 
-## <a name="7"></a>Draft: AXXX - SOA audit
+## <a name="7"></a>Draft: A### - SOA audit
 
 As a subcontracted SOA analyst / architect,
 * I want to mine the information system of the entreprise that pays me to discover services (their artifacts, how they are designed & work), so that I can get a full picture of its SOA
