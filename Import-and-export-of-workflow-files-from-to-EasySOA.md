@@ -185,7 +185,7 @@ Solutions:
 #### Model consistency
 We need a way to keep the server model consistent, i.e. we should not only add & update information, but also remove obsolete information.
 
-In order to do this, we need a clear definition of what's only automatically-generated data (which should be automatically removed if necessary) and what might be user-generated data (which should be left alone unless instructed otherwise).
+In order to do this, we need a clear definition of what's only automatically-generated data (which should be automatically overwritten/removed if necessary) and what might be user-generated data (which should be left alone unless instructed otherwise).
 
 Solutions:
 * Per-type rules: this type of relationship (or document, or property) is automatically generated, that one is not. May be incompatible with some models where some relationships are both modified by users and automatic processes.
