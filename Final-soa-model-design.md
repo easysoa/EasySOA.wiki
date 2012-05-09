@@ -9,22 +9,31 @@
 <th>Discussion</th>
 </tr>
 <tr>
-<th>Core model design<br /></th>
-<td><b>April, 11 workshop documents</b><br />
-[[Core model specifications (April, 11)]]<br />
-[[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br /><br />
-
-<b>Final model design</b> <i>(Work in Progress)</i><br />
-[[Core model user stories]]<br />
-[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
-[[Full model design choices]]<br />
-
-<br /><b>(Outdated)</b><br />
-[[Core model types & properties]]
+<th>April, 11 workshop<br /></th>
+<td>[[Core model specifications (April, 11)]]<br />
+[[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br />
 </td>
 <td>
-[[Core model design discussion]]<br />
 [[Unadressed points of the April, 11 model]]
+</td>
+</tr>
+<tr>
+<th>Core model design</th>
+<td><b>User stories</b><br />
+[[User story : Application design, development & deployment]]
+[[User story : Service development and testing]]
+[[User story : SOA Audit]]
+[[User story : SOA Monitoring]]
+[[User story : SOA Sanity check]]
+[[User story : Service connectors]]
+<br /><br />
+<b>Full model<r />
+[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
+[[Full model design choices]]<br />
+[[Core model types & properties]] <i>(outdated)</i>
+</td>
+<td>
+[[Core model design discussion]]
 </td>
 </tr>
 <tr>
