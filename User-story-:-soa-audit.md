@@ -1,6 +1,125 @@
     <<< Back to [[Final soa model design]]
 
-## (DONE) AXXX - SOA audit
+## Summary
+
+* **Requirements**
+  * <a href="#wiki-1">Introduction</a>
+  * <a href="#wiki-2">User story</a>
+  * <a href="#wiki-3">UI requirements</a>
+  * <a href="#wiki-4">Model requirements</a>
+* <a href="#wiki-5">Model interactions</a>
+* <a href="#wiki-6">XXXs: Missing information</a>
+* <a href="#wiki-7">(Draft)</a>
+
+## <a name="1"></a>Introduction
+
+* **Role involved:** SOA Analyst/Architect
+* **Goals:**
+  * Get a full picture of my SOA **(XXX1: What exactly?)**
+  * Be able to share it to others in commonly used formats **(XXX2: What exactly?)**
+* **Features**
+  * SOA Cartography based on the discovery of
+     * Design documents
+     * Web services artifacts
+     * Exposed web services
+  * Export of all gathered information **(XXX2)**
+
+*Note: A### use case*
+
+## <a name="2"></a>User story
+
+### Cartography
+
+As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get a map of my SOA.
+
+1. GIVEN that I have just installed EasySOA,
+  * WHEN I use it for the first time,
+  * THEN I am invited by EasySOA to use discovery tools to gather information.
+2. GIVEN that I want EasySOA to explore a Git repository where my artifacts are stored, 
+  * WHEN I start the discovery by sources analysis tool
+  * AND I provide a public SCM URL (or restricted-access URL + credentials),
+  * THEN all artifacts (and web services?) are discovered by EasySOA.
+3. GIVEN that I have an SCA composite to provide,
+  * WHEN I start the discovery by import tool
+  * AND I fill the form to choose one or more files to import (+ a few options),
+  * THEN they are parsed and stored accordingly.
+3. GIVEN that I know a web page where I can find a list of web services,
+  * WHEN I start the discovery by browsing tool **(XXX3)**
+  * AND I browse to the WS list page,
+  * THEN all web services are recognized and stored in EasySOA.
+ 
+*Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
+
+ **(XXX4: Is this enough to build a complete enough map?)**
+ 
+### Exploration/correction
+
+AS the SOA Analyst/Architect who run the previous discoveries:
+
+1. GIVEN than I made EasySOA discover services/deployables/design documents
+  * AND I want to check if everything is fine,
+  * WHEN I explore the service registry,
+  * THEN I can view the newly discovered SOA.
+
+2. GIVEN that I noticed some web services/deployables shouldn't be there
+  * WHEN I mark them as unwanted information,
+  * THEN they are deleted
+  * AND won't reappear during next discovery sessions.
+
+### Export
+
+AS the SOA Analyst/Architect who run the previous discoveries:
+
+1. GIVEN that my SOA cartography is satisfying
+  * AND I want to export a package of all WSDLs
+  * WHEN I run the WSDL export on the whole SOA
+  * THEN I get a ZIP containing every single WSDL found
+  
+**(XXX2)**
+
+## <a name="3"></a>UI requirements
+
+### Discovery
+
+* Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
+* Discovery tools UIs
+  * SCM exploration (configuration)
+  * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
+  * By data import (import form)
+  * *But also...*
+  * By Maven repository exploration (configuration)
+  * By runtime analysis (form to provide the right tool depending on the service stacks -> classpath analysis, services introspection, etc.)
+
+### Registry
+
+* SOA browsing
+  * Any hierarch(ies) allowing to browse all services/deployables/design documents
+
+### Export
+
+* WSDL export button? Full-featured form? **(XXX2)**
+
+## <a name="4"></a>Model requirements
+
+TODO
+
+## <a name="5"></a>Model interactions
+
+TODO
+
+## <a name="6"></a>Missing information
+
+* **XXX1:** Do we need synthetic presentation of all information? (reports, graphical network maps, etc.) Or only a centralized access to most information?
+* **XXX2:** What kind of export features do we need exactly? WSDL zips? Zips with everything? PNG export of the SOA? Or any of these, through an export form? If so, what kind of information filters should we provide? (e.g. by Provider, by Environment, pick Design docs only, etc.)
+* **XXX3:** Discovery by browsing feasability? All approaches to implement it have major to blocking issues ; mainly:
+  * Webapp = required proxy doesn't work with HTTP, is annoying to setup and could be hard to set up on certain environments because of company policies
+  * Bookmarklet = Only supports GET requests
+* **XXX4:** Are the non-invasive discovery tools powerful/transversal enough to build a coherent may of the SOA? For instance:
+  * OK: Assuming discovery by browsing can be used, exporting all WSDLs should not be an issue
+  * KO: Matching Web service vs. Artifact (unless the source code exploration tool can handle it)
+
+## <a name="7"></a>Draft: A### - SOA audit
+
 As a subcontracted SOA analyst / architect,
 * I want to mine the information system of the entreprise that pays me to discover services (their artifacts, how they are designed & work), so that I can get a full picture of its SOA
 * I want to export it, so that I can provide in a single go the whole picture I made of the SOA to the company that pays me
