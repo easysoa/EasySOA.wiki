@@ -47,11 +47,6 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * WHEN I start the discovery by browsing tool **(XXX3)**
   * AND I browse to the WS list page,
   * THEN all web services are recognized and stored in EasySOA.
-4. GIVEN that I have used a discovery tool
-  * AND enough time has passed for me to rerun the discovery,
-  * WHEN I want to audit my SOA again,
-  * THEN I can reuse the configurations I previously entered
-  * OR I can plan an scheduled discovery (?).
  
 *Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
 
@@ -82,11 +77,21 @@ AS the SOA Analyst/Architect who run the previous discoveries:
   
 **(XXX2)**
 
+## Cartography (bis)
+
+1. GIVEN that I have used a discovery tool in the past
+  * AND I think the EasySOA map of my SOA is outdated,
+  * WHEN I want to audit my SOA again,
+  * THEN I can reuse the configurations I previously entered
+  * OR I can plan an scheduled discovery (?).
+  
 ## <a name="3"></a>UI requirements
 
 ### Discovery
 
-* Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
+* Wizard that invites users to help EasySOA gathering information, according to:
+  * The context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
+  * Their goals (find WSDLs, proxy a specific service, etc.)
 * Discovery tools UIs
   * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
   * By data import (import form)
@@ -108,22 +113,39 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 We need to be able to store:
 
-* Web services (URLs, WSDLs, files) and know their Environment
+* Web services (URLs, WSDLs, files)
 * Discovery presets (SCM URL, Maven repository, DBB bookmarks)
 
-We might need, too, to store: **(XXX1)**
+We might also need to store: **(XXX1)**
 
-* SCA composites, and link them to the related Web services
+* SCA composites used for import (and link them to the related Web services?)
 * Deployables (sources location)
-* 
 
 ## <a name="5"></a>Model interactions
 
-TODO
+### Cartography
+
+1. TODO 
+2. 
+3. 
+4. 
+5. 
+
+### Exploration/correction
+
+1. TODO 
+
+### Export
+
+1. TODO 
+
+### Cartography (bis)
+
+1. TODO
 
 ## <a name="6"></a>Missing information
 
-* **XXX1:** Do we need synthetic presentation of all information? (reports, graphical network maps, etc.) Or only a centralized access to most information?
+* **XXX1:** Do we need to provide the information we gather in a synthetic format? (= reports, graphical network maps, etc.) Or only get a centralized access to most information? (= service registry)
 * **XXX2:** What kind of export features do we need exactly? WSDL zips? Zips with everything? PNG export of the SOA? Or any of these, through an export form? If so, what kind of information filters should we provide? (e.g. by Provider, by Environment, pick Design docs only, etc.)
 * **XXX3:** Discovery by browsing feasability? All approaches to implement it have major to blocking issues ; mainly:
   * Webapp = required proxy doesn't work with HTTP, is annoying to setup and could be hard to set up on certain environments because of company policies
