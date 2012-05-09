@@ -52,7 +52,7 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
 
  **(XXX4: Is this enough to build a complete enough map?)**
  
-### Exploration
+### Exploration/correction
 
 AS the SOA Analyst/Architect who run the previous discoveries:
 
@@ -61,8 +61,21 @@ AS the SOA Analyst/Architect who run the previous discoveries:
   * WHEN I explore the service registry,
   * THEN I can view the newly discovered SOA.
 
+2. GIVEN that I noticed some web services/deployables shouldn't be there
+  * WHEN I mark them as unwanted information,
+  * THEN they are deleted
+  * AND won't reappear during next discovery sessions.
+
 ### Export
 
+AS the SOA Analyst/Architect who run the previous discoveries:
+
+1. GIVEN that my SOA cartography is satisfying
+  * AND I want to export a package of all WSDLs
+  * WHEN I run the WSDL export on the whole SOA
+  * THEN I get a ZIP containing every single WSDL found
+  
+**(XXX2)**
 
 ## <a name="3"></a>UI requirements
 
