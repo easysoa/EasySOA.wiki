@@ -16,7 +16,7 @@ In order to easily work on this wiki with the editor of your choice, you can ins
 
 ## FAQ
 
-* Q: Nested lists don't appear as expected on the local version.
-  * A: Try to add "**li ul { margin-left: 20px !important; }**" to `/usr/lib/ruby/gems/gollum-2.0.0/lib/gollum/frontend/public/gollum/css/template.css`.
 * Q: The pages are not updated after I edit them.
   * A: The engine use the HEAD commit from your repository. Did you commit your changes? (a fast way to do so is to use `git commit -am "edit"`)
+* Q: Nested lists don't appear as expected on the local version.
+  * A: Try to add "**li ul { margin-left: 20px !important; }**" to `/usr/lib/ruby/gems/gollum-2.0.0/lib/gollum/frontend/public/gollum/css/template.css`.
