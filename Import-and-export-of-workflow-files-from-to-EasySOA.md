@@ -243,7 +243,8 @@ The actual implementation of our "import/export" feature in an Eclipse-based app
 
 1. Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could be handled at different levels:
   1. at editor level. A specific editor which would directly provide the model to the sync facility
-  2. at filesystem level, using Eclipse File System
+  2. at filesystem level, using Eclipse File System.
+2. Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
 3. Synchronized resources. The ECM would act as a Git or SVN repository. This involves adding [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) to the plugin.
 
 See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
