@@ -114,8 +114,8 @@
 <tr>
 <th>Project tools</th>
 <td>[[Github issues|https://github.com/easysoa/EasySOA/issues]]</td>
-<td><acronym title="(only available to Open Wide for now)">Continuous Integration</acronym></td>
-<td></td>
+<td>[[Editing this wiki locally]]</td>
+<td><i><acronym title="(only available to Open Wide for now)">Continuous Integration</acronym></i></td>
 <td></td>
 </tr>
 <tr>
