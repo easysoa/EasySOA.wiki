@@ -40,7 +40,7 @@
 [[Core model types & properties]] <i>(outdated)</i>
 </td>
 <td>
-[[Core model design discussion]]
+[[Core model design discussion]]<br />
 [[Problems of the current model]]
 </td>
 </tr>
