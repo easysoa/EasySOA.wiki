@@ -19,19 +19,21 @@
 </tr>
 <tr>
 <th>Core model design</th>
-<td><b>User stories</b><br />
-[[User story : Application design, development & deployment]]<br />
+<td><b>Core user stories</b><br />
 [[User stories : Documentation & collaboration]] <i>(todo)</i><br />
-[[User stories : Service development and testing]] <i>(todo)</i><br />
-[[User story : Configuration and deployment]] <i>(todo)</i><br />
 [[User story : SOA Audit]] <i>(todo)</i><br />
 [[User story : Monitoring]] <i>(todo)</i><br />
 [[User story : Sanity check]] <i>(todo)</i><br />
 [[User story : Requirements check]] <i>(todo)</i><br />
 [[User story : Service connectors]] <i>(todo)</i><br />
+[[Further user stories]]<br />
+<br />
+<b>Integration user stories</b><br />
+[[User story : Application design, development & deployment]]<br />
 [[User story : Workflows]] <i>(todo)</i><br />
-[[Further user stories]]
-<br /><br />
+[[User stories : Service development and testing]] <i>(todo)</i><br />
+[[User story : Configuration and deployment]] <i>(todo)</i><br />
+<br />
 <b>Full model</b><br />
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
 [[Full model design choices]]<br />
