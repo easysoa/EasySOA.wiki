@@ -12,4 +12,4 @@ In order to easily work on this wiki with the editor of your choice, you can ins
 2. Clone the EasySOA wiki (which is itself a Git repository): `git clone git@github.com:easysoa/EasySOA.wiki.git`
 3. From the folder where you cloned the wiki, run: `gollum`
 4. Go to [http://localhost:4567](http://localhost:4567) to browse your local version to the wiki.
-5. Edit, preview, commit and push!
+5. Edit the .md files, preview, commit and push!
