@@ -15,8 +15,8 @@
 
 * **Role involved:** SOA Analyst/Architect
 * **Goals:**
-  * Get a full picture of my SOA **(XXX1)**
-  * Be able to share it to others in commonly used formats **(XXX2)**
+  * Get a full picture of my SOA **(XXX1: What exactly?)**
+  * Be able to share it to others in commonly used formats **(XXX2: What exactly?)**
 * **Features**
   * SOA Cartography based on the discovery of
      * Design documents
@@ -32,11 +32,24 @@
 
 As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get a map of my SOA.
 
-1. I am invited by EasySOA to use discovery tools to gather information
-  * SCM exploration, by providing a public SCM URL (or restricted-access URL + credentials)
-  * Discovery by browsing **(XXX3)**
-  * Discovery by data import
-  * *Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.*
+1. GIVEN that I have just installed EasySOA
+  * WHEN I use it for the first time
+  * THEN I am invited by EasySOA to use discovery tools to gather information
+2. GIVEN that I want EasySOA to explore a Git repository where my artifact are stored, 
+  * WHEN I start the discovery by sources analysis tool
+  * AND I provide a public SCM URL (or restricted-access URL + credentials),
+  * THEN all artifacts (and web services?) are discovered by EasySOA
+3. GIVEN that I have an SCA composite to provide
+  * WHEN I start the discovery by import tool
+  * AND I fill the form to choose one or more files to import (+ a few options)
+  * THEN they are parsed and stored accordingly
+3. GIVEN that I know a web page where I can find a list of web services,
+  * WHEN I start the discovery by browsing tool **(XXX3)**
+  * AND I browse to the WS list page
+ 
+*Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
+
+ **(XXX4: Is this enough to build a complete enough map?)**
 
 ## <a name="3"></a>UI requirements
 
@@ -63,6 +76,9 @@ TODO
 * **XXX3:** Discovery by browsing feasability? All approaches to implement it have major to blocking issues ; mainly:
   * Webapp = required proxy doesn't work with HTTP, is annoying to setup and could be hard to set up on certain environments because of company policies
   * Bookmarklet = Only supports GET requests
+* **XXX4:** Are the non-invasive discovery tools powerful/transversal enough to build a coherent may of the SOA? For instance:
+  * OK: Assuming discovery by browsing can be used, exporting all WSDLs should not be an issue
+  * KO: Matching Web service vs. Artifact (unless the source code exploration tool can handle it)
 
 ## <a name="7"></a>Draft: A### - SOA audit
 
