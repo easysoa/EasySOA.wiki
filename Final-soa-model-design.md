@@ -21,11 +21,15 @@
 <th>Core model design</th>
 <td><b>User stories</b><br />
 [[User story : Application design, development & deployment]]<br />
-[[User story : Service development and testing]]<br />
-[[User story : SOA Audit]]<br />
-[[User story : SOA Monitoring]]<br />
-[[User story : SOA Sanity check]]<br />
-[[User story : Service connectors]]<br />
+[[User story : Service development and testing]] <i>(todo)</i><br />
+[[User story : Configuration and deployment]] <i>(todo)</i><br />
+[[User story : SOA Audit]] <i>(todo)</i><br />
+[[User story : Monitoring]] <i>(todo)</i><br />
+[[User story : Sanity check]] <i>(todo)</i><br />
+[[User story : Requirements check]] <i>(todo)</i><br />
+[[User story : Service connectors]] <i>(todo)</i><br />
+[[User story : Workflows]] <i>(todo)</i><br />
+[[User stories : Documentation & collaboration]] <i>(todo)</i><br />
 [[Further user stories]]
 <br /><br />
 <b>Full model</b><br />
