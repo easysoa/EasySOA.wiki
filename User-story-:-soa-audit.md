@@ -79,13 +79,25 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 ## <a name="3"></a>UI requirements
 
+### Discovery
+
+* Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
 * Discovery tools UIs
   * SCM exploration (configuration)
-  * Maven repository (configuration)
   * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
   * By data import (import form)
-  * By runtime analysis (form to provide the right tool depending on the service stacks)
-* Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
+  * *But also...*
+  * By Maven repository exploration (configuration)
+  * By runtime analysis (form to provide the right tool depending on the service stacks -> classpath analysis, services introspection, etc.)
+
+### Registry
+
+* SOA browsing
+  * Any hierarch(ies) allowing to browse all services/deployables/design documents
+
+### Export
+
+* WSDL export button? Full-featured form? **(XXX2)**
 
 ## <a name="4"></a>Model requirements
 
