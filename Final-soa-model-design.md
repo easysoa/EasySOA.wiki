@@ -25,7 +25,8 @@
 [[User story : SOA Audit]]<br />
 [[User story : SOA Monitoring]]<br />
 [[User story : SOA Sanity check]]<br />
-[[User story : Service connectors]]
+[[User story : Service connectors]]<br />
+[[Further user stories]]
 <br /><br />
 <b>Full model</b><br />
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
