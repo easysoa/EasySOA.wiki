@@ -10,7 +10,7 @@
 
 * He designs the application process thanks to a BPMN tool.
 * From EasySOA/Eclipse, he lays down what is needed to start working on this application:
-  * He creates new **Project**, and within it adds a "Smart Travel" **Requirements** node called "Smart Travel Requirements".
+  * He creates new **Project Folder**, and within it adds a "Smart Travel" **Requirements** node called "Smart Travel Requirements".
   * He attaches the generated BPMN file and possibly more documentation to the **Requirements**.
 
 ### 2. Technical architect ![](https://github.com/easysoa/EasySOA/wiki/img/model/icondesign.png)
