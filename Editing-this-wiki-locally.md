@@ -1,6 +1,6 @@
 # Editing this wiki locally
 
-In order to easily work on this wiki with the editor of your choice, you can install locally the engine behind Github's wiki.
+In order to easily work on this wiki with the editor of your choice, you can install locally the engine behind Github's wiki system.
 
 ## Requirements
 
