@@ -175,6 +175,16 @@ We can imagine that there's probably still some implementation-specific behavior
 
 The next subsections detail the important aspects of the generic synchronization, and details the types of rules to be handled.
 
+#### File location
+A particular workflow "project" may contain several files (e.g. a "diagram" file and a "model" file, as in JWT for instance, but also potentially several model files). These files are to be stored on particular objects, which depends on the implementation model. Here we need to assume that whatever the implementation model, each file's location on the ECM is:
+
+1. Independent of changes in this file
+2. Independent of changes in other files
+
+Which basically means that, once a file has been created on the ECM, it won't move unless a user intentionally moves it (using "Save as..."-like features). In particular, no change to the workflow model can affect the workflow model file's location, or any other file's location. This is needed to integrate to Eclipse EMF Resources save system, which assumes that files' URIs are fixed unless the user moves them, and that the operation of saving a Resource can be performed independently of other Resources.
+
+As a result, the "implementation-specific transformation" above will be subject to the following constraint: objects carrying a workflow-project-related file will always be present in the output (else their ID wouldn't be valid anymore, thus it would break the loading/saving features).
+
 #### Object matching
 In order to do proper "updates", as opposed to simply adding new objects in the ECM, we need a way to identify the server objects that "are the same" as local objects. These objects may be renamed, and potentially a lot of properties can change between two saves.
 
@@ -229,21 +239,24 @@ In WEEditor, this method calls org.eclipse.jwt.we.editors.WEEditor.createModel, 
 * and finally calls org.eclipse.emf.ecore.resource.ResourceSet.getResource to load the files (first the model, then the diagram). As in org.eclipse.emf.ecore.resource.Resource.save, this uses an URIConverter to get the input stream.
 
 #### Implementation alternatives
-The actual implementation of import/export in an Eclipse editor may take different forms, from the user point of view.
+The actual implementation of our "import/export" feature in an Eclipse-based application can take different forms, from the user point of view.
 
-* Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could b handled at different levels:
-  * at editor level. A specific editor which would then provide directly the model to the sync facility
-  * at filesystem level, using Eclipse File System. See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
-* Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
-* Synchronized resources. The ECM would act as a Git or SVN repository. This involves [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) in the plugin.
+1. Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could be handled at different levels:
+  1.1 at editor level. A specific editor which would directly provide the model to the sync facility
+  1.2 at filesystem level, using Eclipse File System. See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
+2. Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
+3. Synchronized resources. The ECM would act as a Git or SVN repository. This involves adding [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) to the plugin.
 
 See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
 
 ##### Editor-level implementation
-We could use org.eclipse.emf.ecore.resource.ResourceSet.setURIConverter to add our own URIHandler dealing with CMIS (file saving/loading).
+We could use org.eclipse.emf.ecore.resource.ResourceSet.setURIConverter to add our own URIHandler dealing with CMIS (file saving/loading). The resources would thus be assigned (at creation time) CMIS-specific URIs (e.g. "cmis-rest://myecm:8080/rest/cmis/<objectid>") which would enable using specific URIHandlers (see Eclipse save and load process above).
 
 In order to synchronize the remote model, we would need to either:
 
-* subclass one or several of the org.eclipse.emf.ecore.resource.Resource implementations, and change the default org.eclipse.emf.ecore.resource.Resource.Factory.Registry of the relevant org.eclipse.emf.ecore.resource.ResourceSet in order to create the subclasses in place of the base class. The subclass would handle the "save" method in a special way, not only saving the file but also connecting to the ECM to update the model.
-* or handle the synchronization in WEEditor.save, after saving the files.
+* subclass one or several of the org.eclipse.emf.ecore.resource.Resource implementations, and change the default org.eclipse.emf.ecore.resource.Resource.Factory.Registry of the relevant org.eclipse.emf.ecore.resource.ResourceSet in order to create the subclasses in place of the base class. The subclass would handle the "save" method in a special way, not only serializing the resource in a file but also connecting to the ECM to update the model
+* handle the synchronization in WEEditor.save, after saving the files.
+
+
+
 
