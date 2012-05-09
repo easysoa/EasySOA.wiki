@@ -59,5 +59,10 @@
 <td>[[Folder versioning]]</td>
 <td></td>
 </tr>
+<tr>
+<th>User interface</th>
+<td>[[UI mocks]]</td>
+<td></td>
+</tr>
 
 </table>
