@@ -41,6 +41,7 @@
 </td>
 <td>
 [[Core model design discussion]]
+[[Problems of the current model]]
 </td>
 </tr>
 <tr>
