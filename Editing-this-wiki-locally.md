@@ -13,3 +13,8 @@ In order to easily work on this wiki with the editor of your choice, you can ins
 3. From the folder where you cloned the wiki, run: `gollum`
 4. Go to [http://localhost:4567](http://localhost:4567) to browse your local version to the wiki.
 5. Edit the .md files, preview, commit and push!
+
+## FAQ
+
+* Q: Nested lists don't appear as expected on the local version
+* A: Try to add "**li ul { margin-left: 20px !important; }**" to `/usr/lib/ruby/gems/gollum-2.0.0/lib/gollum/frontend/public/gollum/css/template.css`.
