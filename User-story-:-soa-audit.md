@@ -1,6 +1,64 @@
     <<< Back to [[Final soa model design]]
 
-## (DONE) AXXX - SOA audit
+## Summary
+
+* **Requirements**
+  * <a href="#wiki-1">Introduction</a>
+  * <a href="#wiki-2">User story</a>
+  * <a href="#wiki-3">UI requirements</a>
+  * <a href="#wiki-4">Model requirements</a>
+* <a href="#wiki-5">Model interactions</a>
+* <a href="#wiki-6">Missing information</a>
+* <a href="#wiki-7">(Draft)</a>
+
+## <a name="1"></a>Introduction
+
+* **Role involved:** SOA Analyst/Architect
+* **Goals:**
+  * Get a full picture of my SOA **(XXX1)**
+  * Be able to share it to others in commonly used formats **(XXX2)**
+* **Features**
+  * SOA Cartography based on the discovery of
+     * Design documents
+     * Web services artifacts
+     * Exposed web services
+  * Export of all gathered information **(XXX2)**
+
+*Note: AXXX use case*
+
+## <a name="2"></a>User story
+
+### Cartography
+
+As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get a map of my SOA.
+
+1. I am invited by EasySOA to use discovery tools to gather information
+  1. SCM exploration, by providing a public SCM URL (or restricted-access URL + credentials)
+  2. Discovery by browsing 
+  
+
+## <a name="3"></a>UI requirements
+
+* Discovery tools UIs
+  * SCM exploration (configuration)
+  * Maven repository (configuration)
+  * Discovery by browsing (either: dedicated UI, or bookmarklet UI + 'how-to page')
+  * 
+* Wizard that invites users to help EasySOA gathering information, according to the context/their capabilities ("Do I know where the applications sources are stored?", "Can I access a list of my app's web services through my browser?", etc.)
+
+## <a name="4"></a>Model requirements
+## <a name="5"></a>Model interactions
+
+## <a name="6"></a>Missing information
+
+* **XXX1:** Do we need synthetic presentation of all information? (reports, graphical network maps, etc.) Or only a centralized access to most information?
+* **XXX2:** What kind of export features do we need exactly? WSDL zips? Zips with everything? PNG export of the SOA? Or any of these, through an export form? If so, what kind of information filters should we provide? (e.g. by Provider, by Environment, pick Design docs only, etc.)
+* **XXX3:** Discovery by browsing feasability? All approaches to implement it have major to blocking issues ; mainly:
+  * Webapp = required proxy doesn't work with HTTP, is annoying to setup and could be hard to set up on certain environments because of company policies
+  * Bookmarklet = Only supports GET requests
+
+## <a name="7"></a>Draft: AXXX - SOA audit
+
 As a subcontracted SOA analyst / architect,
 * I want to mine the information system of the entreprise that pays me to discover services (their artifacts, how they are designed & work), so that I can get a full picture of its SOA
 * I want to export it, so that I can provide in a single go the whole picture I made of the SOA to the company that pays me
