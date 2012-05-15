@@ -189,7 +189,7 @@ As a result, the "implementation-specific transformation" above will be subject 
 In order to do proper "updates", as opposed to simply adding new objects in the ECM, we need a way to identify the server objects that "are the same" as local objects. These objects may be renamed, and potentially a lot of properties can change between two saves.
 
 Solutions:
-* Use pre-existing editor-specific IDs in the ECM. Requires changes in the implementation model.
+* Use pre-existing editor-specific IDs in the ECM. Requires changes in the ECM implementation model.
 * Use CMIS IDs already available in the ECM and store them in the workflow file. Requires changes in the editor model.
 
 #### Model consistency
@@ -250,10 +250,12 @@ The actual implementation of our "import/export" feature in an Eclipse-based app
 See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
 
 ##### Editor-level implementation
-We could use org.eclipse.emf.ecore.resource.ResourceSet.setURIConverter to add our own URIHandler dealing with CMIS (file saving/loading). The resources would thus be assigned (at creation time) CMIS-specific URIs (e.g. "cmis-rest://myecm:8080/rest/cmis/<objectid>") which would enable using specific URIHandlers (see Eclipse save and load process above).
+###### File saving/loading
+We could use org.eclipse.emf.ecore.resource.ResourceSet.setURIConverter to add our own URIHandler dealing with CMIS. The resources would thus be assigned (at creation time) CMIS-specific URIs (e.g. "cmis-rest://myecm:8080/rest/cmis/<objectid>") which would enable using specific URIHandlers (see Eclipse save and load process above).
 
-However, it seems that, when opening "things" in the package/project navigator using right-click > "open with", Eclipse expects these "things" to be Files (see org.eclipse.ui.actions.OpenWithMenu.openEditor). Links would not help, since they seem to use EFS to delegate their job to real File instances.
+However, it seems that, when opening "things" in the package/project navigator using right-click > "open with", Eclipse expects these "things" to be Files (see org.eclipse.ui.actions.OpenWithMenu.openEditor, and org.eclipse.core.resources.IResource type hierarchy). The project explorer may then be somewhat broken by this solution. Resource links would not help, since they seem to use EFS to delegate their job to real File instances.
 
+###### Synchronization
 In order to synchronize the remote model, we would need to either:
 
 * subclass one or several of the org.eclipse.emf.ecore.resource.Resource implementations, and change the default org.eclipse.emf.ecore.resource.Resource.Factory.Registry of the relevant org.eclipse.emf.ecore.resource.ResourceSet in order to create the subclasses in place of the base class. The subclass would handle the "save" method in a special way, not only serializing the resource in a file but also connecting to the ECM to update the model
@@ -262,5 +264,12 @@ In order to synchronize the remote model, we would need to either:
 ##### Filesystem-level implementation
 See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
 
-First shot: efs-cmis doesn't work on my (fenrhil's) Indigo instance. efs-cmis-relative features (create link, etc.) don't even show up in the interface.
+###### File saving/loading
+[EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/) lets you create folders in Eclipse projects wich are actually links to folders on remote ECMs. It was tested against [Alfresco public repository](http://cmis.alfresco.com/) and a local Nuxeo 5.5 instance. 
 
+JWT-WE had to be slightly modified in order to work with EFS-CMIS. The Converter assumes that all files are on the local filesystem (explicit calls to FileInputStream constructor). Therefore, it had to be by-passed when using remote files.
+
+Otherwise, this seems to work perfectly. It may have to be re-implemented in order to use it in JWT, though, since it uses Alfresco code and some "org.oasis_open.docs" (?) libraries.
+
+###### Model synchronization
+Does not seem possible. The IFile interface is already defined and cannot be extended since EFS purpose is genericity. Moreover, when saving a file, the Resources are already serialized (to XML, for example): it is impossible to (elegantly) analyze these resources. 
