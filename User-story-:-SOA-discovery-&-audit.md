@@ -43,7 +43,7 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * WHEN I start the **discovery by import tool**
   * AND I fill the form to choose one or more files to import (+ a few options),
   * THEN they are parsed and stored accordingly.
-3. GIVEN that I know a web page where I can find a list of web services,
+4. GIVEN that I know a web page where I can find a list of web services,
   * WHEN I start the **discovery by browsing** tool **(XXX3)**
   * AND I browse to the WS list page,
   * THEN all web services are recognized and stored in EasySOA.
@@ -68,7 +68,7 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 ### Export
 
-AS the SOA Analyst/Architect who run the previous discoveries:
+AS the SOA Analyst/Architect who ran the previous discoveries:
 
 1. GIVEN that my SOA cartography is satisfying
   * AND I want to **export** a package of all WSDLs
@@ -82,7 +82,7 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 1. GIVEN that I have used a discovery tool in the past
   * AND I think the EasySOA map of my SOA is outdated,
   * WHEN I want to audit my SOA again,
-  * THEN I can reuse the configurations I previously entered
+  * THEN I can **reuse the configurations** I previously entered
   * OR I can plan an scheduled discovery (?).
   
 ## <a name="3"></a>UI requirements
@@ -125,23 +125,33 @@ We might also need to store: **(XXX1)**
 
 ### Cartography
 
-1. TODO 
-2. 
-3. 
-4. 
-5. 
+1. (Nothing during 'welcome screen')
+2. When using then discovery by sources analysis tool, it creates:
+  * A set of **Deliverables** with some properties (name, SCM URL, Maven ID, etc.).
+  * If web services are found, the matching **ServicesImplementations** are created and linked to the relevant **Deliverables**. These **ServicesImplementations** store various parsed metadata (name, path, Java class, etc.)
+3. When using the SCA import, it:
+  * Stores the .composite in Nuxeo as a **SCACompositeDoc** (which is a specific **RequirementsDocument** type)
+  * and links it to a new **System** named after the SCA component ;
+  * Creates all relevant **Services** & **ServiceReferences**, and adds them to the newly created **System**. Uses correlation to match the **Services** with the **ServiceImplementations** previously created. As .composites might store plain URLs for services, relevant **Endpoints** are created to resolve the **ServiceReferences**.
+4. When using discovery by browsing, it:
+  * Creates **Endpoints** and integrates them to the rest of the model
+  * Attaches scraped documentation to relevant documents (Endpoints/ServiceImpls/etc., according to user wish)
 
 ### Exploration/correction
 
-1. TODO 
+1. According to what I want to browse, **ManagedSystems** are created to build various views, for instance:
+  * Endpoints stored by server
+  * ServiceImplementations stored Following a similar hierarchy as the source code repository
+  * Services by (SCA) component
+2. In order to mark some document as unwanted: any **RequirementsTarget** (except Systems) can be marked as *masked*, so that they are still there but masked to all users.
 
 ### Export
 
-1. TODO 
+1. (Nothing, model is only explored and read for WSDL export)
 
 ### Cartography (bis)
 
-1. TODO
+1. Each discovery tools stores its previous configurations, eventually with links to the Service Registry model (e.g. SCA import: the SCA import tool should be able to retrieve any **SCACompositeDocs**)
 
 ## <a name="6"></a>Missing information
 
