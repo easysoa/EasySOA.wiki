@@ -36,19 +36,19 @@ As a SOA Analyst/Architect, I just installed EasySOA, and want to use it to get 
   * WHEN I use it for the first time,
   * THEN I am invited by EasySOA to use discovery tools to gather information.
 2. GIVEN that I want EasySOA to explore a Git repository where my artifacts are stored, 
-  * WHEN I start the discovery by sources analysis tool
+  * WHEN I start the **discovery by sources analysis tool**
   * AND I provide a public SCM URL (or restricted-access URL + credentials),
   * THEN all artifacts (and web services?) are discovered by EasySOA.
 3. GIVEN that I have an SCA composite to provide,
-  * WHEN I start the discovery by import tool
+  * WHEN I start the **discovery by import tool**
   * AND I fill the form to choose one or more files to import (+ a few options),
   * THEN they are parsed and stored accordingly.
 3. GIVEN that I know a web page where I can find a list of web services,
-  * WHEN I start the discovery by browsing tool **(XXX3)**
+  * WHEN I start the **discovery by browsing** tool **(XXX3)**
   * AND I browse to the WS list page,
   * THEN all web services are recognized and stored in EasySOA.
  
-*Note: Discovery by monitoring is not relevant here, as no one would use the produced proxies. But would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
+*Note: Discovery by monitoring is not relevant here, as there would not be much requests to catch. But using it would be possible if we provide technology-specific, invasive probes that would listen on each app to monitor.* 
 
  **(XXX4: Is this enough to build a complete enough map?)**
  
@@ -58,12 +58,12 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 
 1. GIVEN than I made EasySOA discover services/deployables/design documents
   * AND I want to check if everything is fine,
-  * WHEN I explore the service registry,
+  * WHEN I **explore the service registry**,
   * THEN I can view the newly discovered SOA.
 
 2. GIVEN that I noticed some web services/deployables shouldn't be there
   * WHEN I mark them as unwanted information,
-  * THEN they are deleted
+  * THEN they are **deleted**
   * AND won't reappear during next discovery sessions.
 
 ### Export
@@ -71,7 +71,7 @@ AS the SOA Analyst/Architect who run the previous discoveries:
 AS the SOA Analyst/Architect who run the previous discoveries:
 
 1. GIVEN that my SOA cartography is satisfying
-  * AND I want to export a package of all WSDLs
+  * AND I want to **export** a package of all WSDLs
   * WHEN I run the WSDL export on the whole SOA
   * THEN I get a ZIP containing every single WSDL found
   
