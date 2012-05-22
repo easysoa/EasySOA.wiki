@@ -15,35 +15,43 @@
 
 * **Role involved:** SOA Architect, Administrator, Developer
 * **Goals**
-  * Ease the management of the URLs of all web services I use
-  * Monitor the web services I use to detect changes
+  * Ease the management of the client-side web services routing configuration
+  * Monitor the required web services to detect changes
+  * Ease the deployment of only part of an application
 * **Features**
-  * Tell the SOA which URLs to use by generating a .properties
+  * Tell the SOA which URLs to use by generating a .properties file
+    * Provide ways to easily gather the required data
+      * Discovery
+      * Properties import
     * Allow to use EasySOA-proxified URLs
-    * Make the file available through HTTP
-    * (LATER) Allow to deploy or commit it
+    * Make the file available through HTTP and editable online
+    * (LATER) Allow to deploy or commit the file
   * Detect services changes
     * Send relevant notifications when a service depended on has changed
-  
+    * Display warnings when a deployable should have been updated/deployed after a service change
+  * **(XXX: Which features to support deployment goals?)**
   
 *(Note: C##### use case)*
 
 ## <a name="2"></a>User story
 
-  
+TODO
+
 ## <a name="3"></a>UI requirements
 
+TODO
 
 ## <a name="4"></a>Model requirements
 
+TODO
 
 ## <a name="5"></a>Model interactions
 
+TODO
 
 ## <a name="6"></a>XXXs: Missing information
 
-* How do they currently deploy these props? What is their granularity?
-* C'EST QUOI DEJA ? > Use also snapshots (then timestamp required) ?? Provide detailed user story !
+TODO
 
 ## <a name="7"></a>Draft: CXXXXX - conf & deployment
 
@@ -59,9 +67,13 @@ As an architect,
 * => alternate solution : EasySOA uses as its reference an SCM-stored property file (manually maintained, or generated devtool-side) known by its URL
 
 ### online props :
-As a deployer / debugger having to quickly deploy a patch on a production version,
-* I want to provide this information to my generic Java SOA runtime in an online manner, so that I can change this configuration without having to redeploy everything (maven deps)
-* I want a simple Java client providing these properties using HTTP, so that I can easily integrate deployed HTTP props in my Java SOA
+As a developer having to deploy a new version of only a single (service) implementation,
+* (HTTP-provided routing conf) I want to update easily (in a single place, minimal or no conf redeploy) the (production) routing configuration so all clients will target the new version
+* (HTTP-provided routing conf) I want a simple Java client fetching these properties using HTTP, so that I can easily integrate deployed HTTP props in my Java SOA
+
+As a deployer / debugger having to quickly deploy on a production version a patch including a new version of a single (service) implementation
+,
+* (partial redeploy) I want to provide this information to my generic Java SOA runtime in an online manner, so that I can change this configuration without having to redeploy everything (maven deps)
 
 * => TODO Q CXXXXX why can't they redeploy only the jar ? Props granularity (only one or more) ?? Use also snapshots (then timestamp required) ?? Provide detailed user story !
 
