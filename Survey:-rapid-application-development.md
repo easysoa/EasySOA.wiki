@@ -40,9 +40,9 @@ a.k.a. what brings web RAD to EasySOA Light.
 There are several use cases : use web RAD to
 
 * 1 - prototype web UI & logic on top of existing SOA CRUD (REST) services, by using them as persistence layer. Note that FraSCAti Studio allows it, but here it provides better UI and is more palatable for web RAD developers.
-   * 1. CRUD REST services as persistence layer. ex. Play! : resteasy crud module
+   * 1. CRUD REST services as persistence layer. ex. Play! : resteasy crud module, or HTML / CSS / js app using backbone
 * 2 - prototype new services (definition as well as implementation) with a bonus easy UI
-   * 1. define, develop and deploy REST or SOAP services. ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating)
+   * 1. define, develop and deploy REST or SOAP services. ex. Play! with JAXW/RS modules, even the CRUD way with resteasy, or traditional play templating), or Swagger (running on Java, Play, or node ; see http://swagger.wordnik.com )
 * 3 - prototype full web applications that need to use existing SOA RPC (SOAP) services
    * 1. through (remote) service injection. ex. Play : @Injected and (remote) services defined in Spring module http://www.playframework.org/documentation/1.0./releasenotes#ajavax.inject.Injectsupporta )
 
