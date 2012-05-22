@@ -1,4 +1,7 @@
-## AXXX (rather EasiFab or CXXXXX) - requirements check
+
+ * NOTE MKA Architectural requirement = validation must be available for EasySOA light developments, EasySOA Integration developments
+ 
+ ## AXXX (rather EasiFab or CXXXXX) - requirements check
 As an SOA business architect / "product owner",
 * I want to check whether everything expected has been done (developed / tested? / deployed ??) and possibly metrics on its progress, so that I know what remains to do to meet the SOA requirements
 * and up to SLA requirements

@@ -1,6 +1,51 @@
     <<< Back to [[Final soa model design]]
 
-## CXXXXX - conf & deployment
+## Summary
+
+* **Requirements**
+  * <a href="#wiki-1">Introduction</a>
+  * <a href="#wiki-2">User story</a>
+  * <a href="#wiki-3">UI requirements</a>
+  * <a href="#wiki-4">Model requirements</a>
+* <a href="#wiki-5">Model interactions</a>
+* <a href="#wiki-6">XXXs: Missing information</a>
+* <a href="#wiki-7">(Draft)</a>
+
+## <a name="1"></a>Introduction
+
+* **Role involved:** SOA Architect, Administrator, Developer
+* **Goals**
+  * Ease the management of the URLs of all web services I use
+  * Monitor the web services I use to detect changes
+* **Features**
+  * Tell the SOA which URLs to use by generating a .properties
+    * Allow to use EasySOA-proxified URLs
+    * Make the file available through HTTP
+    * (LATER) Allow to deploy or commit it
+  * Detect services changes
+    * Send relevant notifications when a service depended on has changed
+  
+  
+*(Note: C##### use case)*
+
+## <a name="2"></a>User story
+
+  
+## <a name="3"></a>UI requirements
+
+
+## <a name="4"></a>Model requirements
+
+
+## <a name="5"></a>Model interactions
+
+
+## <a name="6"></a>XXXs: Missing information
+
+* How do they currently deploy these props? What is their granularity?
+* C'EST QUOI DEJA ? > Use also snapshots (then timestamp required) ?? Provide detailed user story !
+
+## <a name="7"></a>Draft: CXXXXX - conf & deployment
 
 ### props :
 *(test)* As a developer, I want to 
