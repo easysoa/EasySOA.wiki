@@ -35,8 +35,21 @@
 As a SOA Administrator/Archiect...
 
 1. GIVEN that I have a complete model of my services (and the services I use) in EasySOA
-  * AND I need to **gather exchanges** to set up request/response validation tests
-  * WHEN 
+  * AND I need to gather exchanges to set up request/response validation tests
+  * WHEN I use the service registry to browse to the service I want to test
+  * AND I **start the client scaffolder**
+  * THEN a client is generated for the service
+  
+2. GIVEN that I have started a scaffolded client for my service
+  * WHEN I **make one ore more requests**
+  * AND I choose to store them
+  * THEN they will be kept for later use (for validation tests)
+  
+Monitoring case:
+
+3. GIVEN that a **probe/proxy** has been set on my web service
+  * WHEN a requests is made to this service/through the proxy
+  * THEN the request is stored for later use (for validation tests)
 
 ### Validation configuration
 
@@ -90,7 +103,7 @@ As an architect...
   
 ## <a name="3"></a>UI requirements
 
-TODO
+* 
 
 ## <a name="4"></a>Model requirements
 
