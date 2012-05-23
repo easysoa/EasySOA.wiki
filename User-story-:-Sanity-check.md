@@ -15,15 +15,78 @@
 
 * **Role involved:** SOA Architect, Administrator, Developer
 * **Goals**
-  * Be able to know when services I use but have no control over change
-  * **(XXX1: What about the other way?)**
+  * Get a map of the dependencies between services
+  * Be able to know when the services I use but have no control over change **(XXX1: What about the other way?)**
+  * Be able to ensure the quality of services by running tests
 * **Features**
   * Cartography of the SOA: dependency relations with external services
-  * WSDL validation TODO
+  * Web services validation
+    * Various types of validation
+      * Availability
+      * Unit tests (request/response)
+      * WSDL validation
+    * Notifications/reports when validation fails
+    * Validation scheduling
   
 ## <a name="2"></a>User story
 
-TODO
+### Service exchanges recording
+
+As a SOA Administrator/Archiect...
+
+1. GIVEN that I have a complete model of my services (and the services I use) in EasySOA
+  * AND I need to **gather exchanges** to set up request/response validation tests
+  * WHEN 
+
+### Validation configuration
+
+As a SOA Administrator...
+
+1. GIVEN that I want to set up some validation for my web services
+  * WHEN I **open the validation tool**
+  * THEN I am invited to configure a new validation configuration
+
+2. GIVEN that I am on the validation configuration screen
+  * WHEN I **choose some web services** to target (e.g. an external "Weather" service)
+  * AND I **choose the validation** features to enable (e.g. availability check + request/response tests + WSDL consistency over time test)
+  * AND I **configure** them (request/response tests : choose the set of requests to use, WSDL consistency : choose the validation stricness)
+  * THEN A new validation configuration is created and made available
+  
+3. GIVEN that I want to test my newly created validation configuration
+  * WHEN I **manually trigger the validation**
+  * THEN the validation is run
+  * AND a validation report is produced
+  
+4. GIVEN that I want to schedule this validation configuration to run regularly
+  * WHEN I **configure the schedule**
+  * AND I **configure the notifications** to trigger (send what? to who? up to which frequency?)
+  * THEN the validation scheduling is set up
+  
+### Notifications triggering
+  
+1. GIVEN that a scheduled validation is run on a certain webservice
+  * WHEN that service fails during validation
+  * AND a report is produced
+  * THEN a **notification is sent** to all users chosen during validation configuration
+
+### Problems resolution
+  
+As a developer...
+  
+1. GIVEN that a service A **failed during WSDL consistency validation**
+  * AND I have been notified as the developer of the service B that requires it
+  * WHEN I fix and redeploy my service B and make sure everything works again
+  * AND reset the WSDL consistency test for service A
+  * THEN the validation for service A works again, and uses the new WSDL to test consistency
+  
+As an architect...
+
+1. GIVEN that an external service **failed during availability validation**
+  * AND I have been notified
+  * WHEN I contact the provider of that service to solve this issue
+  * AND the service is back to normal
+  * AND I run a manual validation of that service
+  * THEN the service passes again the validation
   
 ## <a name="3"></a>UI requirements
 
