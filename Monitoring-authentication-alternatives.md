@@ -15,7 +15,7 @@ We have three alternatives for the monitoring authentication system:
 
 ##### Single sign on 
 
-For a unique authentication provider for all services. This could be possible using a nodejs application proxy.
+For a unique authentication provider for all services. This could be possible using a nodejs application proxy. TODO
 
 ##### Database based
 
