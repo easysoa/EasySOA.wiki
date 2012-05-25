@@ -23,7 +23,7 @@
 [[User story : SOA discovery & audit]]<br />
 [[User stories : Documentation & collaboration]] <i>(todo)</i><br />
 [[User story : Monitoring]] <i>(todo)</i><br />
-[[User story : Sanity check]] <i>(todo)</i><br />
+[[User story : Sanity check]]<br />
 [[User story : Requirements check]] <i>(todo)</i><br />
 [[User story : Service connectors]] <i>(todo)</i><br />
 [[Further user stories]]<br />
