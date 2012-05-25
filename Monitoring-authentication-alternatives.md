@@ -1,4 +1,4 @@
-## Monitoring architecture
+## Monitoring alternatives
 
 ### Goals
  
