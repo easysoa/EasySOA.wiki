@@ -13,6 +13,8 @@ We have three alternatives for the monitoring authentication system:
 #### Single sign on 
 #### Database based
 
+The second one is to require two authentication forms, one in Nuxeo and the other one in the rails application. This alternative with perform like this: the user will connect his self from the rails application form and the application will check in her own database if the user exist and check if he have a valid access-token, if it's not the case the application will get a new one from Nuxeo using Oauth 1.0 protocol and save it in the database for the next user's connection. 
+
 ![zzzzz](second_alternative_for_monitoring_authentication_system.png) 
 #### Session based
 
