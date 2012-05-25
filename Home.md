@@ -158,6 +158,7 @@
 ## Specifications
   * **[[Final SOA model design]]**
   * **[[Final monitoring design]]**
+  * **[[Monitoring authentication alternatives]]**
 
 ## General discussion
   * [[Global Issues]]
