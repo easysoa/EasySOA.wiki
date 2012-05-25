@@ -32,7 +32,7 @@
 
 ### Service exchanges recording
 
-As a SOA Administrator/Archiect...
+As a SOA Administrator/Architect...
 
 1. GIVEN that I have a complete model of my services (and the services I use) in EasySOA
   * AND I need to gather exchanges to set up request/response validation tests
@@ -103,11 +103,21 @@ As an architect...
   
 ## <a name="3"></a>UI requirements
 
-* 
+* Services browsing
+* Scaffolded service client
+* Services validation
+  * Service selection
+  * Validators selection & configuration
+  * Validation scheduling
+  * Notifications configuration
+  * Valdiation reports & mail notifications
+* Validation dashboard (view the state of the services)
 
 ## <a name="4"></a>Model requirements
 
-TODO
+We need to be able to store:
+
+* 
 
 ## <a name="5"></a>Model interactions
 
