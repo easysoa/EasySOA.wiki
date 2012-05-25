@@ -1,4 +1,3 @@
-
 ## Monitoring architecture
 
 ### Goals
@@ -16,7 +15,7 @@ We have three alternatives for the monitoring authentication system:
 
 #### Single sign on 
 
-The first one is to implement a single sign on for the entire System.
+For a unique authentication provider for all services. This could be possible using a nodejs application proxy.
 
 #### Database based
 
