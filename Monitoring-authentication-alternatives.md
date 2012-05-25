@@ -9,9 +9,7 @@ This page talks about the monitoring authentication provided by our system and t
 
 There is three alternatives envisaged for the monitoring authentication system.
  
-### The alternatives
-
-The good news about Nuxeo Oauth architecture is that the user doesn't have to log himself in The Rails Application and Nuxeo. He should only logged in our Rails Application. 
+### Three alternatives
 
 We have three alternatives for the monitoring authentication system: 
 
@@ -31,3 +29,4 @@ The third alter alternative is a little bit like the second one except the fact 
 ![zzzzz](third_alternative_for_monitoring_authentication_system.png)
 
 There is some important step which are not mentioned in this schema. After the fourth step the Controller save the request token in the user session and it  does the same after the sixth step with the access token.
+This method is on the top of the three because it allows the user to use both system with only one authentication.
