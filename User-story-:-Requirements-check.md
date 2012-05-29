@@ -1,5 +1,5 @@
 
- * NOTE MKA Architectural requirement = validation must be available for EasySOA light developments, EasySOA Integration developments
+
  
  ## AXXX (rather EasiFab or CXXXXX) - requirements check
 As an SOA business architect / "product owner",
@@ -33,3 +33,5 @@ As a platform operator,
 * (for design stuff ?) when anything changes in the model, including additional / requirements
 * (for impl stuff ?) after / in CI (Jenkins) or scheduled sanity check (Nuxeo)
 * (for runtime stuff !) reactively in MonitoringProxy / Jasmine and evaluated state updated to EasySOA
+
+* NOTE MKA Architectural requirement = validation must be available for EasySOA light developments, EasySOA Integration developments, External services

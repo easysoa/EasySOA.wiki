@@ -4,36 +4,41 @@
 
 Below is a list of all model entities and their related properties/relations with other entities
 
+## Transversal
+
+* **Organization**
+  * Name
+  * Users
+  * *Relations*
+    * Provided services/clients
+    * Consumed endpoints
+  
 ## Design
 
 * **Requirements** 
   * Name
-  * Business design requirements `(Deserves a specific doctype?)`
-  * Technical architecture requirements `(Deserves a specific doctype?)`
-  * *Systems and Services impacted by the requirements*
+  * *Relations*
+    * Contained requirements documents
+* **RequirementsDocument** 
+  * Systems/Services/other impacted by the requirements
+  * Relevant user roles
 * **Service**
-  * ID (voir Endpoint)
   * Name
-  * *Service Provider*
-  * *SLR*
-  * *Deliverables that implement it*
-  * *Endpoints that make it available*
-  * Required Services (?)
-  * Additional documentation
+  * Attached files
+  * *Relations*
+    * Service provider (organization)
+    * Service implementation
+    * Required services
+    * Related requirements
 * **System**
   * Name
-  * *Related business design requirements*
-  * *Related technical architecture requirements*
-  * *Related services*
-  * *User roles to which the system is of interest*
-* **Provider**
-  * Name
-  * Whether the provider is external (not managed by the EasySOA instance)
-  * *(Provided Service(s)?)*
-* **SLR**
-  * Requirements documentation
-  * *Related Service*
-  * *Related Provider*
+  * Attached files
+  * Relevant user roles
+  * *Relations*
+    * Related requirements
+    * Contents (services/deliverables/endpoints/etc.)
+* **ManagedSystem**
+  * System generation rules
 
 ## Implementation
 
@@ -48,6 +53,7 @@ Below is a list of all model entities and their related properties/relations wit
   * Technical requirements 
   * Developer documentation
   * Deployment recipes
+* **ServiceImplementation**
 
 ## Deployment
 
