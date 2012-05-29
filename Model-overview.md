@@ -10,7 +10,7 @@ The registry arborescence is made to reflect the different aggregations : Applic
 
 ## Source code
 
-The main part of the document types creation is made by [XML contributions](http://doc.nuxeo.com/display/NXDOC/Component+model+overview) to Nuxeo. They are located in [resources folder](https://github.com/easysoa/easysoa-model-demo/tree/master/plugins/easysoa-model-demo-core/src/main/resources) of the **easysoa-model-core-demo** bundle.
+The main part of the document types creation is made by [XML contributions](http://doc.nuxeo.com/display/NXDOC/Component+model+overview) to Nuxeo. They are located in [resources folder](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry/easysoa-registry-core/src/main/resources) of the **easysoa-model-core-demo** bundle.
 
 In particular, the `schemas/` folder contains XSD files that declare "document schemas" (a group of reusable document properties): you will find there the complete list of the custom document properties. You may also want to check the `OSGI-INF/core-type-contrib.xml` file.
 
