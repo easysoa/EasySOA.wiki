@@ -2,9 +2,26 @@
 
     <<< Back to [[Final soa model design]]
 
-**EasySOA Integration: Smart Travel scenario**
+## Summary
 
-**Goal**: To design, implement and deploy a new "Smart Travel" application made from scratch. This is done by the intervention of 3 types of users: the Business architect, the Technical architect, and the Developer. Here, we simplify the process by assuming a basic V-model over one iteration.
+* <a href="#wiki-1">Introduction</a>
+* <a href="#wiki-2">User story with model interactions</a>
+
+## <a name="1"></a>Introduction
+
+* **Roles involved:** Business architect, Technical architect, Developer
+* **Goal**: 
+  * To help design, implement and deploy a new SCA application made from scratch.
+* **Features**:
+  * SOA cartography
+  * Documents storage
+  * Endpoints availability validation
+
+*(NOTE: = Smart Travel scenario)*
+
+## <a name="2"></a>User story with model interactions
+
+Here, we simplify the process by assuming a basic V-model over one iteration.
 
 ### 1. Business architect ![](https://github.com/easysoa/EasySOA/wiki/img/model/icondesign.png)
 
@@ -40,5 +57,3 @@
   * EasySOA checks that the **Service** is indeed made available at this **Endpoint**.
   * EasySOA also checks for the 3 SmartTravel **Service**'s dependencies: as they're considered "External", it will only check their presence by testing their URL *(XXX stored where?)*
 * The <u>deployment</u> phase is over, the environment is version-ed.
-
-

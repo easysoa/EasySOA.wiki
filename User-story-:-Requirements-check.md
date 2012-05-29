@@ -1,5 +1,4 @@
-
-
+    <<< Back to [[Final soa model design]]
  
  ## AXXX (rather EasiFab or CXXXXX) - requirements check
 As an SOA business architect / "product owner",

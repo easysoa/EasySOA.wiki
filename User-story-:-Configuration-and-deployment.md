@@ -13,7 +13,7 @@
 
 ## <a name="1"></a>Introduction
 
-* **Role involved:** SOA Architect, Administrator, Developer
+* **Roles involved:** SOA Architect, Administrator, Developer
 * **Goals**
   * Ease the management of the client-side web services routing configuration
   * Monitor the required web services to detect changes
