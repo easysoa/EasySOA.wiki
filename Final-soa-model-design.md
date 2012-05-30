@@ -35,7 +35,7 @@
 [[User story : Configuration and deployment]] <i>(todo)</i><br />
 <br />
 <b>Full model</b><br />
-[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png]]<br />
+[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png]]<br />
 [[Full model design choices]]<br />
 [[Core model types & properties]] <i>(outdated)</i>
 </td>

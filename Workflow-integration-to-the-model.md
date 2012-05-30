@@ -3,7 +3,7 @@ This page shows how the workflow data map to the general [EasySOA Core model](Fi
 Note: before even starting to talk about integration, it would be wise to define the point of the BPM aspect in EasySOA. This definition can be found on page [[EasySOA and workflow build process]] (this pages also provides some hints about the vocabulary).
 
 # Mapping
-As a reminder, [here](img/model/modelWIP.png) is the current version of the EasySOA Core model.
+As a reminder, [here](img/model/finalModel.png) is the current version of the EasySOA Core model.
 
 * **Workflow**: _ServiceClient_. A workflow can be seen as an "application" that "requires" services, since some of its activities consist in calling services.
 * **Business workflow diagram**: _RequirementsDocument_.
