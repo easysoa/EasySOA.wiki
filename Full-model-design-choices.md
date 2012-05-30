@@ -29,11 +29,13 @@ A specific class is defined for such documents so that:
 * These documents can be (at least in part) parsed to store relevant information that might help set up design validation.
 * RequirementsDocuments can be either business-oriented or technical, thus can be relevant to different user roles. The model stores this through _"TargetRoles"_, allowing to display the document differently (or even hide it) according to the user.
 
-Example: an SCA document should be imported as a technical document, that will:
+EXAMPLE: an SCA document should be imported as a technical document, that will:
 * Set the Architect & Developer roles to it ;
 * Create *Services* and make the document be attached to each one of them ;
 * Parse *Service* dependencies to allow for the validation of the services dependencies.
- 
+
+NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*.
+
 ### System / Managed System
 
 *Systems* are usually a set of *Services* that are relevant to certain *TargetRoles* (but more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*). Thanks to this generic definition, any user can build a system that make sense to him (an application, an API, etc.). They could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
