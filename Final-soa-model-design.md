@@ -29,7 +29,7 @@
 [[Further user stories]]<br />
 <br />
 <b>Integration user stories</b><br />
-[[User story : Application design, development & deployment]] <i>(+)</i><br />
+[[User story : App. design, development & deployment|User story : Application design, development & deployment]] <i>(+)</i><br />
 [[User story : Workflows]]<br />
 [[User stories : Service development and testing]]<br />
 [[User story : Configuration and deployment]]<br />
