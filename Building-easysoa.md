@@ -38,7 +38,7 @@ To have a running EasySOA, you can either build a [full release](https://github.
 
 * to have an EasySOA Registry server (Nuxeo), copy the built contents of easysoa-registry/nuxeo-packaging/target in your Nuxeo Platform's home directory
 * to run bits of FraSCAti-configured architecture (HTTP monitoring & mining features), run the right JUnit test with "pause"-like code (ex. "in.read()") in it among those under easysoa-proxy, see monitoring's [ProxyStarter](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/test/java/org/openwide/easysoa/test/ProxyStarter.java) example.
-* to run node.js parts (home page, service discovery by browsing...), go in easysoa-web and execute start-web.sh or start-web.bat.
+* to run node.js parts (home page, service discovery by browsing...), go in easysoa-web and execute start-web.sh or start-web.bat and then open in your browser the url http://localhost:8083/
 
 ## Testing
 
