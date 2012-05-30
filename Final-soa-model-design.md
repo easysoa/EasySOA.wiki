@@ -19,20 +19,20 @@
 </tr>
 <tr>
 <th>Core model design</th>
-<td><b>Core user stories</b><br />
-[[User story : SOA discovery & audit]]<br />
-[[User stories : Documentation & collaboration]] <i>(todo)</i><br />
-[[User story : Monitoring]] <i>(todo)</i><br />
-[[User story : Sanity check]]<br />
-[[User story : Requirements check]] <i>(todo)</i><br />
-[[User story : Service connectors]] <i>(todo)</i><br />
+<td><b>Core user stories</b> <i>(detail level)</i><br />
+[[User story : SOA discovery & audit]] <i>(++)</i><br />
+[[User stories : Documentation & collaboration]]<br />
+[[User story : Monitoring]]<br />
+[[User story : Sanity check]] <i>(++)</i><br />
+[[User story : Requirements check]]<br />
+[[User story : Service connectors]]<br />
 [[Further user stories]]<br />
 <br />
 <b>Integration user stories</b><br />
-[[User story : Application design, development & deployment]]<br />
-[[User story : Workflows]] <i>(todo)</i><br />
-[[User stories : Service development and testing]] <i>(todo)</i><br />
-[[User story : Configuration and deployment]] <i>(todo)</i><br />
+[[User story : Application design, development & deployment]] <i>(+)</i><br />
+[[User story : Workflows]]<br />
+[[User stories : Service development and testing]]<br />
+[[User story : Configuration and deployment]]<br />
 <br />
 <b>Full model</b><br />
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png]]<br />
