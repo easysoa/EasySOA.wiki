@@ -131,6 +131,7 @@ Netbeans, vim, emacs, notepad++...
 
 with a few useful plugins :
 
+* Poster
 * SOA Client for Firefox
 * REST Client for Firefox
 * Firebug
