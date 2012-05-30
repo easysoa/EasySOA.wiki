@@ -38,6 +38,8 @@ Example: an SCA document should be imported as a technical document, that will:
 
 *Systems* are usually a set of *Services* that are relevant to certain *TargetRoles* (but more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*). Thanks to this generic definition, any user can build a system that make sense to him (an application, an API, etc.). They could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
 
+*Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository.
+
 ### Service / Client
 
 The word *Service* stands for a definition of a web service, independently from its implementation or the endpoint where it will be deployed.
@@ -72,9 +74,13 @@ It is a good practice to make sure each implementation has someone responsible f
 
 ## <a name="3" />Deployment
 
-### Environment / DeployedDeliverable / Endpoint
+### Environment / DeployedDeliverable
 
 *DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if it is a *Client*), or one or more *Services*, each one being made available on one *Endpoint*.
+
+When *Deployables* are managed by EasySOA (i.e. handles deployment/start/stop/etc.), *DeployedDeliverables* allow to track the state of these *Deployables* (see *DeployedDeliverables.State*).
+
+### Endpoint
 
 An *Endpoint* can depend on other *Endpoints*: this relation serves as the storage of service dependencies. Not only the services dependencies are useful information as such, but also it might serve for the generation of [[User-story-:-Configuration-and-deployment|URLs configurations]] (URL lists as a .properties file for instance).
 
@@ -91,9 +97,9 @@ In either way, it results in having *Endpoints* depending on other *Endpoints*. 
 
 * It is simple
 * Several implementations of a *Service* might have different dependencies
-* It does not refrain from implementing any EasySOA feature. For example, if we want to develop a new implementation of an existing service, we can still ask which "service" to fork:
-  * First, the user has to choose a specific *DeployedDeliverable* (e.g. "Deployable that implements Service A from production"), making it enough information for EasySOA to retrieve which *Endpoints* are related and their dependencies.
-  * Once the service is forked, a *Endpoint* is created, that inherits the dependencies from production. The user can then change these dependencies to make them fit a development environment, for instance by replacing each required service with a mock. EasySOA can assist this step by suggesting other *Endpoints* that match the same *Services*.
+* It does not refrain from implementing any EasySOA feature. For example, if we want to develop a new implementation of an existing service, we can still ask provide forking:
+  * First, the user has to choose a specific *DeployedDeliverable* to fork (e.g. "Deployable that implements Service A from production"), making it enough information for EasySOA to retrieve which *Endpoints* will be published and their dependencies.
+  * Once the service is forked, one or more *Endpoint*s are created, that inherits the dependencies from production. The user can then change these dependencies to make them fit a development environment, for instance by replacing each required service with a mock. EasySOA can assist this step by suggesting, for each dependency, *Endpoints* that match the same *Services*.
 
 ### Organization (as Consumers)
 
