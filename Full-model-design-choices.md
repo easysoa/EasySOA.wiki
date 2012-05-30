@@ -82,7 +82,7 @@ When *Deployables* are managed by EasySOA (i.e. handles deployment/start/stop/et
 
 ### Endpoint
 
-An *Endpoint* can depend on other *Endpoints*: this relation serves as the storage of service dependencies. Not only the services dependencies are useful information as such, but also it might serve for the generation of [[User-story-:-Configuration-and-deployment|URLs configurations]] (URL lists as a .properties file for instance).
+An *Endpoint* can depend on other *Endpoints*: this relation serves as the storage of service dependencies. Not only the services dependencies are useful information as such, but also it might serve for the generation of [[URLs configurations|User-story-:-Configuration-and-deployment]] (URL lists as a .properties file for instance).
 
 **NOTE:** To make things clear, there are two things that need to be explained:
 
