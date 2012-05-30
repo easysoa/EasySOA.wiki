@@ -137,8 +137,11 @@ with a few useful plugins :
 * Firebug
 * let unused tabs sleep : [in Firefox 8](http://philikon.wordpress.com/2011/12/02/the-future-of-bartab/) or [before Firefox 4 (bartab)](https://addons.mozilla.org/en-US/firefox/addon/bartab/)
 * Poster
+
 ![fff](poster_header.png)
 
+
+![fff](poster_content.png)
 ### Others
 
 To help test services :
