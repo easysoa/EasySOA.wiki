@@ -1,6 +1,7 @@
     <<< Back to [[Final soa model design]]
  
- ## AXXX (rather EasiFab or CXXXXX) - requirements check
+## AXXX (rather EasiFab or CXXXXX) - requirements check
+
 As an SOA business architect / "product owner",
 * I want to check whether everything expected has been done (developed / tested? / deployed ??) and possibly metrics on its progress, so that I know what remains to do to meet the SOA requirements
 * and up to SLA requirements
@@ -15,7 +16,7 @@ As a platform operator,
 * I want to be notified of ... if my platform (monitoring-emitted SOA-level SLA events) doesn't meet requirements, so that I can improve it
 
 => requirements / expectations architecture
-    <<< Back to [[Final soa model design]]
+
 
 ### requirements / expectations architecture *TODO elsewhere ?*
 **expectations are rules** put in design phase (resp. impl or depl...), automated / using defaults / profiles or not, and checked later :

@@ -2,14 +2,8 @@
 
 ## Summary
 
-* **Requirements**
-  * <a href="#wiki-1">Introduction</a>
-  * <a href="#wiki-2">User story</a>
-  * <a href="#wiki-3">UI requirements</a>
-  * <a href="#wiki-4">Model requirements</a>
-* <a href="#wiki-5">Model interactions</a>
-* <a href="#wiki-6">XXXs: Missing information</a>
-* <a href="#wiki-7">(Draft)</a>
+* <a href="#wiki-1">Introduction</a>
+* <a href="#wiki-7">User story</a>
 
 ## <a name="1"></a>Introduction
 
@@ -31,29 +25,7 @@
     * Display warnings when a deployable should have been updated/deployed after a service change
   * **(XXX: Which features to support deployment goals?)**
   
-*(Note: C##### use case)*
-
-## <a name="2"></a>User story
-
-TODO
-
-## <a name="3"></a>UI requirements
-
-TODO
-
-## <a name="4"></a>Model requirements
-
-TODO
-
-## <a name="5"></a>Model interactions
-
-TODO
-
-## <a name="6"></a>XXXs: Missing information
-
-TODO
-
-## <a name="7"></a>Draft: CXXXXX - conf & deployment
+## <a name="7"></a>CXXXXX - conf & deployment
 
 ### props :
 *(test)* As a developer, I want to 
