@@ -33,6 +33,12 @@
 [[User story : Workflows]]<br />
 [[User stories : Service development and testing]]<br />
 [[User story : Configuration and deployment]]<br />
+**TODO** with Talend ESB / SOA
+<br />
+<b>Light user stories</b><br />
+**TODO** FraSCAti Studio / using Service Scaffolder UI / with monitoring / with Talend jobs / from Service use portal / for proxies (record / HTTP mining, fuse, monitoring / Jasmine, event subscribers)
+User story : Service event subscribers, for now see [[Service exchange event subscribers management]]<br />
+User story : POTL & RAD, for now see [[Survey: rapid application development]]
 <br />
 <b>Full model</b><br />
 [[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png]]<br />
