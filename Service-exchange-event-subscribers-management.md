@@ -105,8 +105,8 @@ This link is used to retrieve who added each web service in the EasySOA system.
 
 ### Authentication process
 
-The authentication process provided by the monitoring part of EasySOA is a two steps process. The first step is to authenticate the user in our sstem and the second step is to authenticate the user in Nuxeo via Oauth 1 protocol. So when a user try to connect himself in our system, he should enter his login and password in a form, after that he will be redirected to nuxeo authorize url to connect himself with his Nuxeo's account. This operation is crucial to be recognized by the system. This operation will link twice(EasySOA's account and Nuxeo'account) so the current_user should have the same username in both systems otherwise he will get an error:"Use he same user name for both Systems" and will be redirect to our loggin page.
+The authentication process provided by the monitoring part of EasySOA is a two steps process. The first step is to authenticate the user in our sstem and the second step is to authenticate the user in Nuxeo via Oauth 1 protocol. So when a user try to connect himself in our system, he should enter his login and password in a form, after that he will be redirected to nuxeo authorize url to connect himself with his Nuxeo's account. This operation is crucial to be recognized by the system. This operation will link twice(EasySOA's account and Nuxeo'account) so the current_user should have the same username in both systems otherwise he will get an error:"Use he same user name for both Systems" and will be redirect to our login page.
 
 ### UI flow process
 
-The next picture represent the Ui flow of the Authentication process. We can see all the step the user can do 
+The next picture represent the Ui flow of the Authentication process. We can see all the steps the user should process to be recognized by both systems.
