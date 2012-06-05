@@ -175,3 +175,5 @@
   * [[EasySOA and workflow build process]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
+
+## Prototype service event subscription UI
