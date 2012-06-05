@@ -16,13 +16,13 @@ Enter in the easysoamonitoringrails folder,
 
 Run this command:
 
-bundle install    This install all the needed gems.
+bundle install    _This install all the needed gems of the application_
 
-rake db:create    This will create a sqlite database in the db's folder of the application
+rake db:create    _This will create a sqlite database in the db's folder of the application_
 
-rake db:migrate   This will create all the tables needed subscriptions, users...
+rake db:migrate   _This will create all the tables needed subscriptions, users..._
 
-rake db:seed      This will insert some data in the tables previously created
+rake db:seed      _This will insert some data in the tables previously created_
 
 ## Configure Nuxeo 
 
@@ -40,7 +40,7 @@ Now your nuxeo is ready to share with the rails application.
 
 In the main application folder run the command:   
 
-thin start        This will launch a rails web server 
+thin start        _This will launch a rails web server_ 
 
 Use you prefer web browser to assecc this url http://localhost:3000/users/connexion
 
