@@ -50,6 +50,6 @@ if you are already registered in the application database, you will be redirect 
 
 ## Some speciications
 
-*Nuxeo should run at 8080
+#### Nuxeo should run at 8080
 
-*You should use the username for both application(Nuxeo and Rails application)
+* You should use the username for both application(Nuxeo and Rails application)
