@@ -48,8 +48,10 @@ Then enter login and password, this will redirect you to the nuxeo authorize url
 if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page, when the form completed and validate you will access to the welcome page.
 
 
-## Some speciications
+## Essentials Steps
+ 
+Nuxeo should run at 8080.
 
-#### Nuxeo should run at 8080
+You should use the same username for both applications (Nuxeo and Rails application).
 
-* You should use the username for both application(Nuxeo and Rails application)
+You should configure a oauth's consumer in nuxeo.
