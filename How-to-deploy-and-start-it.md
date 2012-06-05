@@ -23,9 +23,19 @@ rake db:seed      This will insert some data in the tables previously created
 
 Start nuxeo using the 8080's port. connect yourself as Administrator, then access to  
 'Admin Center' -> 'Oauth OpenSocial'->'Consumers' You add a new one 
-run this command:   
+
+Consumer Key	'bob'	
+Consumer Secret 'bob'
+Allow OAuth verifier check bypass	Yes	
+Enabled                 Yes
+	
+The nuxeo is read to share with the application
+
+Let's run the application, in main application folder run the command:   
+
 thin start        This will launch a rails web server 
 
-Go on this url localhost:3000/users/connexion
+Go on http://localhost:3000/users/connexion
+
 Then enter login and password, this will redirect you in the nuxeo authorize url, enter ou nuxeo's good information then you will be asked about the time you want your access token been available
 if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page, when the form completed and validate you will access to the welcome page.
