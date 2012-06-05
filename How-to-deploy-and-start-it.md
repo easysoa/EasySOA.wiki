@@ -1,5 +1,7 @@
 The first step you should do is installin ruby on rails in your computer. 
 
+## Requirements
+
 Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions in the readme file.
 
 When you finished the ruby installation, run the command 
