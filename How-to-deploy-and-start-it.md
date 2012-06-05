@@ -1,12 +1,12 @@
-The first step you should do is installin ruby on rails in your computer. 
+The first step you should do is installing ruby on rails Framework, and get Nuxeo.
 
 ## Install Ruby on Rails
 
-Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions in the readme file.
+Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions of the readme file.
 
 When you finished the ruby installation, run the command 
-sudo gem install rails #install the rails gems
-sudo gem install thin  #install thin server for start the application
+sudo gem install rails _install the rails gems_
+sudo gem install thin  _install thin server for start the application_
 
 ## Download and configure the application
 
@@ -46,3 +46,10 @@ Use you prefer web browser to assecc this url http://localhost:3000/users/connex
 
 Then enter login and password, this will redirect you to the nuxeo authorize url, enter ou nuxeo's good information then you will be asked about the time you want your access token been available
 if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page, when the form completed and validate you will access to the welcome page.
+
+
+## Some speciications
+
+*Nuxeo should run at 8080
+
+*You should use the username for both application(Nuxeo and Rails application)
