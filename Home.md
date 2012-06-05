@@ -177,3 +177,5 @@
   * [[FraSCAti Studio feedback]]
 
 ## Prototype service event subscription UI
+ * [[ How to deploy and start it ]]
+ * [[ how to use it in production]]
