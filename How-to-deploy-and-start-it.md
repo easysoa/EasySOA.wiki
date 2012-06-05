@@ -1,0 +1,28 @@
+
+The first step you should do is installin ruby on rails in your computer. 
+
+Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions in the readme file.
+
+When you finished the ruby installation, run the command 
+sudo gem install rails #install the rails gems
+sudo gem install thin  #install thin server for start the application
+
+Clone the git repository https://github.com/wilfried2006/easysoamonitoringrails.git
+ 
+Enter in the easysoamonitoringrails folder, 
+
+Run this command:
+
+bundle install    This install all the needed gems.
+rake db:create    This will create a sqlite database in the db's folder of the application
+rake db:migrate   This will create all the tables needed subscriptions, users...
+rake db:seed      This will insert some data in the tables previously created
+
+Start nuxeo using the 8080's port. connect yourself as Administrator, then access to  
+'Admin Center' -> 'Oauth OpenSocial'->'Consumers' You add a new one 
+run this command:   
+thin start        This will launch a rails web server 
+
+Go on this url localhost:3000/users/connexion
+Then enter login and password, this will redirect you in the nuxeo authorize url, enter ou nuxeo's good information then you will be asked about the time you want your access token been available
+if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page, when the form completed and validate you will access to the welcome page.
