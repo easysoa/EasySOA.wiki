@@ -1,12 +1,14 @@
 The first step you should do is installin ruby on rails in your computer. 
 
-## Requirements
+## Install Ruby on Rails
 
 Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions in the readme file.
 
 When you finished the ruby installation, run the command 
 sudo gem install rails #install the rails gems
 sudo gem install thin  #install thin server for start the application
+
+## Download and configure the application
 
 Clone the git repository https://github.com/wilfried2006/easysoamonitoringrails.git
  
@@ -22,22 +24,25 @@ rake db:migrate   This will create all the tables needed subscriptions, users...
 
 rake db:seed      This will insert some data in the tables previously created
 
+## Configure Nuxeo 
 
 Start nuxeo using the 8080's port. connect yourself as Administrator, then access to  
-'Admin Center' -> 'Oauth OpenSocial'->'Consumers' You add a new one 
+'Admin Center' -> 'Oauth OpenSocial'->'Consumers' then add a new one with these properties: 
 
 Consumer Key	'bob'	
 Consumer Secret 'bob'
 Allow OAuth verifier check bypass	Yes	
 Enabled                 Yes
 	
-The nuxeo is read to share with the application
+Now your nuxeo is ready to share with the rails application.
 
-Let's run the application, in main application folder run the command:   
+## Launch the application
+
+In the main application folder run the command:   
 
 thin start        This will launch a rails web server 
 
-Go on http://localhost:3000/users/connexion
+Use you prefer web browser to assecc this url http://localhost:3000/users/connexion
 
-Then enter login and password, this will redirect you in the nuxeo authorize url, enter ou nuxeo's good information then you will be asked about the time you want your access token been available
+Then enter login and password, this will redirect you to the nuxeo authorize url, enter ou nuxeo's good information then you will be asked about the time you want your access token been available
 if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page, when the form completed and validate you will access to the welcome page.
