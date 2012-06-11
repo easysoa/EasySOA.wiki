@@ -9,7 +9,8 @@ The [Nuxeo Installation Guide](http://doc.nuxeo.com/display/DMDOC/Nuxeo+DM+-+Ins
 * Make sure [Maven](http://maven.apache.org/download.html#Maven_2.2.1) is installed.
 * Run `mvn clean install` from the `easysoa-common` folder.
 * Run `mvn clean install` from the `easysoa-registry` folder.
-* Copy the `easysoa-registry/nuxeo-packaging/target` contents to the root of your Nuxeo folder.
+* Run `mvn clean install` from the `easysoa-registry-packaging` folder.
+* Copy the `easysoa-registry-packaging/target` contents to the root of your Nuxeo folder (more info on the packaging project [here](https://github.com/easysoa/EasySOA/tree/master/easysoa-registry-packaging)).
 
 ## With Buildr
 If you have set up a complete [Development Environment](Development Environment), you can also run, from the `easysoa-distribution` folder:
