@@ -1,3 +1,5 @@
+**CAUTION: THIS IS OUTDATED!** An update should come when the core model will be finalized.
+
 This page shows how the workflow data map to the general [EasySOA Core model](Final-soa-model-design).
 
 Note: before even starting to talk about integration, it would be wise to define the point of the BPM aspect in EasySOA. This definition can be found on page [[EasySOA and workflow build process]] (this pages also provides some hints about the vocabulary).
