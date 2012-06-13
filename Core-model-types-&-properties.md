@@ -8,8 +8,8 @@ Below is a list of all model entities and their related properties/relations wit
 
 * **Organization**
   * Name
-  * Users
   * *Relations*
+    * Related users
     * Provided services/clients
     * Consumed endpoints
   

@@ -35,6 +35,11 @@
 [[User story : Configuration and deployment]]<br />
 *TODO* with Talend ESB / SOA
 <br /><br />
+
+<b>Additional use cases</b><br />
+[[Use case : load balancing]]
+<br /><br />
+
 <b>Light user stories</b><br />
 *TODO* FraSCAti Studio / using Service Scaffolder UI / with monitoring / with Talend jobs / from Service use portal / for proxies (record / HTTP mining, fuse, monitoring / Jasmine, event subscribers)
 User story : Service event subscribers, for now see [[Service exchange event subscribers management]]<br />

@@ -2,14 +2,20 @@
 
 ## Summary
 
-* <a href="#wiki-1">Introduction</a>
-* <a href="#wiki-7">User story</a>
+* **Requirements**
+  * <a href="#wiki-1">Introduction</a>
+  * <a href="#wiki-2">User story</a>
+  * <a href="#wiki-3">UI requirements</a>
+  * <a href="#wiki-4">Model requirements</a>
+* <a href="#wiki-5">Model interactions</a>
+* <a href="#wiki-6">XXXs: Missing information</a>
+* <a href="#wiki-7">(Draft)</a>
 
 ## <a name="1"></a>Introduction
 
 * **Roles involved:** SOA Architect, Administrator, Developer
 * **Goals**
-  * Ease the management of the client-side web services routing configuration
+  * Ease the management of the client-side configuration of the web services routing
   * Monitor the required web services to detect changes
   * Ease the deployment of only part of an application
 * **Features**
@@ -18,14 +24,41 @@
       * Discovery
       * Properties import
     * Allow to use EasySOA-proxified URLs
-    * Make the file available through HTTP and editable online
-    * (LATER) Allow to deploy or commit the file
+    * Make the file available through HTTP and its configuration editable online
   * Detect services changes
-    * Send relevant notifications when a service depended on has changed
+    * Send relevant notifications when a service depended on has changed/is missing
     * Display warnings when a deployable should have been updated/deployed after a service change
   * **(XXX: Which features to support deployment goals?)**
   
-## <a name="7"></a>CXXXXX - conf & deployment
+## <a name="2"></a>User story
+
+### Context
+
+A company has a SOA for which the list of the URLs required by its Java web services is packaged in each JAR, through a .properties file.
+
+### Set up
+
+1. GIVEN
+  * WHEN
+  * THEN
+  
+### Service update
+
+1. GIVEN
+  * WHEN
+  * THEN
+
+## <a name="3"></a>UI requirements
+
+## <a name="4"></a>Model requirements
+
+## <a name="5"></a>Model interactions
+
+1. Blah
+
+## <a name="6"></a>XXXs: Missing information
+
+## <a name="7"></a>Draft: CXXXXX - conf & deployment
 
 ### props :
 *(test)* As a developer, I want to 
