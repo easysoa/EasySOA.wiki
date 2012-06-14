@@ -147,6 +147,7 @@
 
 ### Other components
 
+  * [[Running samples in development]]
   * [[Packaging Talend services samples]]
   * [[Create mock for WSDL web services]]
   * [[Service Exchange Event subscribers management]]
