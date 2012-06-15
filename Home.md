@@ -18,18 +18,18 @@
 <tr>
 <th>Service discovery</th>
 <td><code>At design time</code><br />[[Importing an SCA model]]</td>
-<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]], [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]], [[By classpath analysis|Discovery by classpath analysis]]</td>
+<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]], [[By classpath analysis|Discovery by classpath analysis]]</td>
 </tr>
 <tr>
 <th>Service registry</th>
+<td>[[Setting up the service registry]]</td>
 <td>[[Overview|The Service Registry]]</td>
 <td>[[Services monitoring dashboard]]</td>
-<td>[[Collaborative features]]</td>
 </tr>
 <tr>
 <th></th>
+<td>[[Collaborative features]]</td>
 <td>[[Runtime management]]</td>
-<td></td>
 <td></td>
 </tr>
 <tr>
@@ -44,14 +44,11 @@
 <td>[[SOA sanity check dashboard]]</td>
 <td></td>
 </tr>
-</table>
-
-### Launching specific components
-
-<table>
 <tr>
-<td>[[Setting up the service registry]]</td>
-<td>[[Setting up the discovery by browsing tool]]</td>
+<th>Event subscription</th>
+<td>[[Setting up the service event subscription UI]]</td>
+<td>[[Using the service event subscription UI in production]]</td>
+<td></td>
 </tr>
 </table>
 
@@ -176,7 +173,3 @@
   * [[EasySOA and workflow build process]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
-
-## Prototype service event subscription UI
- * [[How to deploy and start it]]
- * [[how to use it in production]]
