@@ -1,6 +1,6 @@
     <<< Back to [[Final soa model design]]
 
-In order to view the** EasySOA wireframe**:
+In order to view the **EasySOA wireframe**:
 
 * Prerequisites: Make sure you have [Node](http://nodejs.org/) installed
 * Get the EasySOA sources
