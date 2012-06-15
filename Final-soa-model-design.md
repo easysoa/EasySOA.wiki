@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <th>User interface</th>
-<td>[[View the EasySOA wireframe]]</td>
+<td>[[EasySOA wireframe]]</td>
 </tr>
 
 </table>
