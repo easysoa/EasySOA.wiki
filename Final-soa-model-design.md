@@ -31,6 +31,7 @@
 [[User story : Rapid application development]] (for now see [[Survey: rapid application development]])
 <br /><br />
 <b>Additional use cases</b><br />
+[[Workflow integration to the model]]<br />
 [[Use case : load balancing]]
 </td>
 </tr>
@@ -53,16 +54,12 @@
 </td>
 </tr>
 <tr>
-<th>Model integration</th>
-<td>[[Workflow integration to the model]]</td>
+<th>Nuxeo Content Model implementation</th>
+<td>[[Folder versioning]]</td>
 </tr>
 <tr>
 <th>REST API design</th>
 <td></td>
-</tr>
-<tr>
-<th>Nuxeo Content Model implementation</th>
-<td>[[Folder versioning]]</td>
 </tr>
 <tr>
 <th>User interface</th>
