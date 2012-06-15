@@ -43,11 +43,11 @@
 [[Core model types & properties]] <i>(Outdated)</i><br />
 [[Problems of the current model]]<br />
 <br />
-<b>Model v2012.05.30:</b> <br />
+<b>Model v2012.05.30</b> <br />
 [[Full model schema|img/model/model30.05/finalModel.png]]<br />
 [[Full model design choices (30.05)]]<br />
 <br />
-<b>Model v2012.04.11:</b><br />
+<b>Model v2012.04.11</b><br />
 [[Core model schema (April, 11)|img/model/codeCampGlobal.png]]<br />
 [[Core model specifications (April, 11)]]<br />
 [[Unadressed points of the April, 11 model]]
