@@ -11,7 +11,7 @@
 <tr>
 <th>April, 11 workshop<br /></th>
 <td>[[Core model specifications (April, 11)]]<br />
-[[Core model schema (April, 11)|http://github.com/easysoa/EasySOA/wiki/img/model/codeCampGlobal.png]]<br />
+[[Core model schema (April, 11)|img/model/codeCampGlobal.png]]<br />
 </td>
 <td>
 [[Unadressed points of the April, 11 model]]
@@ -46,7 +46,7 @@ User story : Service event subscribers, for now see [[Service exchange event sub
 User story : POTL & RAD, for now see [[Survey: rapid application development]]
 <br /><br />
 <b>Full model</b><br />
-[[Full model schema|http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png]]<br />
+[[Full model schema|img/model/finalModel.png]]<br />
 [[Full model design choices]]<br />
 [[Core model types & properties]] <i>(outdated)</i>
 </td>
