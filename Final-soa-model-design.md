@@ -4,11 +4,6 @@
 
 <table>
 <tr>
-<th></th>
-<th>Documentation</th>
-<th>Discussion</th>
-</tr>
-<tr>
 <th>Model studies</th>
 <td><b>Core user stories</b> <i>(detail level)</i><br />
 [[User story : SOA discovery & audit]] <i>(++)</i><br />
@@ -41,7 +36,7 @@
 </tr>
 <tr><th>Model design</th>
 <td>
-<b>Model v2012.06.15 (current)</b><br />
+<b><img src="img/icon/star.png" /> Model v2012.06.15 (current)</b><br />
 [[Core schema|img/model/model15.06/core.png]] | [[Validation extensions schema|img/model/model15.06/validation.png]] | [[Business extensions schema|img/model/model15.06/business.png]]<br />
 [[Full model design choices]]<br />
 [[Problems of the current model]]<br />
