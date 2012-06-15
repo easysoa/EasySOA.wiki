@@ -9,12 +9,13 @@ This page serves as a legend for the model schemas, explaining the choices behin
 ## Summary
 
 1. [Changes from the 30.05 version](#wiki-0)
-2. [Core model](#wiki-1)
+2. [Global directions](#wiki-0b)
+3. [Core model](#wiki-1)
   1. [Design](#wiki-11)
   2. [Implementation](#wiki-12)
   3. [Deployment](#wiki-13)
-3. [Validation extensions](#wiki-2)
-4. [Business extensions](#wiki-3)
+4. [Validation extensions](#wiki-2)
+5. [Business extensions](#wiki-3)
 
 # <a name="0" />Changes from the 30.05 version
 
@@ -27,6 +28,17 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 * *RequirementsTarget* is renamed to *SOANode*
 * *AbstractService* is renamed to *AbstractFunctionality*
+
+# <a name="0b" />Global directions
+
+## Nature of the core model contents
+
+* The core of the model stores *what exists* or *is planned to exist*, and as such is mainly centered on service implementations and endpoints. Service definitions are mainly here for the classification of these implementations/endpoints, i.e. to be able to know when several artifacts implement the same service.
+* Within EasySOA, information produced at design-time can be used to either:
+  * Provide documentation
+  * Help shape the SOA that is *planned to exist* (= implementations & production endpoints)
+  * Help the validation of *what exists* (this last feature is brought by extensions to the model).
+* The distinction between *what exists* and *what is planned* is a matter of life cycle of the model contents.
 
 # <a name="1" />Core model
 
