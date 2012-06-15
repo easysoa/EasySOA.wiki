@@ -39,12 +39,12 @@
 <b><img src="img/icon/star.png" /> Model v2012.06.15 (current)</b><br />
 [[Core schema|img/model/model15.06/core.png]] | [[Validation extensions schema|img/model/model15.06/validation.png]] | [[Business extensions schema|img/model/model15.06/business.png]]<br />
 [[Full model design choices]]<br />
+[[Core model types & properties]]<br />
 [[Problems of the current model]]<br />
 <br />
 <b>Model v2012.05.30:</b> <br />
 [[Full model schema|img/model/model30.05/finalModel.png]]<br />
-[[Full model design choices]]<br />
-[[Core model types & properties]]<br />
+[[Full model design choices (30.05)]]<br />
 <br />
 <b>Model v2012.04.11:</b><br />
 [[Core model schema (April, 11)|img/model/codeCampGlobal.png]]<br />
@@ -61,12 +61,12 @@
 <td></td>
 </tr>
 <tr>
-<th>Nuxeo Content Model impact</th>
+<th>Nuxeo Content Model implementation</th>
 <td>[[Folder versioning]]</td>
 </tr>
 <tr>
 <th>User interface</th>
-<td>[[UI mocks]]</td>
+<td>[[View the EasySOA wireframe]]</td>
 </tr>
 
 </table>
