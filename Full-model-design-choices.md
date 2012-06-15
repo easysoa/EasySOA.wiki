@@ -31,7 +31,7 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 # <a name="0b" />Global directions
 
-## Nature of the core model contents
+### Nature of the core model contents
 
 * The core of the model stores *what exists* or *is planned to exist*, and as such is mainly centered on service implementations and endpoints. Service definitions are mainly here for the classification of these implementations/endpoints, i.e. to be able to know when several artifacts implement the same service.
 * Within EasySOA, information produced at design-time can be used to either:
