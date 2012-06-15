@@ -18,37 +18,52 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 # <a name="0" />Changes from the 30.05 version
 
+* *Client* is renamed to *Software*, and its relations have been reworked to fix various flaws.
+* Changed the *Endpoints* dependency relation to a relation between an *EndpointsConsumer* and an *Endpoint*. An *EndpointConsumer* can either be a *Deliverable* (hard-coded dependency) or a *DeployedDeliverable* (configured dependency). It won't have much consequences in the EasySOA UI, but differs conceptually from the unverifiable idea of making *Endpoints* depend on each other.
+* Removed the *User* "responsibility" relation, for lack of precise needs
+* Extended *Validators* capabilities, by splitting them into *Runtime-*, *Source-* and *WebValidators*, that can be attached to most *SOANode* types.
+
+**Minor changes**
+
+* *RequirementsTarget* is renamed to *SOANode*
+* *AbstractService* is renamed to *AbstractFunctionality*
+
 # <a name="1" />Core model
 
 ## <a name="11" />Design
 
 ### System / Managed System
 
-*Systems* are usually a set of *Services* that are relevant to certain *TargetRoles* (but more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*). Thanks to this generic definition, any user can build a system that make sense to him (an application, an API, etc.). They could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
+*Systems* are usually an arbitrary set of *Services* that are relevant to certain user roles. But more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*, making them similar to the notion of folders. Thanks to this generic definition, any user can build a system that makes sense to him (an application, an API, etc.). These could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
 
-*Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository.
+*Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository. They can also be attached documentation that will then be attached to all children.
 
-### Service / Client
+### Service / Software
 
 The word *Service* stands for a definition of a web service, independently from its implementation or the endpoint where it will be deployed.
 
-The difference between *Services* and *Clients* is that clients cannot provide any web service. They are used to store, for example, "connectors" for developers, i.e. sources to ease the use of a web service ; they are also ideal to store Workflows that use web services, or even UIs over web services.
+The difference between *Services* and *Softwares* is that softwares cannot provide any web service. They are used to represent, for example, "connectors" for developers, i.e. sources to ease the use of a web service ; they are also ideal to store Workflows or even UIs that require web services.
 
-A distinction between *Services* and *Clients* is necessary to clarify the fact that no _Service_ or *Client* can depend on a *Client*. Aside from that, they are managed in a similar way (both have implementations, both can be deployed, etc.).
+The *Service* represents the design-level information of the web services: its primary purposes are to collaborate during the design phase, hold arbitrary functional documentation, and maintain a relation between all implementations of the same service. The core model is unable to store dependency requirements between services (e.g.: BPMN documents can be imported as part of the documentation, but it's information cannot be parsed and maintained within the model) ; this feature is added by further extensions to the model.
 
 ### Organization (as providers)
 
-We need to know which organization is responsible for a providing specific *Service*. It might be implemented as user groups, allowing to display the related Service differently if a user is part of the Provider group or not (= potential consumer).
+We need to know which organization is responsible for a providing specific *Service* or *System*. Organizations might be implemented as user groups, allowing to display the related feature differently if a user is part of the Provider group or not (= potential consumer).
 
 **NOTE:** Unlike with the CodeCamp version of the model, there is here only one entity for both providers and consumers. It make sense as a same organization can be provider for some services, while it is consumer of others. Provider/Consumers are *relations* rather than entities.
 
-* **Users**
+### SOANode
 
-Each *ServiceImplementation* should be attached to one or more *Users*, who will be responsible for it. These users do not necessarily have to be part of the *Organization* that provide the service, as another *Organization* might want, for instance, create a mock of a *Service* for internal needs.
+All types of *SOANodes* (Service, Software, Deliverable, ServiceImplementation, DeployedDeliverable, Endpoint, System) have in common:
 
-It is a good practice to make sure each implementation has someone responsible for it, as:
-* Anyone who wants to work with it will know who to talk to
-* The person in charge will be notified if something goes wrong (validation failure)
+* An ID
+* A name
+* The ability to have *RequirementsDocuments* attached
+* The ability to have any additional documentation attached
+* The ability to collaborate on them
+* Except System, a lifecycle state: Placeholder, Project, Validated
+
+NOTE: The "placeholder" state stands for any node that has been EasySOA created by anticipation, but do not exist yet at that time. For example, using a BPMN file to build the SOA structure will create placeholder *Endpoints* (among others) for the "production" environment.
 
 ## <a name="12" />Implementation
 
@@ -56,15 +71,15 @@ It is a good practice to make sure each implementation has someone responsible f
 
 One *Deliverable* matches one artifact, that can potentially be deployed by EasySOA (if the technology is supported), and can contain or not *ServiceImplementations*.
 
-*Deliverables* that do not implement an *AbstractService* (= _Service_ or _Client_) don't really have a use as part of the model, and should not be stored. In order to be able to deploy those too, we'll use the specificities of each supported technology during deployment: e.g. Maven POMs will be parsed when we want to deploy the dependencies, instead of storing these dependencies within the model.
+*Deliverables* that do not either implement or require web services don't really have a use as part of the model, and should not be stored. In order to be able to deploy those too, we'll use the specificities of each supported technology during deployment: e.g. Maven POMs will be parsed when we want to deploy the dependencies, instead of storing these dependencies within the model.
 
-NRegarding *Clients*: The name *ServiceImplementation* is a bit misleading as *Clients* can be implemented = can have a *ServiceImplementation*.
+While it is not an encouraged practice, *Deliverables* can contain hard-coded dependencies to *Endpoints*.
 
 ## <a name="13" />Deployment
 
 ### Environment / DeployedDeliverable
 
-*DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if it is a *Client*), or one or more *Services*, each one being made available on one *Endpoint*.
+*DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if it is a *Sofware*), or one or more *Services*, each one being made available on one *Endpoint*.
 
 When *Deployables* are managed by EasySOA (i.e. handles deployment/start/stop/etc.), *DeployedDeliverables* allow to track the state of these *Deployables* (see *DeployedDeliverables.State*).
 
@@ -74,20 +89,21 @@ An *Endpoint* can depend on other *Endpoints*: this relation serves as the stora
 
 **NOTE:** To make things clear, there are two things that need to be explained:
 
-1. The core of the model (i.e. not the green classes) aims at storing what is expected for the SOA. The main consequence of this is that *Endpoints* that are created do not necessarily exist nor match the expected service. The import of a SCA component, for instance, will generate several *Endpoints* and create relations between them without asking questions. Comparing what is *expected* to what is *actually* exposed is the role of the *Validators*.
+1. The core of the model aims at storing what is expected for the SOA. The main consequence of this is that *Endpoints* that are created do not necessarily exist nor match the expected service. The import of a SCA component, for instance, will generate several *Endpoints* and create relations between them without asking questions. Comparing what is expected to what is actually exposed is the role of the *Validators*.
 
 2. It is irrelevant here to store dependencies between *Services* (= service definitions). While these relations are conceptually interesting, in practice there are only two ways to make a service depend clearly on another:
 
 * Either by hard-coding this dependency in the *Deliverable*
-* Or by making it part of deployment parameters
+* Or by making it part of *DeployedDeliverable* deployment parameters
 
-In either way, it results in having *Endpoints* depending on other *Endpoints*. This might sound like a limitation, but this approach has several advantages:
+This is represented in the model by the fact that both classes extend *EndpointConsumer*. In either way, it results in having *Endpoints* depending on other *Endpoints*. This might sound like a limitation, but this approach has several advantages:
 
 * It is simple
-* Several implementations of a *Service* might have different dependencies
+* Several implementations of a *Service* might have different dependencies anyway
 * It does not refrain from implementing any EasySOA feature. For example, if we want to develop a new implementation of an existing service, we can still ask provide forking:
   * First, the user has to choose a specific *DeployedDeliverable* to fork (e.g. "Deployable that implements Service A from production"), making it enough information for EasySOA to retrieve which *Endpoints* will be published and their dependencies.
   * Once the service is forked, one or more *Endpoints* are created, that inherits the dependencies from production. The user can then change these dependencies to make them fit a development environment, for instance by replacing each required service with a mock. EasySOA can assist this step by suggesting, for each dependency, *Endpoints* that match the same *Services*.
+* Regarding the ability to store dependencies specified during design time (and to use these data for validation), see *ArchitectureRequirementsDocument + ArchitectureRequirementsValidator*.
 
 # <a name="3" />Validation extensions
 
@@ -95,9 +111,14 @@ In either way, it results in having *Endpoints* depending on other *Endpoints*. 
 
 The *Validators* allow to check the quality of *Services*. In other words, they compare what is expected to what is actually published on the SOA. For instance, their role is to tell if a specific *Endpoint* is actually online, if it matches its requirements, or if it remains consistent through time.
 
-*Validators* can either be set directly on an *Endpoint* or upstream, on *ServiceImplementations* or *Services*. The goal is simply to make it easier to attach a validator for all *Endpoints* of a *Service(Implementation)*, present or future.
+There are 3 types of validators:
+* *WebValidator*: validates an *Endpoint* thanks to HTTP requests
+* *SourcesValidator*: validates a *Deliverable* by parsing its sources
+* *RuntimeValidator*: validates a *DeployedDeliverable* by analyzing it's state during runtime 
 
-NOTE: There is no "AvailabilityValidator" as an *Endpoint* *should* be available in order to even validate it. The *Endpoint.SLM* data stores whether the *Endpoint* is online (+ the date of this information), but also the uptime level and possibly other things stored by either *Validators* or monitoring tools.
+NOTE: *WebValidators* can either be set directly on an *Endpoint* or upstream, on *ServiceImplementations* or *Services*. The goal is simply to make it easier to attach a validator for all *Endpoints* of a *Service(Implementation)*, present or future. Similar aggregation can be done with the other types of *Validators*.
+
+Remark: There is no "AvailabilityValidator", as an *Endpoint* *should* be available in order to even validate it. The *Endpoint.SLM* data stores whether the *Endpoint* is online (+ the date of this information), but also the uptime level and possibly other things captured by either *Validators* or monitoring tools.
  
 ### TestSuite / DataSet
 
@@ -120,10 +141,10 @@ A specific class is defined for such documents so that:
 * These documents can be (at least in part) parsed to store relevant information that might help set up design validation.
 * RequirementsDocuments can be either business-oriented or technical, thus can be relevant to different user roles. The model stores this through _"TargetRoles"_, allowing to display the document differently (or even hide it) according to the user.
 
-EXAMPLE: an SCA document should be imported as a technical document, that will:
+EXAMPLE: during the import of an SCA composite as a *RequirementsDocument*, EasySOA will:
 * Set the Architect & Developer roles to it ;
-* Create *Services* and make the document be attached to each one of them ;
-* Parse *Service* dependencies to allow for the validation of the services dependencies.
+* Create *Endpoints* and make sure the document is attached to each one of them ;
+* Parse *Endpoints* dependencies and store them within the *RequirementsDocument*, to allow for the validation of these dependencies.
 
 NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*.
 
