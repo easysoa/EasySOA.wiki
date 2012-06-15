@@ -40,7 +40,7 @@
 <b><img src="img/icon/star.png" /> Model v2012.06.15 (current)</b><br />
 [[Core schema|img/model/model15.06/core.png]] | [[Validation extensions schema|img/model/model15.06/validation.png]] | [[Business extensions schema|img/model/model15.06/business.png]]<br />
 [[Full model design choices]]<br />
-[[Core model types & properties]]<br />
+[[Core model types & properties]] <i>(Outdated)</i><br />
 [[Problems of the current model]]<br />
 <br />
 <b>Model v2012.05.30:</b> <br />
