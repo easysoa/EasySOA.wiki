@@ -5,11 +5,6 @@ This page lists all known issues of the [current model](https://github.com/easys
 ## Vocabulary
 
 * "System"/"ManagedSystem" naming? (unmanaged System = Folder?)
-* "ServiceImplementation" naming (as Clients can have ServiceImplementations)
-
-## Design issues
-
-* ServiceImplementation <--> User(s) : what about making Organizations be responsible for ServiceImpls? Or both?
 
 ## Missing parts
 
