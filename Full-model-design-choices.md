@@ -2,39 +2,25 @@
 
     <<< Back to [[Final soa model design]]
 
-This page serves as a legend for the [full model schema](http://github.com/easysoa/EasySOA/wiki/img/model/modelWIP.png), explaining the choices behind some parts of the model.
+This page serves as a legend for the model schemas, explaining the choices behind most parts of the model.
 
-<a href="http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png">
-<img src="http://github.com/easysoa/EasySOA/wiki/img/model/finalModel.png" width="900" />
-</a>
+* [Core model schema](img/model/model15.06/core.png) | [Validation extensions schema](img/model/model15.06/validation.png) | [Business extensions schema](img/model/model15.06/business.png)
 
 ## Summary
 
-* [Design](#wiki-1)
-* [Implementation](#wiki-2)
-* [Deployment](#wiki-3)
+1. [Changes from the 30.05 version](#wiki-0)
+2. [Core model](#wiki-1)
+  1. [Design](#wiki-11)
+  2. [Implementation](#wiki-12)
+  3. [Deployment](#wiki-13)
+3. [Validation extensions](#wiki-2)
+4. [Business extensions](#wiki-3)
 
-## <a name="1" />Design
+# <a name="0" />Changes from the 30.05 version
 
-### Requirements
+# <a name="1" />Core model
 
-Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for *RequirementsDocuments* (both business design and application architecture), and as a collaborative space to work on design-related topics.
-
-### RequirementsDocument
-
-Store design information related to one or more system(s)/service(s)/etc. Each document is produced as part of a *Requirements* set.
-
-A specific class is defined for such documents so that:
-* Each one of them can be independently linked to the anything that relate to it. For instance, a requirements document might affect several *Services*, or a whole *Deployable*, or several requirements can be attached, project after project, on the same *Service*.
-* These documents can be (at least in part) parsed to store relevant information that might help set up design validation.
-* RequirementsDocuments can be either business-oriented or technical, thus can be relevant to different user roles. The model stores this through _"TargetRoles"_, allowing to display the document differently (or even hide it) according to the user.
-
-EXAMPLE: an SCA document should be imported as a technical document, that will:
-* Set the Architect & Developer roles to it ;
-* Create *Services* and make the document be attached to each one of them ;
-* Parse *Service* dependencies to allow for the validation of the services dependencies.
-
-NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*.
+## <a name="11" />Design
 
 ### System / Managed System
 
@@ -50,13 +36,21 @@ The difference between *Services* and *Clients* is that clients cannot provide a
 
 A distinction between *Services* and *Clients* is necessary to clarify the fact that no _Service_ or *Client* can depend on a *Client*. Aside from that, they are managed in a similar way (both have implementations, both can be deployed, etc.).
 
-### Organization (as Providers)
+### Organization (as providers)
 
 We need to know which organization is responsible for a providing specific *Service*. It might be implemented as user groups, allowing to display the related Service differently if a user is part of the Provider group or not (= potential consumer).
 
 **NOTE:** Unlike with the CodeCamp version of the model, there is here only one entity for both providers and consumers. It make sense as a same organization can be provider for some services, while it is consumer of others. Provider/Consumers are *relations* rather than entities.
 
-## <a name="2" />Implementation
+* **Users**
+
+Each *ServiceImplementation* should be attached to one or more *Users*, who will be responsible for it. These users do not necessarily have to be part of the *Organization* that provide the service, as another *Organization* might want, for instance, create a mock of a *Service* for internal needs.
+
+It is a good practice to make sure each implementation has someone responsible for it, as:
+* Anyone who wants to work with it will know who to talk to
+* The person in charge will be notified if something goes wrong (validation failure)
+
+## <a name="12" />Implementation
 
 ### Deliverable / ServiceImplementation
 
@@ -66,15 +60,7 @@ One *Deliverable* matches one artifact, that can potentially be deployed by Easy
 
 NRegarding *Clients*: The name *ServiceImplementation* is a bit misleading as *Clients* can be implemented = can have a *ServiceImplementation*.
 
-### User
-
-Each *ServiceImplementation* should be attached to one or more *Users*, who will be responsible for it. These users do not necessarily have to be part of the *Organization* that provide the service, as another *Organization* might want, for instance, create a mock of a *Service* for internal needs.
-
-It is a good practice to make sure each implementation has someone responsible for it, as:
-* Anyone who wants to work with it will know who to talk to
-* The person in charge will be notified if something goes wrong (validation failure)
-
-## <a name="3" />Deployment
+## <a name="13" />Deployment
 
 ### Environment / DeployedDeliverable
 
@@ -103,13 +89,7 @@ In either way, it results in having *Endpoints* depending on other *Endpoints*. 
   * First, the user has to choose a specific *DeployedDeliverable* to fork (e.g. "Deployable that implements Service A from production"), making it enough information for EasySOA to retrieve which *Endpoints* will be published and their dependencies.
   * Once the service is forked, one or more *Endpoints* are created, that inherits the dependencies from production. The user can then change these dependencies to make them fit a development environment, for instance by replacing each required service with a mock. EasySOA can assist this step by suggesting, for each dependency, *Endpoints* that match the same *Services*.
 
-### Organization (as Consumers)
-
-When a Service is made available with a certain Service-Level Agreement, it is made from a *Provider* to a *Consumer*, on a specific *Endpoint*. That's what we decided to follow in the model, by attaching a *Consumer* to the *Endpoint* through an *SLA*.
-
-Organizations could be implemented as user groups, allowing members of each organization to gain access to the documentation of all *Endpoints* they consume.
-
-**NOTE:** Unlike with the CodeCamp version of the model, there is here only one entity for both providers and consumers. It make sense as a same organization can be provider for some services, while it is consumer of others. Provider/Consumers are *relations* rather than entities.
+# <a name="3" />Validation extensions
 
 ### Validators
 
@@ -124,3 +104,33 @@ NOTE: There is no "AvailabilityValidator" as an *Endpoint* *should* be available
 Thanks to *Endpoints* monitoring, we are available to store *RecordedDatasets* (= set of web service exchanges), which can be then reused for validation - either as-is, or after Templatization. TestSuites, as they only test (web-)Services), can only be run on *DeployedDeliverables*.
 
 While *RecordedDatasets* are stored at *Endpoint* level, we can make EasySOA ease their reuse for the testing of other implementations/deployments of the same *Service*.
+
+# <a name="4" />Business extensions
+
+### Requirements
+
+Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for *RequirementsDocuments* (both business design and application architecture), and as a collaborative space to work on design-related topics.
+
+### RequirementsDocument
+
+Store design information related to one or more system(s)/service(s)/etc. Each document is produced as part of a *Requirements* set.
+
+A specific class is defined for such documents so that:
+* Each one of them can be independently linked to the anything that relate to it. For instance, a requirements document might affect several *Services*, or a whole *Deployable*, or several requirements can be attached, project after project, on the same *Service*.
+* These documents can be (at least in part) parsed to store relevant information that might help set up design validation.
+* RequirementsDocuments can be either business-oriented or technical, thus can be relevant to different user roles. The model stores this through _"TargetRoles"_, allowing to display the document differently (or even hide it) according to the user.
+
+EXAMPLE: an SCA document should be imported as a technical document, that will:
+* Set the Architect & Developer roles to it ;
+* Create *Services* and make the document be attached to each one of them ;
+* Parse *Service* dependencies to allow for the validation of the services dependencies.
+
+NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*.
+
+### Organization (as Consumers)
+
+When a Service is made available with a certain Service-Level Agreement, it is made from a *Provider* to a *Consumer*, on a specific *Endpoint*. That's what we decided to follow in the model, by attaching a *Consumer* to the *Endpoint* through an *SLA*.
+
+Organizations could be implemented as user groups, allowing members of each organization to gain access to the documentation of all *Endpoints* they consume.
+
+**NOTE:** Unlike with the CodeCamp version of the model, there is here only one entity for both providers and consumers. It make sense as a same organization can be provider for some services, while it is consumer of others. Provider/Consumers are *relations* rather than entities.
