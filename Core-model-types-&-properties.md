@@ -4,6 +4,8 @@
 
 Below is a list of all model entities and their related properties/relations with other entities
 
+    WARNING: This page is outdated (information matches more or less the v2012.05.30 of the model)
+
 ## Transversal
 
 * **Organization**
