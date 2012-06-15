@@ -31,13 +31,13 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 # <a name="0b" />Global directions
 
-### Nature of the core model contents
+### Nature of the core model
 
 * The **core** of the SOA model stores *what must exist* and *what is planned to exist*.
   * Example 1: As soon as we start working on an service implementation, it can be created within the model. There might not be any code yet on it, but it is *planned to exist*.
   * Example 2: If an endpoint is stored within the model, it doesn't mean we're sure it's online, nor that we're sure that it actually exposes the service we expect. What we're storing is what the endpoint *must be*.
 * The **core** of the SOA model is centered on service implementations and endpoints. Service definitions are mainly here for the classification of these implementations/endpoints, i.e. to be able to know when several artifacts implement the same service.
-* The distinction between *what must exist* and *what is planned* is a matter of life cycle of the model contents.
+* The distinction between *what must exist* and *what is planned* is a matter of life cycle of the core model contents.
 
 ### Goals of validation
 
