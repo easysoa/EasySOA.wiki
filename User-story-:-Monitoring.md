@@ -16,3 +16,5 @@ As a production deployer of a high-end smarttravel reseller,
 => **model** allow several endpoints with different sla (& slm)
 
 => **TODO Q EasiFab** how does Design SLR map to Deployment SLA ?? (manual, rules, at what time...)
+
++ Jasmine
