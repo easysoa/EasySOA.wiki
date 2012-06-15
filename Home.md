@@ -159,7 +159,6 @@
 ## Specifications
   * **[[Final SOA model design]]**
   * **[[Final monitoring design]]**
-  * **[[Monitoring authentication alternatives]]**
 
 ## General discussion
   * [[Global Issues]]
@@ -168,6 +167,7 @@
   * [[EasySOA Light Architectural Issues]]
   * [[FraSCAti Architectural Issues]]
      * [[Frascati in Nuxeo Alternatives]]
+  * [[Monitoring authentication alternatives]]
   * [[List of prototyped features]]
   * [[EasySOA proxy use cases]]
   * [[Service use form mock]]
@@ -178,5 +178,5 @@
   * [[FraSCAti Studio feedback]]
 
 ## Prototype service event subscription UI
- * [[ How to deploy and start it ]]
- * [[ how to use it in production]]
+ * [[How to deploy and start it]]
+ * [[how to use it in production]]
