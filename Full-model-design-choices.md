@@ -19,7 +19,7 @@ This page serves as a legend for the model schemas, explaining the choices behin
 # <a name="0" />Changes from the 30.05 version
 
 * *Client* is renamed to *Software*, and its relations have been reworked to fix various flaws (mainly the "Client can have a ServiceImplemention" issue).
-* Changed the *Endpoints* dependency relation to a relation between an *EndpointsConsumer* and an *Endpoint*. An *EndpointConsumer* can either be a *Deliverable* (hard-coded dependency) or a *DeployedDeliverable* (configured dependency). It won't have much consequences in the EasySOA UI, but differs conceptually from the unverifiable idea of making *Endpoints* depend on each other.
+* Changed the *Endpoints* dependency relation to a relation between an *EndpointsConsumer* and an *Endpoint*. An *EndpointConsumer* can either be a *Deliverable* (hard-coded dependency) or a *DeployedDeliverable* (configured dependency). The reason for this is that it's almost impossible to tell if an *Endpoint* actually depends on another. For instance, if a *Deployable* exposes 2 *Endpoints* and consumes 1, we cannot be certain about how the consumed *Endpoint* was used: was it for the first exposed web service? the second? both/none? With the new mapping, we store data at a wider granularity, but at least we're certain of it's accuracy. In any case, this shouldn't have much consequences in the EasySOA UI, and will allow support for the worflow use case.
 * Removed the *User* "responsibility" relation, for lack of precise needs
 * Extended *Validators* capabilities, by splitting them into *Runtime-*, *Source-* and *WebValidators*, that can be attached to most *SOANode* types.
 
