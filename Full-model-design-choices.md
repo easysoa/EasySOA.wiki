@@ -14,6 +14,7 @@ This page serves as a legend for the model schemas, explaining the choices behin
   1. [Design](#wiki-11)
   2. [Implementation](#wiki-12)
   3. [Deployment](#wiki-13)
+  4. [Transversal](#wiki-14)
 4. [Validation extensions](#wiki-2)
 5. [Business extensions](#wiki-3)
 
@@ -23,6 +24,7 @@ This page serves as a legend for the model schemas, explaining the choices behin
 * Changed the *Endpoints* dependency relation to a relation between an *EndpointsConsumer* and an *Endpoint*. An *EndpointConsumer* can either be a *Deliverable* (hard-coded dependency) or a *DeployedDeliverable* (configured dependency). The reason for this is that it's almost impossible to tell if an *Endpoint* actually depends on another. For instance, if a *Deployable* exposes 2 *Endpoints* and consumes 1, we cannot be certain about how the consumed *Endpoint* was used: was it for the first exposed web service? the second? both/none? With the new mapping, we store data at a wider granularity, but at least we're certain of it's accuracy. In any case, this shouldn't have much consequences in the EasySOA UI, and will allow support for the worflow use case.
 * Removed the *User* "responsibility" relation, for lack of precise needs
 * Extended *Validators* capabilities, by splitting them into *Runtime-*, *Source-* and *WebValidators*, that can be attached to most *SOANode* types.
+* Refactored the *RequirementsDocuments*-related part ; notably, the *Requirements* type is now merged with *System*.
 
 **Minor changes**
 
@@ -49,12 +51,6 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 ## <a name="11" />Design
 
-### System / Managed System
-
-*Systems* are usually an arbitrary set of *Services* that are relevant to certain user roles. But more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*, making them similar to the notion of folders. Thanks to this generic definition, any user can build a system that makes sense to him (an application, an API, etc.). These could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
-
-*Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository. They can also be attached documentation that will then be attached to all children.
-
 ### Service / Software
 
 The word *Service* stands for a definition of a web service, independently from its implementation or the endpoint where it will be deployed.
@@ -69,18 +65,6 @@ We need to know which organization is responsible for a providing specific *Serv
 
 **NOTE:** Unlike with the CodeCamp version of the model, there is here only one entity for both providers and consumers. It make sense as a same organization can be provider for some services, while it is consumer of others. Provider/Consumers are *relations* rather than entities.
 
-### SOANode
-
-All types of *SOANodes* (Service, Software, Deliverable, ServiceImplementation, DeployedDeliverable, Endpoint, System) have in common:
-
-* An ID
-* A name
-* The ability to have *RequirementsDocuments* attached
-* The ability to have any additional documentation attached
-* The ability to collaborate on them
-* Except System, a lifecycle state: Placeholder, Project, Validated
-
-NOTE: The "placeholder" state stands for any node that has been EasySOA created by anticipation, but do not exist yet at that time. For example, using a BPMN file to build the SOA structure will create placeholder *Endpoints* (among others) for the "production" environment.
 
 ## <a name="12" />Implementation
 
@@ -91,6 +75,7 @@ One *Deliverable* matches one artifact, that can potentially be deployed by Easy
 *Deliverables* that do not either implement or require web services don't really have a use as part of the model, and should not be stored. In order to be able to deploy those too, we'll use the specificities of each supported technology during deployment: e.g. Maven POMs will be parsed when we want to deploy the dependencies, instead of storing these dependencies within the model.
 
 While it is not an encouraged practice, *Deliverables* can contain hard-coded dependencies to *Endpoints*.
+
 
 ## <a name="13" />Deployment
 
@@ -122,6 +107,38 @@ This is represented in the model by the fact that both classes extend *EndpointC
   * Once the service is forked, one or more *Endpoints* are created, that inherits the dependencies from production. The user can then change these dependencies to make them fit a development environment, for instance by replacing each required service with a mock. EasySOA can assist this step by suggesting, for each dependency, *Endpoints* that match the same *Services*.
 * Regarding the ability to store dependencies specified during design time (and to use these data for validation), see *ArchitectureRequirementsDocument + ArchitectureRequirementsValidator*.
 
+
+## <a name="14" />Transversal
+
+### Document
+
+A *Document* stores information related to one or more system(s)/service(s)/etc. A specific class is defined for documents because:
+* Each one of them should be independently linked to the anything that relate to it. For instance, a document might affect several *Services*, or a whole *Deployable* ; or several documents can be attached, project after project, on the same *Service*.
+* *Documents* can be either business-oriented or technical, thus can be relevant to different user roles. The target roles should be defined during document creation, allowing to display the document differently (or even hide it) according to the user.
+
+### System / Managed System
+
+*Systems* are usually an arbitrary set of *Services* that are relevant to certain user roles. But more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*, making them similar to the notion of folders. Thanks to this generic definition, any user can build a system that makes sense to him (an application, an API, etc.). These could even be generated, like media players' automatic playlists (thus the *ManagedSystems*).
+
+*Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository. They can also be attached documentation that will then be attached to all children.
+
+**Example: "Requirements system"** = Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for *RequirementsDocuments* (both business design and application architecture), and as a collaborative space to work on design-related topics.
+
+### SOANode
+
+All types of *SOANodes* (Service, Software, Deliverable, ServiceImplementation, DeployedDeliverable, Endpoint, System) have in common:
+
+* An ID
+* A name
+* The ability to have *RequirementsDocuments* attached
+* The ability to have any additional documentation attached
+* The ability to collaborate on them
+* Except System, they have a lifecycle state: Placeholder, Project, Validated
+
+NOTE: The "placeholder" state stands for any node that has been EasySOA created by anticipation, but do not exist yet at that time. For example, using a BPMN file to build the SOA structure will create placeholder *Endpoints* (among others) for the "production" environment.
+
+
+
 # <a name="3" />Validation extensions
 
 ### Validators
@@ -145,25 +162,16 @@ While *RecordedDatasets* are stored at *Endpoint* level, we can make EasySOA eas
 
 # <a name="4" />Business extensions
 
-### Requirements
-
-Set of documents that describe the design of a set of additions/changes to the SOA. Serves as a space of storage for *RequirementsDocuments* (both business design and application architecture), and as a collaborative space to work on design-related topics.
-
 ### RequirementsDocument
 
-Store design information related to one or more system(s)/service(s)/etc. Each document is produced as part of a *Requirements* set.
-
-A specific class is defined for such documents so that:
-* Each one of them can be independently linked to the anything that relate to it. For instance, a requirements document might affect several *Services*, or a whole *Deployable*, or several requirements can be attached, project after project, on the same *Service*.
-* These documents can be (at least in part) parsed to store relevant information that might help set up design validation.
-* RequirementsDocuments can be either business-oriented or technical, thus can be relevant to different user roles. The model stores this through _"TargetRoles"_, allowing to display the document differently (or even hide it) according to the user.
+*RequirementsDocuments*  have additional functionality compared to simple *Documents*: these documents can be (at least in part) parsed to store relevant information that might help set up validation features.
 
 EXAMPLE: during the import of an SCA composite as a *RequirementsDocument*, EasySOA will:
 * Set the Architect & Developer roles to it ;
 * Create *Endpoints* and make sure the document is attached to each one of them ;
 * Parse *Endpoints* dependencies and store them within the *RequirementsDocument*, to allow for the validation of these dependencies.
 
-NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*.
+NOTE: If a *RequirementsDocument* is attached to a *Service*, it will also be visible to all *ServiceImplementations/Endpoints* of this *Service*. Idem for *Systems*/*Deliverables*/*DeployedDeliverables*.
 
 ### Organization (as Consumers)
 

@@ -12,3 +12,5 @@ Goals:
 * Assuming EasySOA is in charge of the deployment of all services, 
 
 ## Requirements
+
+
