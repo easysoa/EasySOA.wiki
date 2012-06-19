@@ -55,7 +55,7 @@ This page serves as a legend for the model schemas, explaining the choices behin
 
 The word *Service* stands for a definition of a web service, independently from its implementation or the endpoint where it will be deployed.
 
-The word *Software* stands for a software brick (or brick application) whose supporting technology may not have been determined, but is known to be homogeneous. For example, a *Software* in EasySOA may not be implemented using both PHP and Java code. If it is, then the *Software* should be modeled as a *System* which contains two software bricks.
+The word *Software* stands for a software component (or brick application) whose supporting technology may not have been determined, but is known to be homogeneous. For example, a *Software* in EasySOA may not be implemented using both PHP and Java code. If it is, then the *Software* should be modeled as a *System* which contains two software components.
 
 The main difference between *Services* and *Software* is that software bricks cannot provide any web service. They are used to represent, for example, "connectors" for developers, i.e. sources to ease the use of a web service ; they are also ideal to store Workflows or even UIs that require web services.
 
