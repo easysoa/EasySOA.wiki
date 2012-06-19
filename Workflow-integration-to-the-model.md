@@ -6,6 +6,7 @@ Note: before even starting to talk about integration, it would be wise to define
 As a reminder, [here](img/model/finalModel.png) is an up-to-date version of the EasySOA Core model. This mapping is based on the 2012/06/15 version.
 
 * **Workflow**: _Software_. A workflow can be seen as an "application" whose only specific feature is the way it is modeled/implemented.
+* **Sub-workflow**: _Software_. Sub-workflows are workflows themselves.
 * **Business workflow diagram**: Attachment (property, content stream, domain-specific object, ... ?) to the _Software_.
 * **Technical workflow diagram**: Same as Business workflow diagram.
 * **Executable workflow**: _Deliverable_.
