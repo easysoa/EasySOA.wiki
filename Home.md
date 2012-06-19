@@ -156,6 +156,7 @@
 ## Specifications
   * **[[Final SOA model design]]**
   * **[[Final monitoring design]]**
+  * **[[EasySOA 1.0 specs]]**
 
 ## General discussion
   * [[Global Issues]]
