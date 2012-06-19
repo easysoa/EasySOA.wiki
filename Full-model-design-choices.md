@@ -57,7 +57,7 @@ The word *Service* stands for a definition of a web service, independently from 
 
 The word *Software* stands for a software component (or brick application) whose supporting technology may not have been determined, but is known to be homogeneous. For example, a *Software* in EasySOA may not be implemented using both PHP and Java code. If it is, then the *Software* should be modeled as a *System* which contains two software components.
 
-The main difference between *Services* and *Software* is that software bricks cannot provide any web service. They are used to represent, for example, "connectors" for developers, i.e. sources to ease the use of a web service ; they are also ideal to store Workflows or even UIs that require web services.
+The main difference between *Services* and *Software* is that software components cannot provide any web service. They are used to represent, for example, "connectors" for developers, i.e. sources to ease the use of a web service ; they are also ideal to store Workflows or even UIs that require web services.
 
 The *Service* represents the design-level information of the web services: its primary purposes are to collaborate during the design phase, hold arbitrary functional documentation, and maintain a relation between all implementations of the same service. The core model is unable to store dependency requirements between services (e.g.: BPMN documents can be imported as part of the documentation, but it's information cannot be parsed and maintained within the model) ; this feature is added by further extensions to the model.
 
