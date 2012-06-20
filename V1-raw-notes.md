@@ -1,14 +1,13 @@
 
+## the different levels (separation of concern) & how to link them :
 
----++ the different levels (separation of concern) & how to link them :
 (design) business : BusinessDesignReqDoc (?) ; output of conversation with end user ; will help make appear (business) services ; can be formalized using JWT
 (design) archi : Systems (components  / process...) (linking to BusinessDesignReqDoc), containing Softwares (dev / depl) and services, can be specified by ArchiReqDoc informally or formally ex. in SCA ; output of conversation with architect ; helps see what devs (impls / depls) are required for business reqs ; formalized business req can be refined so subparts can be mapped to archi dev atoms (impl / depl) ; NB. Software (instance and not where it's deployed) = how it maps to actual applications
 (design) infra : SLRReq ALSO HOSTINGREQDOC ? (helps see what servers are required)
 (disco'd actual) impl doc'd (auto & manual) : apidoc server ; disco'd itfs link to design (archi) services, idem for impls (and endpointConsumptions) to softwares
 (platform / infra / operation : how to run & monitor it ; ex. gicm : IT project doc solution goes in software "boxes" containing manuals TODO & "hardware" physical servers)
 
-
----+++ how (doc subset) features use the model
+### how (doc subset) features use the model
 webdisco in mysoa/env with additional system conf'd :
 * créé un endpoint d'id tech = env(prod or not)/url, dans env & lié dans les sytems, wsdl stocké sur l'Endpoint ainsi que ce qui en est extrait (besoins de validation ex. serviceName), orig web page, and extracted info useful for validation / mapping to Systems (ex. title can become tag used for explicit mapping to app System)
 
@@ -33,7 +32,7 @@ manual requirements doc :
 * infra specs
 
 
----+++ Questions
+## Questions
 - Question de l'implémentation des liens entre documents, notamment de l'appartenance d'un même document à plusieurs Systèmes. Faire plutôt des proxys "hard links" (comment faire ?) ou plutôt des relations ? voire une navigation virtuelles pour chaque hiérarchie de Systèmes ?
 - Versioning : lorsqu'un document est mis à jour, besoin de 'snapshoter' tous les Systèmes qui le contiennent (cf. discussion MKA/Tiry 14 mai)
 - Fonctionnalités "RequirementsTarget", "ValidationTarget" du modèle peut-être implémentables sous forme de Facets ?
@@ -43,7 +42,7 @@ manual requirements doc :
 
 
 
----++ document tree layout suggestions :
+## document tree layout suggestions :
 mysoa
     services/
     impls/
@@ -129,7 +128,7 @@ mysoa/
 
 
 
----+++ about (expectation) mappings, (disco'd) changes, validation
+### about (expectation) mappings, (disco'd) changes, validation
 mappings :
 "expectation" link between expected / approved design and actual discoveries, using resolved model element id or path, defines a validation rule (ex. for wsdl design : jaxws serviceimpl, endpoint, exchanges, test does all)
 how newly discovered things are mapped in Systems (ex. "all endpoints whose url start with http://myserver:8087 would go in MyServerSystem"), where they can be subject to automatic rules or explicit promotion to design
@@ -167,7 +166,7 @@ design =
 
 
 
----+++ (doc subset) functional
+### (doc subset) functional
 web disco :
 => creation of ENDPOINTS WITH THEIR OWN WSDL in execution context (to be chosen / chosen in session) = env, which can be promoted to a new (design) service or mapped to an existing one, idem for implem / code
 how to display web ? url & title, link to web / in web disco tool, small image / screenshot
