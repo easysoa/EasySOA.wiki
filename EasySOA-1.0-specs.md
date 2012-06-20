@@ -4,7 +4,7 @@
 <tr>
 <th>Specifications</th>
 <td>
-<a href="img/v1/model.png">Model schema</a><br />
+<img src="img/v1/model.png" /><br />
 [[Model specifications|V1 Model specifications]]<br />
 [[Functional specifications|V1 Functional specifications]]
 </td>
@@ -18,4 +18,4 @@
 </tr>
 </table>
 
-* [[V1 raw notes]]
+* [[Raw notes|1.0 raw notes]]

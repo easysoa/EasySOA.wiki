@@ -1,3 +1,5 @@
+    <<< Back to [[EasySOA 1.0 specs]]
+
 ## the different levels (separation of concern) & how to link them :
 
 * (design) business : BusinessDesignReqDoc (?) ; output of conversation with end user ; will help make appear (business) services ; can be formalized using JWT
