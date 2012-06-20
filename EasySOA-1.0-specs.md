@@ -18,4 +18,4 @@
 </tr>
 </table>
 
-* [[Raw notes|1.0 raw notes]]
+* [[Raw notes|V1 raw notes]]
