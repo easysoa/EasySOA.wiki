@@ -1,11 +1,10 @@
-
 ## the different levels (separation of concern) & how to link them :
 
-(design) business : BusinessDesignReqDoc (?) ; output of conversation with end user ; will help make appear (business) services ; can be formalized using JWT
-(design) archi : Systems (components  / process...) (linking to BusinessDesignReqDoc), containing Softwares (dev / depl) and services, can be specified by ArchiReqDoc informally or formally ex. in SCA ; output of conversation with architect ; helps see what devs (impls / depls) are required for business reqs ; formalized business req can be refined so subparts can be mapped to archi dev atoms (impl / depl) ; NB. Software (instance and not where it's deployed) = how it maps to actual applications
-(design) infra : SLRReq ALSO HOSTINGREQDOC ? (helps see what servers are required)
-(disco'd actual) impl doc'd (auto & manual) : apidoc server ; disco'd itfs link to design (archi) services, idem for impls (and endpointConsumptions) to softwares
-(platform / infra / operation : how to run & monitor it ; ex. gicm : IT project doc solution goes in software "boxes" containing manuals TODO & "hardware" physical servers)
+* (design) business : BusinessDesignReqDoc (?) ; output of conversation with end user ; will help make appear (business) services ; can be formalized using JWT
+* (design) archi : Systems (components  / process...) (linking to BusinessDesignReqDoc), containing Softwares (dev / depl) and services, can be specified by ArchiReqDoc informally or formally ex. in SCA ; output of conversation with architect ; helps see what devs (impls / depls) are required for business reqs ; formalized business req can be refined so subparts can be mapped to archi dev atoms (impl / depl) ; NB. Software (instance and not where it's deployed) = how it maps to actual applications
+* (design) infra : SLRReq ALSO HOSTINGREQDOC ? (helps see what servers are required)
+* (disco'd actual) impl doc'd (auto & manual) : apidoc server ; disco'd itfs link to design (archi) services, idem for impls (and endpointConsumptions) to softwares
+* (platform / infra / operation : how to run & monitor it ; ex. gicm : IT project doc solution goes in software "boxes" containing manuals TODO & "hardware" physical servers)
 
 ### how (doc subset) features use the model
 webdisco in mysoa/env with additional system conf'd :
@@ -43,12 +42,16 @@ manual requirements doc :
 
 
 ## document tree layout suggestions :
+
+```
 mysoa
     services/
     impls/
     envs/
         endpoints/
+```
 or:
+```
 mysoa
     business/ (services / expected / requirements & rules)
         interfaces ?!
@@ -101,8 +104,10 @@ mysoa
         design_bpmn
         construction_sca (dev)
         runtime_monitoring (talend ?)
+```
 or both!
 or:
+```
 mysoa/
     services/
         myservice linked to bps, impls, mainitf, deriveditfs ; NO services have no (business) meaning (besides tech) outside of bps
@@ -125,11 +130,13 @@ mysoa/
     samples/
         myRecordFsRepo
             "myexchangerecord1" linked to service(s) (& env ?)
-
+```
 
 
 ### about (expectation) mappings, (disco'd) changes, validation
+
 mappings :
+
 "expectation" link between expected / approved design and actual discoveries, using resolved model element id or path, defines a validation rule (ex. for wsdl design : jaxws serviceimpl, endpoint, exchanges, test does all)
 how newly discovered things are mapped in Systems (ex. "all endpoints whose url start with http://myserver:8087 would go in MyServerSystem"), where they can be subject to automatic rules or explicit promotion to design
 1. first covering discovery 2. promoted to design (or directly design import ?) & propertize (wsdl...) 3. other discoveries (update missing, update changed, new unknown => promote or approve if required ex. http & rights, new unknown with suggestions => link)
@@ -140,25 +147,26 @@ promotion to design (including for jwt business processes ?) ; rules :
 rediscovered thing changed / updated :
 * meaning rediscovered with same own / tech id ex. java class in maven project & repo, wsdl on same endpoint url + CONTEXT CONF ex. branch
 * changed against known or previous version :
-- for source itf module version (but not for SNAPSHOTs) or diff or hash or commit (including imported DTOs),
-- for source impl module version (but not for SNAPSHOTs) or diff or hash or commit (but not comprehensive unless including all deps),
-- for online wsdl diff or hash (including included xsd),
-- (??) for proxy-recorded exchange triggered by a driver because reponse assertions not valid anymore
+  * for source itf module version (but not for SNAPSHOTs) or diff or hash or commit (including imported DTOs),
+  * for source impl module version (but not for SNAPSHOTs) or diff or hash or commit (but not comprehensive unless including all deps),
+  * for online wsdl diff or hash (including included xsd),
+  * (??) for proxy-recorded exchange triggered by a driver because reponse assertions not valid anymore
 * automatic validation
 
 validation against design :
 *
 
 validation :
-easysoa's goal is to manage consistency between expected and actual
-externalisée pour l'intérieur des blackbox components : validation "deep" des modèles par EMF / OCL à distance sur Eclipse en server, ou entre interface java et implémentation java par build process
+* easysoa's goal is to manage consistency between expected and actual
+* externalisée pour l'intérieur des blackbox components : validation "deep" des modèles par EMF / OCL à distance sur Eclipse en server, ou entre interface java et implémentation java par build process
 
 rules :
 *
 * all services must have (at least) one impl
 
 validation ex code : maven plugin has conf of which (in addition to artifact id & group) System ("business" code, main vs test) it goes to, and service (itf or impl) code annotations to where it more precisely goes / maps (service vs handler, connector) (but could go in maven plugin conf also). Rules are on Systems (?? ex. at more one impl of service save for handler or test or ...), within which mappings are managed / listed. In EasySOA, artifact & serviceimpl/itf shows in a list of previous versions when changes where detected.
-there are explicit maps (to element or system id / path), "hard" maps (i.e. between itf & impl of the same code, or between endpoint & artifact coming from an integrated runtime platform) and "suggested / to be approved / on mapping validation dashboard" maps
+* there are explicit maps (to element or system id / path), "hard" maps (i.e. between itf & impl of the same code, or between endpoint & artifact coming from an integrated runtime platform) and "suggested / to be approved / on mapping validation dashboard" maps
+
 design =
 * what makes sense (for business) (so code classification systems would not be design but code-only ?!?)
 * & what's expected (rules & their configuration)
@@ -168,31 +176,31 @@ design =
 
 ### (doc subset) functional
 web disco :
-=> creation of ENDPOINTS WITH THEIR OWN WSDL in execution context (to be chosen / chosen in session) = env, which can be promoted to a new (design) service or mapped to an existing one, idem for implem / code
+* => creation of ENDPOINTS WITH THEIR OWN WSDL in execution context (to be chosen / chosen in session) = env, which can be promoted to a new (design) service or mapped to an existing one, idem for implem / code
 how to display web ? url & title, link to web / in web disco tool, small image / screenshot
-"error : no mappings for" list of endpoints => create mapping
+* "error : no mappings for" list of endpoints => create mapping
 
 code disco :
-=> creation of SERVICEIMPLEMENTATIONS WITH THEIR OWN CODE ITF in executable (?) context (main, main_server1, main_server2, ((junit) test(1, 2)) which...
+* => creation of SERVICEIMPLEMENTATIONS WITH THEIR OWN CODE ITF in executable (?) context (main, main_server1, main_server2, ((junit) test(1, 2)) which...
 how to display code ? class (service itf / impl) name & (annotated) signature, links to integrated svn(web), trac, sonar, eclipse, or ease integration in others (pluggable link)
 ("Choose a disco profile", default has all ex. jaxws/rs), we've found all that and suggest those mappings / promotes (=> what's a good ui for that ?? = list of suggested relations among modifs = mappings dashboard)
 ex. of suggestions : this impl is tagged "test" because in test, associated to a Service because itf (=> TODO jaxrs/ws <=> wsdl : transfo or only annots), therefore associated as one of its "tests" ; idem for "main", if 2 "main" then "conflict" unless "create new execution context" ex. prod1, prod2
-+ menu versioning : "(tree) version list, go back to previous one, save / minor version..."
-"error : no mappings for" list of impl => create mapping online or in code...
+* + menu versioning : "(tree) version list, go back to previous one, save / minor version..."
+* "error : no mappings for" list of impl => create mapping online or in code...
 
 TODO Q share or not : artifact repos, code repos, (design repos) (, disco sessions / networks). If share, could find / easier disco, but also sanity check ! If not, can apply user rights !
 
 monit disco :
-=> idem as web disco but with more exchanges, leading to examples / records / call count rather than wsdl
+* => idem as web disco but with more exchanges, leading to examples / records / call count rather than wsdl
 
 design / import disco :
-=> design / reqs docs & services / refs / apps
+* => design / reqs docs & services / refs / apps
 
 runtime (frascati, nuxeo) startup disco :
-=> as code + web (monit) disco
+* => as code + web (monit) disco
 
 runtime monit disco :
-=> SLA status
+* => SLA status
 
 interface ping :
 =>
@@ -200,13 +208,13 @@ interface ping :
 
 
 where are external services from ??
-=> "import external services from external soa at" easysoaUrl soaName/service(/impls(/env(s)(/endpoint(s)))) ("as" nonDefaultRoleAtExternalSoa / profile)
-(or "1. import (sync'd) external soa, 2. copy / paste as external service"
-& code annotations could define the "natural" / auto external soa where services are actually defined ex. Nuxeo's
-what if
-* implement external service ?
-* run external impl ?
-* consume external endpoint ?
+* => "import external services from external soa at" easysoaUrl soaName/service(/impls(/env(s)(/endpoint(s)))) ("as" nonDefaultRoleAtExternalSoa / profile)
+* (or "1. import (sync'd) external soa, 2. copy / paste as external service"
+* & code annotations could define the "natural" / auto external soa where services are actually defined ex. Nuxeo's
+* what if
+  * implement external service ?
+  * run external impl ?
+  * consume external endpoint ?
 
 env inheritance ?!? to allow ex. different test subEnvs...
 
@@ -234,22 +242,20 @@ TODO easysoa runtime model extends design time model like emfgen/ecore does NOT 
 TODO wf mapping : meta pour "qui est reponsable de quelle partie du modèle"
 
 
-
-
 service load balancer vs actual impl :
-same business itf (ex. wsdl), but different requirements / SLR (which could maybe go in wsdl on some platforms, but exposed ??) though they may not be auto accessed here
-so to help mapping : discovered impl (or endpoint...) matching this wsdl are mapped by default to actual impl bp rather than lb
+* same business itf (ex. wsdl), but different requirements / SLR (which could maybe go in wsdl on some platforms, but exposed ??) though they may not be auto accessed here
+* so to help mapping : discovered impl (or endpoint...) matching this wsdl are mapped by default to actual impl bp rather than lb
 
 same service with different...
-bp / req : ex. load balancer vs actual impl
-source : => branches of it
-tests : => profiles ??
-depl : => versions of it (possibly tagged or even branched)
-depld : runtime
+* bp / req : ex. load balancer vs actual impl
+* source : => branches of it
+* tests : => profiles ??
+* depl : => versions of it (possibly tagged or even branched)
+* depld : runtime
 
-disco context : easysoa must ease "how to use this service" and "how to map this disco'd ones on the design (known / approved)"
-manual : ex. web disco "in this appli (known in design)"
-auto : ex. code / depl disco "in this (sub)workflow (known in design)" or "maven module (known / generated from design)"
+* disco context : easysoa must ease "how to use this service" and "how to map this disco'd ones on the design (known / approved)"
+* manual : ex. web disco "in this appli (known in design)"
+* auto : ex. code / depl disco "in this (sub)workflow (known in design)" or "maven module (known / generated from design)"
 
 TODO validators (ex. wsdl known vs just disco) != validation dashboard (shows it, but also against "reference" services that are mapped or correlated using another algo on "all services" => these should become "all context services" gotten from nxql query param'd by the context params ex. system / software id that can be copied on service)
 
