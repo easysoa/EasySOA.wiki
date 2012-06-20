@@ -3,6 +3,8 @@
 <table>
 <tr>
 <th>Model</th>
-<td>[[Model schema|img/v1/model.png]]</td>
+<td>
+<a href="img/v1/model.png">Model schema</a><br />
+</td>
 </tr>
 </table>
