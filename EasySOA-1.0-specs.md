@@ -12,7 +12,7 @@
 <tr>
 <th>Implementation</th>
 <td>
-[[Model implementation suggestions|V1 Model implementation suggestions]]<br />
+[[Model implementation discussion|V1 Model implementation discussion]]<br />
 [[Architecture specifications|V1 Architecture specifications]]<br />
 </td>
 </tr>
