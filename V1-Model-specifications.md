@@ -10,9 +10,7 @@
 <img src="img/v1/model-small.png" />
 
 
-### <a name="1" />Design
-
-### Service / Software
+## <a name="1" />Design: Service/Software
 
 The word *Service* stands for a definition of a web service, independently from its implementation or the endpoint where it will be deployed.
 
@@ -22,9 +20,7 @@ The main difference between *Services* and *Software* is that software component
 
 The *Service* represents the design-level information of the web services: its primary purposes are to collaborate during the design phase, hold arbitrary functional documentation, and maintain a relation between all implementations of the same service. The core model is unable to store dependency requirements between services (e.g.: BPMN documents can be imported as part of the documentation, but it's information cannot be parsed and maintained within the model) ; this feature is added by further extensions to the model.
 
-### <a name="2" />Implementation
-
-### Deliverable / ServiceImplementation
+## <a name="2" />Implementation: Deliverable/ServiceImplementation
 
 One *Deliverable* matches one artifact, that can potentially be deployed by EasySOA (if the technology is supported), and can contain or not *ServiceImplementations*.
 
@@ -33,9 +29,9 @@ One *Deliverable* matches one artifact, that can potentially be deployed by Easy
 While it is not an encouraged practice, *Deliverables* can contain hard-coded dependencies to *Endpoints*.
 
 
-### <a name="3" />Deployment
+## <a name="3" />Deployment
 
-### Environment / DeployedDeliverable
+### Environment/DeployedDeliverable
 
 *DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if it is a *Sofware*), or one or more *Services*, each one being made available on one *Endpoint*.
 
