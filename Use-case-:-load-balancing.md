@@ -19,8 +19,8 @@ Goals:
   * 1 Deployable "LoadBalancer"
     * 1 DeployedDeployable on Production, that:
       * Exposes 1 "LoadBalancer" endpoint
-      * Depends on n "Underlying service" endpoints
+      * Depends on n "MyServiceCode" endpoints
       * *(EITHER not EasySOA-managed)* Has the mappings specified by import/by hand on the DeployedDeliverable
       * *(OR, EasySOA Integration)* Has the mappings specified by import/by hand on the DeployedDeliverable, with the mappings being used to configure the load-balancer
-      * 1 tailor-made ModelConstraint to make sure all endpoints we depend on are of the same Service
-      * 1 (scheduled) SLR Validator to check for the quality of the service
+      * 1 tailor-made ModelConstraint to make sure all endpoints we depend on are of the same implementation "MyServiceCode" of the Service
+      * 1 (scheduled) SLR Validator to check for the quality of the service 
