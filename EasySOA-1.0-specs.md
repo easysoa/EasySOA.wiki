@@ -4,7 +4,7 @@
 <tr>
 <th>Specifications</th>
 <td>
-![](img/v1/model.png)<br />
+[[Model schema|img/v1/model.png]]<br />
 [[Model specifications|V1 Model specifications]]<br />
 [[Functional specifications|V1 Functional specifications]]
 </td>
