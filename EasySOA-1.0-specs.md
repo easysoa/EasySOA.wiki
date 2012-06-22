@@ -6,14 +6,14 @@
 <td>
 [[Model schema|img/v1/model.png]]<br />
 [[Model specifications|V1 Model specifications]]<br />
-[[Functional specifications|V1 Functional specifications]]
+[[Functional specifications|V1 Functional specifications]]<br />
+[[Architecture specifications|V1 Architecture specifications]]
 </td>
 </tr>
 <tr>
 <th>Implementation</th>
 <td>
 [[Model implementation discussion|V1 Model implementation discussion]]<br />
-[[Architecture specifications|V1 Architecture specifications]]<br />
 </td>
 </tr>
 </table>
