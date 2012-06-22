@@ -52,9 +52,9 @@ A *Document* stores information related to one or more system(s)/service(s)/etc.
 * Each one of them should be independently linked to the anything that relate to it. For instance, a document might affect several *Services*, or a whole *Deployable* ; or several documents can be attached, project after project, on the same *Service*.
 * *Documents* can be either business-oriented or technical, thus can be relevant to different user roles. The target roles should be defined during document creation, allowing to display the document differently (or even hide it) according to the user.
 
-### System / Managed System
+### System / AutoSystem
 
-*Systems* are usually an arbitrary set of *Services* that are relevant to certain user roles. But more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*, making them similar to the notion of folders. Thanks to this generic definition, any user can build a system that makes sense to him (an application, an API, etc.).
+*Systems* are usually an arbitrary set of *Services* that are relevant to certain user roles. But more exactly, Systems can store anything such as *Services, Deployables* or even other *Systems*, making them similar to the notion of folders. Thanks to this generic definition, any user can build a system that makes sense to him (an application, an API, etc.). System hierarchies could even be generated, like media players' automatic playlists (thus the *AutoSystems*).
 
 *Systems* serve as the basis for the creation of various document hierarchies, as needed to explore the repository. They can also be attached documentation that will then be attached to all children.
 

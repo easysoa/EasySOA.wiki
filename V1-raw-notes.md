@@ -5,32 +5,39 @@
 * (design) business : BusinessDesignReqDoc (?) ; output of conversation with end user ; will help make appear (business) services ; can be formalized using JWT
 * (design) archi : Systems (components  / process...) (linking to BusinessDesignReqDoc), containing Softwares (dev / depl) and services, can be specified by ArchiReqDoc informally or formally ex. in SCA ; output of conversation with architect ; helps see what devs (impls / depls) are required for business reqs ; formalized business req can be refined so subparts can be mapped to archi dev atoms (impl / depl) ; NB. Software (instance and not where it's deployed) = how it maps to actual applications
 * (design) infra : SLRReq ALSO HOSTINGREQDOC ? (helps see what servers are required)
-* (disco'd actual) impl doc'd (auto & manual) : apidoc server ; disco'd itfs link to design (archi) services, idem for impls (and endpointConsumptions) to softwares
+* (disco'd actual) impl doc'd (auto & manual) : apidoc server ; disco'd itfs link to design (archi) services, idem for serviceimpls (and endpointConsumptions) to Softwares
 * (platform / infra / operation : how to run & monitor it ; ex. gicm : IT project doc solution goes in software "boxes" containing manuals TODO & "hardware" physical servers)
 
 ### how (doc subset) features use the model
-webdisco in mysoa/env with additional system conf'd :
-* créé un endpoint d'id tech = env(prod or not)/url, dans env & lié dans les sytems, wsdl stocké sur l'Endpoint ainsi que ce qui en est extrait (besoins de validation ex. serviceName), orig web page, and extracted info useful for validation / mapping to Systems (ex. title can become tag used for explicit mapping to app System)
+webdisco in mysoa/env with additional System(s) chosen online (ex. BusinessApplicationX corresponding to one (web) UI) :
+* créé un endpoint d'id tech = env(prod or not)/url, dans env & lié dans les Sytems, wsdl stocké sur l'Endpoint ainsi que ce qui en est extrait (besoins de validation ex. serviceName), orig web page url, and extracted info useful for LATER validation / mapping to Systems (ex. title can become tag used for explicit mapping to app System)
 
-code disco in mysoawebdisco with additional system conf'd :
-* both jaxws link to scmview / sonar
-* interface annotée jaxws crée un serviceimpl d'id tech deployable(maven plugin : mysoa/maven group+id+version)/package.Class), "prod" if src (rather than test), and extracted info useful for etc. (ex. maven repo) => if no prod/main impl, either external (provided by other organization or not yet done (by me) => a service can have several interfaces, one general and other derived ones only applicable in one world (ex. jaxws in java world) NOT TO TRANSLATE BETWEEN THEM MAGICALLY but to be a ble to use the best one when validating in a given world ex. java
-* impl annotée jaxws crée un serviceimpl d'id tech deployable(maven plugin : mysoa/maven group+id+version)/package.Class), "prod" if src (rather than test), and extracted info useful for etc. (ex. maven repo) => if prod/main, the repo's organization is the provider
+code disco in mysoawebdisco with additional system chosen in maven plugin conf (ex. SoftwareApplicationY corresponding to one SCM repo or top-level maven id, or MyPrototypes) :
+* LATER both jaxws itf & impl link to scmview / sonar
+* interface annotée jaxws crée un ServiceImpl d'id tech deployable(maven plugin : mysoa/maven group+id+version)/package.Class), "test" if src/test (rather than main), and extracted info useful for etc. (ex. maven repo) => if no prod/main impl, either external (provided by other organization or not yet done (by me) => a service can have several interfaces, one general and other derived ones only applicable in one world (ex. jaxws in java world) NOT TO TRANSLATE BETWEEN THEM MAGICALLY but to be a ble to use the best one when validating in a given world ex. java
+* impl annotée jaxws crée un serviceimpl d'id tech deployable(maven plugin : mysoa/maven group+id+version)/package.Class), "test" if src/test (rather than main), and extracted info useful for etc. (ex. maven repo) => if prod/main, the repo's organization is the provider
 
 autodoc :
 * disco in code (jaxws) or runtime (nuxeo), linked to impls / depl (like apidoc server)
 
 manual doc :
 * business / use case / (process) doc => on "business / use case / process" Systems that are explicitly linked (or from jwt) to (services or even endpoints or impls or envs)
-* tech user doc (ex. how to call service, samples) : attached to mainly impls (TODO Software ??)
+* tech user doc (ex. how to call service, samples) : attached to mainly impls (TODO Software ?? NO)
 * archi doc : on this archi's System
 * infra tech doc (ex. sla) : attached to env ?
-* end user doc (appli doc) : attached to Apps Systems with actuall app url, explicitly linked etc.
+* end user doc (appli doc) : attached to Apps Systems with actual app web UI url, explicitly linked etc.
 
 manual requirements doc :
 * business / use case / process (fct) : TODO from "different levels"
 * tech specs
 * infra specs
+
+
+## Vues
+business (process)
+archi
+impl
+env / executable / execution
 
 
 ## Questions

@@ -1,22 +1,30 @@
     <<< Back to [[EasySOA 1.0 specs]]
     
- ## Service registry
+## Service registry 
  
- ### Document hierarchies
+### Document hierarchies 
  
- * Business : Functional hierarchy
- * Architecture : By service-oriented architecture
- * Infrastructure : By servers
- * Platform : By deployed application server
+* Business : Functional hierarchy
+  * 
+* Architecture : By service-oriented architecture
+* Infrastructure : By servers
+* Platform : By deployed application server
  
- ## Discovery
+## Discovery
  
- ### Web discovery
+### Web discovery
  
- ### Code discovery
+* Discover Endpoints information (store WSDLs, the origin web page, title...)
  
- ### Runtime discovery
+### Code discovery
  
- ### Manual documentation
+* Discover Deployables & ServiceImplementation information
+  * By parsing JAX-RS annotations
+* Allows the registry to display links to either SCM web browser or Sonar
+* 
+ 
+### Runtime discovery
+ 
+### Manual documentation
  
  
