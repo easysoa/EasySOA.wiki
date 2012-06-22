@@ -5,7 +5,8 @@
 
 1. [Service registry](#wiki-1)
   1. [Document hierarchies](#wiki-11)
-  1. [Rights](#wiki-12)
+  2. [Rights](#wiki-12)
+  3. [Versioning](#wiki-13)
 2. [Discovery](#wiki-2)
   1. [Web discovery](#wiki-21)
   2. [Code discovery](#wiki-22)
@@ -29,7 +30,11 @@ An organization has / can have a self-centered viewpoint of a given soa it is in
 
 ### <a name="12" />Rights
  
-An organization might want to only have parts of its SOA exposed (for other people to use it), without wanting to share the rest (in read or at least write). So, any provider must be able to reuse/share/synchronize some of his documents with other Organizations.
+An organization might want to only have parts of its SOA exposed (for other people to use it), without wanting to share the rest (in read or at least write). In order to do that, any provider must be able to reuse/share/synchronize some of his documents with other Organizations.
+
+### <a name="13" />Versioning
+ 
+Versioning : lorsqu'un document est mis à jour, besoin de 'snapshoter' tous les Systèmes qui le contiennent.
 
 ## <a name="2" />Discovery
  
@@ -44,7 +49,7 @@ An organization might want to only have parts of its SOA exposed (for other peop
   * WSDL contents
   * Web paged where the service has been found
   * (+ anything that might be useful for further use by WebValidators)
-* *Build links between*
+* *Build links between:*
     * Endpoints & Applications (= Endpoints hierarchy), by reusing the source page title for instance
  
 ### <a name="22" />Code discovery
@@ -60,7 +65,7 @@ An organization might want to only have parts of its SOA exposed (for other peop
   * Deployable Maven ID / Mavel repository location
   * ServiceImpl Class name (+ file location in SCM/Sonar?)
   * ServiceImpl Relative URL path
-* Build links between:
+* *Build links between:*
     * Deployables & Services/Softwares, additionally store the service's Java interface there
   
 ### <a name="23" />Runtime discovery
