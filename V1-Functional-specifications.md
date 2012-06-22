@@ -3,17 +3,18 @@
 
 ## Summary
 
-1. Service registry
-  1. Document hierarchies
-2. Discovery
-  1. Web discovery
-  2. Code discovery
-  3. Runtime discovery
-  4. Manual documentation import
+1. [Service registry](#wiki-1)
+  1. [Document hierarchies](#wiki-11)
+  1. [Rights](#wiki-12)
+2. [Discovery](#wiki-2)
+  1. [Web discovery](#wiki-21)
+  2. [Code discovery](#wiki-22)
+  3. [Runtime discovery](#wiki-23)
+  4. [Manual documentation import](#wiki-24)
  
-## Service registry 
+## <a name="1" />Service registry 
  
-### Document hierarchies
+### <a name="11" />Document hierarchies
  
 #### Views for actor types
 
@@ -26,13 +27,13 @@
 
 An organization has / can have a self-centered viewpoint of a given soa it is involved in.
 
-### Rights
+### <a name="12" />Rights
  
 An organization might want to only have parts of its SOA exposed (for other people to use it), without wanting to share the rest (in read or at least write). So, any provider must be able to reuse/share/synchronize some of his documents with other Organizations.
 
-## Discovery
+## <a name="2" />Discovery
  
-### Web discovery
+### <a name="21" />Web discovery
 
 * Made possible by the **discovery by browsing tool.**
 
@@ -46,7 +47,7 @@ An organization might want to only have parts of its SOA exposed (for other peop
 * *Build links between*
     * Endpoints & Applications (= Endpoints hierarchy), by reusing the source page title for instance
  
-### Code discovery
+### <a name="22" />Code discovery
  
 * Made possible by **parsing an SCM repository**
   * Parse JAX-RS annotations
@@ -62,7 +63,7 @@ An organization might want to only have parts of its SOA exposed (for other peop
 * Build links between:
     * Deployables & Services/Softwares, additionally store the service's Java interface there
   
-### Runtime discovery
+### <a name="23" />Runtime discovery
 
 * Made possible by **classpath analysis**
   * Match classpath contents with Deployables (through their Maven IDs)
@@ -71,7 +72,7 @@ An organization might want to only have parts of its SOA exposed (for other peop
 
 * Discover links between an entironment's platform (= System), its DeployedDeliverables and the Deliverables.
  
-### Manual documentation import
+### <a name="24" />Manual documentation import
 
 * Ability to attach documents anywhere
 * Ability to specify the document type, making the document being available to different user types

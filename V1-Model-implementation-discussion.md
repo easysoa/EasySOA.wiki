@@ -3,7 +3,7 @@
 ## Summary
 
 1. [Model implementation alternatives](#wiki-1)
-  1. [Document tree layouts](#wiki-11)
+  1. [Documents linking](#wiki-11)
   2. [Document tree layouts](#wiki-12)
 1. [Additional questions to Nuxeo](#wiki-2)
 
@@ -96,8 +96,9 @@ mysoa
         construction_sca (dev)
         runtime_monitoring (talend ?)
 ```
-or both!
+
 or:
+
 ```
 mysoa/
     services/
