@@ -5,7 +5,7 @@
 1. [Model implementation alternatives](#wiki-1)
   1. [Document tree layouts](#wiki-11)
   2. [Document tree layouts](#wiki-12)
-1. [Questions générales](#wiki-2)
+1. [Additional questions to Nuxeo](#wiki-2)
 
 ## <a name="1" />Model implementation alternatives
   
@@ -15,14 +15,33 @@
 
 ### <a name="12" />Document tree layouts
 
+Two main alternatives for the actual document storage, which matches two ways to handle the 2 dimensions of the SOA: the level of detail (aggregation) & the document phase (design/impl/depl).
+
 ```
-mysoa
-    services/
-    impls/
-    envs/
-        endpoints/
+* SystemRoot
+  * System
+* Service
+  * ServiceImplementation
+    * Endpoint
+* Deliverable
+  * DeployedDeliverable
+* Software
+* Environment
 ```
 or:
+```
+* SystemRoot
+  * System
+* Service & Software
+* Deliverable
+  * ServiceImplementation
+* Environment
+  * DeployedDeliverable
+    * Endpoint
+```
+
+More detailed possibilities:
+
 ```
 mysoa
     business/ (services / expected / requirements & rules)
@@ -104,13 +123,20 @@ mysoa/
             "myexchangerecord1" linked to service(s) (& env ?)
 ```
 
+*Problem:* how to share documents / validation rules / notifications to all children documents? (e.g. a document attached to a Service must be made available to all Endpoints of the service)
 
+### SOA rights
 
-### <a name="13" />>Versioning
+In order to support the ability for a provider to share some of his data with his customers, there are two main options:
+
+* Either provide different rights to each Organization
+* Or use live proxies (or maybe publishing) to provide the same information in another document space for the customer.
+
+### <a name="13" />Versioning
 
 Lorsqu'un document est mis à jour, besoin de 'snapshoter' tous les Systèmes qui le contiennent (cf. discussion MKA/Tiry 14 mai)
   
-## <a name="2" />Questions générales
+## <a name="2" />Additional questions to Nuxeo
   
 * Fonctionnalités "SOANode", "AbstractFunctionality" du modèle peut-être implémentables sous forme de Facets ?
 * noeuds : virtuels (métas sur objets atomiques ex. maven id du depl sur impl) ou réels (ou les deux) ?
