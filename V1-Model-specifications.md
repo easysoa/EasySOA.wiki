@@ -29,7 +29,7 @@ While it is not an encouraged practice, *Deliverables* can contain hard-coded de
 
 ### Environment/DeployedDeliverable
 
-*DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if it is a *Sofware*), or one or more *Services*, each one being made available on one *Endpoint*. If the URLs of the *Endpoints* consumed by the *DeployedDeliverable* are provided during the deployment phase, it will be possible to store these dependencies within the model (as *DeployedDeliverables* are *EndpointConsumers*).
+*DeployedDeliverable* = 1 *Deliverable* deployed on 1 *Environment*. Each *DeployedDeliverable* can expose zero (if a *Software*), one or more *Services*, each one being made available on one *Endpoint*. If the URLs of the *Endpoints* consumed by the *DeployedDeliverable* are provided as part of the deployment configuration, it will be possible to store these dependencies within the model (as *DeployedDeliverables* are *EndpointConsumers*).
 
 When *Deployables* are managed by EasySOA (i.e. handles deployment/start/stop/etc.), *DeployedDeliverables* allow to track the state of these *Deployables* (see *DeployedDeliverables.State*).
 
@@ -39,7 +39,7 @@ An *Endpoint* can depend on other *Endpoints*: this relation serves as the stora
 
 *Endpoints* that are created do not necessarily exist nor match the expected service. The import of a SCA component, for instance, will generate several *Endpoints* and create relations between them without asking questions. Comparing what is expected to what is actually exposed is the role of the *Validators* (not part of this version of the model).
 
-The dependency for a specific *Endpoint* can stored in the model in two cases:
+The dependency for a specific *Endpoint* should be stored in the model in two cases:
 
 * Either when hard-coding this dependency in the *Deliverable*
 * Or when making it part of *DeployedDeliverable* deployment parameters
