@@ -16,3 +16,7 @@ Then in the package net.server run or debug as junit Test the Server class.
 Enter in easysoa-sample-smarttravel-trip maven project
 
 Inside the test's sources in package com.openwide.easysoa.galaxydemotest GalaxyDemoTestStarter debug as junit test GalaxyDemoTestStarter
+
+## Running Samples Event glue Test
+### This test should be launched after launching  The PureAirFlowers Server and the Smart Travel
+Enter in easysoa samples project folder then in easy-soasample-events, run the EventPafSampleGlueStarter test class.
