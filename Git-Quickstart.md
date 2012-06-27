@@ -107,3 +107,6 @@ Go in the project where you want to merge another project. Then execute the foll
    * how to mirror a repo : git clone --mirror git@github.com:easysoa/EasySOA.git
  and how to keep it up to date : git fetch -q --all (thanks [redmine](http://www.redmine.org/projects/redmine/wiki/HowTo_keep_in_sync_your_git_repository_for_redmine)
    * git can't work because of an index-lock file in .git/ : with EGit doesn't work, with shell just remove it  
+
+## Tips
+   * To delete all the files marked as 'deleted' on the same time, use this command : 'git ls-files --deleted | xargs git rm'
