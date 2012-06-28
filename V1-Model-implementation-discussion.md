@@ -5,7 +5,8 @@
 1. [Model implementation alternatives](#wiki-1)
   1. [Documents linking](#wiki-11)
   2. [Document tree layouts](#wiki-12)
-1. [Additional questions to Nuxeo](#wiki-2)
+2. [Additional questions to Nuxeo](#wiki-2)
+3. [2012.06.28: Answers from OW/Nuxeo meeting](#wiki-3)
 
 ## <a name="1" />Model implementation alternatives
   
@@ -142,3 +143,35 @@ Lorsqu'un document est mis à jour, besoin de 'snapshoter' tous les Systèmes qu
 * Fonctionnalités "SOANode", "AbstractFunctionality" du modèle peut-être implémentables sous forme de Facets ?
 * noeuds : virtuels (métas sur objets atomiques ex. maven id du depl sur impl) ou réels (ou les deux) ?
 * which folder-like elements' metadata to copy on their contained elements to ease finding them ? (ex. copy ASoftware.id on services / endpoints it exposes to ease finding "services exposed by Software / for BusinessRequirement" rather than through nxql JOINs)
+
+## <a name="3" />2012.06.28: Answers from OW/Nuxeo meeting
+
+**Document links**
+
+* Live proxies are usually a better alternative to Relations:
+  * Free integration within the JSF document hierarchy
+  * Compatible with the rights engine
+    * The same document can be seen in a certain place but not another
+  * (?) Better compatibility with the CMIS specification
+  * Both allow basically to navigate within a graph (except relations allow for naming the relations & has a specific query API)
+* Documents (= Live proxies) are usually better than "virtual nodes" stored as metadata on the parent(s) document(s)
+  * Again, proxies are compatible with the rights engine
+  * Storing information as metadata might be more complex to set up - and query - for *1..n* and especially *n..n* relations
+
+Regarding the document lifecycle, by default a document is not deleted when all proxies are removed, but this can be done thanks to a simple listener. The [VersioningRemovalPolicy][1] allows for a fine management of the removal behavior.
+
+[1]: http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewExtensionPoint/org.nuxeo.ecm.core.CoreService--versionRemovalPolicy
+
+
+**Document hierarchies**
+
+No preffered hierarchy, still has to be decided. Navigation from a document to another can be either way easily done, either by fetching children/parent documents, or, in the case of proxies, by using the [CoreSession API][2].
+
+[2]: http://community.nuxeo.com/api/nuxeo/5.2/javadoc/org/nuxeo/ecm/core/api/CoreSession.html#getProxies%28org.nuxeo.ecm.core.api.DocumentRef,%20org.nuxeo.ecm.core.api.DocumentRef%29
+
+
+**Regarding the UI**
+
+Better not make a specific UI from scratch when it comes to complex features such as document edition (= forms generation), etc. But something specific might be interesting to provide a more adapted/nicer UI for the SOA browsing, especially if built as an alternative data presentation for a REST API.
+
+
