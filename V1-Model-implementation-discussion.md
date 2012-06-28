@@ -174,4 +174,4 @@ No preffered hierarchy, still has to be decided. Navigation from a document to a
 
 Better not make a specific UI from scratch when it comes to complex features such as document edition (= forms generation), etc. But something specific might be interesting to provide a more adapted/nicer UI for the SOA browsing, especially if built as an alternative data presentation for a REST API.
 
-
+Also, the JSF UI can be linked from a JAX-RS UI by unique URLs.
