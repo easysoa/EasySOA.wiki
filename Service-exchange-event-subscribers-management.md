@@ -113,4 +113,20 @@ The next picture represent the Ui flow of the Authentication process. We can see
 
 ## Runtime, Nuxeo and Conf Part interactions for the Monitoring 
 
-The EasySOA System has three parts which should communicate to each others to get information. The next picture represents the ineractions between the three part to allow users to interact with the frascati runtime.  ![d](archi-runtime-conf-nuxeo.png)
+When we talk about monitoring, EasSOA can be divided in three part: Nuxeo Par, Configuration Part and the Runtime Part.
+
+### Runtime Part
+
+This part is the part which get the informations about the behavior to follow from the Subscription Web Service. 
+
+### Configuration Part
+
+This part build in Ruby On rails allow user to manage their subscriptions. It's the central part of the monitoring system because it interact with the two other parts. With Nuxeo to connect a user and get informations abouts the web services and with the runtime to send a xml flow which discribe what to do. 
+
+### Nuxeo
+
+Nuxeo is the web service provider and also the oauth provider. It only interact with the Configuration Part about services ans autentication.
+
+More about it in the next schema
+  
+![d](archi-runtime-conf-nuxeo.png)
