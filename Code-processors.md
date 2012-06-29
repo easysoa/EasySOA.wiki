@@ -76,8 +76,8 @@ provides & query metrics, rules...
 * bugs http://findbugs.sourceforge.net/
 * code review, flexible http://www.hammurapi.com/dokuwiki/doku.php/products:hammurapi:start
 
-**2012.06.29 @mkalam-alami update**
+<a name="mka" />**2012.06.29 @mkalam-alami update**
 
 * [Qdox](http://qdox.codehaus.org/): Javadoc parser, can parse annotations/comments/etc, quite simple, not updated since 2010 but still has active members (a v2.0, with support of Java 1.7 is on its way). Used by Maven to parse code during plugins generations.
 * [JavaParser](http://code.google.com/p/javaparser/): Java 1.5 code parser, not very active anymore.
-* [Parboiled](https://github.com/sirthias/parboiled/wiki): Generic grammar-based parser, has a maintained, Java 1.6-compatible grammar, except it doesn't parse the comments (can be fixed by tweaking the grammar). Recent, with active community.* 
+* [Parboiled](https://github.com/sirthias/parboiled/wiki): Generic grammar-based parser, has a maintained, Java 1.6-compatible grammar, except it doesn't parse the comments (can be fixed by tweaking the grammar). Recent, with active community.
