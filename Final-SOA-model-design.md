@@ -12,6 +12,7 @@
 [[User story : Sanity check]] <i>(++)</i><br />
 [[User story : Requirements check]]<br />
 [[User story : Service use portal]]<br />
+[[User story : Share & reuse]]<br />
 [[Further user stories]]<br />
 <br />
 <b>Integration user stories</b><br />
