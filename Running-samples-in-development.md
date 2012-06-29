@@ -27,4 +27,4 @@ Enter in easysoa samples project folder then in easy-soasample-events, run the E
 
 The test will process like the schema:
 
-![d](sample-events)
+![d](sample-events.png)
