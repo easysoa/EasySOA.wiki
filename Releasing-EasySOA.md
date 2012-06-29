@@ -1,25 +1,18 @@
-## Release process
+## Summary
 
-### 1. Github repository
+1. [Building and packaging EasySOA](#wiki-1)
+  1. [Prerequisites](#wiki-11)
+  2. [Build and run](#wiki-12)
+  3. [Build and package release](#wiki-13)
+  4. [Buildr task list](#wiki-14)
+2. [Release process](#wiki-2)
+  1. [Github repository](#wiki-21)
+  2. [Archive construction & deployment](#wiki-22)
+  3. [Post-release changes](#wiki-23)
 
-* Make sure all issues are either closed or postponed to another milestone
-* Make sure the wiki is up-to-date
-* Use `git tag easysoa-[demo-]XXX` to tag the last release commit, and push it with `git push origin --tags`
+## <a name="1" />Building and packaging EasySOA
 
-### 2. Archive construction & deployment
-
-* Package EasySOA with `buildr buildall packageall tgz test=no`
-* Upload the archive to EasySOA.org
-* Update the "Download" page, then make a release post ("Release" category)
-
-### 3. Post-release changes
-
-* Use the `updateVersion.sh` script from `easysoa-distribution/` to update all of the POMs to the next version number
-* Update manually the .sh and .bat scripts, and the default "build.yaml" file
-
-## Building and packaging EasySOA
-
-### Prerequisites
+### <a name="11" />Prerequisites
 
 Instructions to setup these applications (including Git) are detailed on [this page](https://github.com/easysoa/EasySOA/wiki/Development-Environment). In short, you will need:
 
@@ -31,7 +24,7 @@ Instructions to setup these applications (including Git) are detailed on [this p
 
 Please note that for now, it **only works on Linux**. It might work on Windows with Cygwin, but it has not been tested at the moment.
 
-### Build and run
+### <a name="12" />Build and run
 
 After having the EasySOA repository cloned, copy the `easysoa-distribution/build.yaml` configuration file to `~/.buildr/settings.yaml` and edit it at will (make sure the Nuxeo and node paths are valid), then run the following command from the `easysoa-distribution` folder:
 
@@ -42,13 +35,13 @@ To launch EasySOA, type these commands:
     cd easysoa
     ./run.sh
 
-### Build and package release
+### <a name="13" />Build and package release
 
 The set up is the same as above, but instead run the following command, from the `easysoa-distribution` folder:
 
     buildr buildall packageall tgz test=no
  
-### Buildr task list
+### <a name="14" />Buildr task list
 
 #### Global tasks
 
@@ -81,3 +74,22 @@ This help is available from the command line, by typing `buildr help`.
 [3]: https://github.com/easysoa/easysoa-demo-pureAirFlowers-proxy
 [4]: http://www.nuxeo.com/fr/telechargements/telechargez-dm-formulaire/download-zip
 [5]: http://nodejs.org/
+
+## <a name="2" />Release process
+
+### <a name="21" />1. Github repository
+
+* Make sure all issues are either closed or postponed to another milestone
+* Make sure the wiki is up-to-date
+* Use `git tag easysoa-[demo-]XXX` to tag the last release commit, and push it with `git push origin --tags`
+
+### <a name="22" />2. Archive construction & deployment
+
+* Package EasySOA with `buildr buildall packageall tgz test=no`
+* Upload the archive to EasySOA.org
+* Update the "Download" page, then make a release post ("Release" category)
+
+### <a name="23" />3. Post-release changes
+
+* Use the `updateVersion.sh` script from `easysoa-distribution/` to update all of the POMs to the next version number
+* Update manually the .sh and .bat scripts, and the default "build.yaml" file
