@@ -79,7 +79,7 @@ provides & query metrics, rules...
 <a name="mka" />**2012.06.29 @mkalam-alami update**
 
 * [Enunciate](http://enunciate.codehaus.org/): Generates documentation & clients for web services. Uses [apt-jelly](http://apt-jelly.sourceforge.net/) for annotation processing.
-* [Qdox](http://qdox.codehaus.org/): Javadoc parser, can parse annotations/comments/etc, quite simple, not updated since 2010 but still has active members (a v2.0, with support of Java 1.7 is on its way). Used by Maven to parse code during plugins generations. (**@mkalam-alami**'s preference)
+* [Qdox](http://qdox.codehaus.org/): Javadoc parser, can parse annotations/comments/etc, quite simple, not updated since 2010 but still has active members (a v2.0, with support of Java 1.7 is on its way). Used by Maven to parse code during plugins generations. (**@mkalam-alami**'s preference for "code discovery")
 * [JavaParser](http://code.google.com/p/javaparser/): Java 1.5 code parser, not very active anymore.
 * [Parboiled](https://github.com/sirthias/parboiled/wiki): Generic grammar-based parser, has a maintained, Java 1.6-compatible grammar, except it doesn't parse the comments (can be fixed by tweaking the grammar). Recent, with active community.
 * [ANTLR](http://www.antlr.org/): Parser generator, grammars are available for Java 1.6, but seems quite complex to use (Parboiled claims to be a good balance between 'hacky Regexps' & full-blown parser generators such as ANTLR).
