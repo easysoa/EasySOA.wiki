@@ -125,14 +125,16 @@ mysoa/
             "myexchangerecord1" linked to service(s) (& env ?)
 ```
 
-*Problem:* how to share documents / validation rules / notifications to all children documents? (e.g. a document attached to a Service must be made available to all Endpoints of the service)
+### SOA Share & reuse - rights
+see also https://github.com/easysoa/EasySOA/wiki/User-story-:-share-&-reuse
 
-### SOA rights
+*Problem:* how to share documents / propagate validation rules / notifications to all children documents? (e.g. a document attached to a Service must be made available to all Endpoints of the service)
 
 In order to support the ability for a provider to share some of his data with his customers, there are two main options:
 
 * Either provide different rights to each Organization
 * Or use live proxies (or maybe publishing) to provide the same information in another document space for the customer.
+
 
 ### <a name="13" />Versioning
 
