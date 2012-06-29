@@ -110,3 +110,7 @@ The authentication process provided by the monitoring part of EasySOA is a two s
 ### UI flow process
 
 The next picture represent the Ui flow of the Authentication process. We can see all the steps the user should process to be recognized by both systems.
+
+## Runtime, Nuxeo and Conf Part interactions for the Monitoring 
+
+The EasySOA System has three parts which should communicate to each others to get information. The next picture represents the ineractions between the three part to allow users to interact with the frascati runtime.  ![d](archi-runtime-conf-nuxeo.png)
