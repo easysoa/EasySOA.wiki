@@ -7,7 +7,7 @@ Get the archive on [our website](http://www.easysoa.org), and unzip it. You can 
 ### Configuration
 
 * At first launch, you might be asked to configure Nuxeo using the online wizard. When you're asked, select _"embedded database"_.
-* As explained in the welcome page, you will need to configure your browser to use our proxy, like this:
+* As explained in the welcome page, you will need to configure your browser to use our proxy (and remove from exclusion any localhost or 127.0.0.1), like this:
 
 [[FirefoxProxy.png]]
 
