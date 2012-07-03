@@ -97,7 +97,6 @@ what : REST API framework
 * server (in java, scala, node.js, with bonus for play2 see http://swagger.wordnik.com/downloads ) dynamically serving api spec / doc in json based on api declaration, ex. in java https://github.com/wordnik/swagger-core/blob/master/modules/swagger-jaxrs/src/main/scala/com/wordnik/swagger/jaxrs/ApiListing.scala
 * online UI (including test playground) ex. http://developer.wordnik.com/docs ; on spine (js mvc), underscore, jquery, html / css, ruby (only to the js / html / css) https://github.com/wordnik/swagger-ui
 * generation of api client (including custom test fw)
-* also monitoring using instrumentation...
 
 more about fct :
 * annotations beyond jaxrs for api doc : API root, errors, more params doc (possible values...), generic security fw ex. https://github.com/ariesprayoga/swagger-java-sample-app/blob/master/src/main/java/com/wordnik/swagger/sample/resource/PetResource.java
@@ -121,5 +120,5 @@ more about client gen codegen https://github.com/wordnik/swagger-codegen :
 * also generates client tests using its own fw, which has TestSuite & Assertion of actual vs expected https://github.com/wordnik/swagger-codegen/tree/master/src/main/java/com/wordnik/swagger/testframework
 
 integrating it with easysoa - ideas :
-* in code discovery, recognize swagger annotations and upload the swagger json spec in the model as primary interface (instead of wadl) ; then make it useful : doc & test playground (add a link in the different environments to the api doc in the swagger online doc UI, possibly embedded), test (generate shell commands for CLI & test generation, or even embed it). NB. this renders copying the bare HTML doc itself useless.
-* use it : in FraSCAti Studio, for EasySOA services (discovery api, run manager...), or even Nuxeo operations... & make sure it works with (ex. cxf) service engine
+* (replaces easysoa doc & test ui) TODO in web discovery : recognize the swagger spec and upload it in the model as primary interface (instead of wadl) ; then make it useful : doc & test playground (add a link in the different environments to the api doc in the swagger online doc UI, possibly embedded), test (generate shell commands for CLI & test generation, or even embed it). NB. this renders copying the bare HTML doc itself useless.
+* LATER ? in code discovery : parse swagger annotations and enrich the easysoa doc model with them as well as the easysoa doc ui, compare it with the json spec got from web discovery, ?? in client code compare spec with server's, add versioning...
