@@ -151,7 +151,7 @@
 
 ### Miscellaneous
 
-  * [[Maven tips and good practices]] | [[Video recording process]] | [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
+  * [[Maven tips and good practices]] | [[Debugging node.js]] | [[Video recording process]] | [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
 
 ## Specifications
   * **[[Final SOA model design]]**
