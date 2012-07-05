@@ -15,5 +15,5 @@ Ultimately, the webapp shall enable:
 It seems the e4 project has carried out an [in-depth study](http://www.slideshare.net/bokowski/embedding-web-uis-in-your-eclipse-application) of this issue.
 
 # Webapp to access EasySOA
-The Nuxeo Webengine is (according to Nuxeo) "a simple yet powerful rendering engine based on Freemarker and JAX-RS". It is a Nuxeo technology, so we can expect full compatibility with the Nuxeo platform.
+The [Nuxeo Webengine](http://doc.nuxeo.com/display/NXDOC/WebEngine+%28JAX-RS%29) is (according to Nuxeo) "a simple yet powerful rendering engine based on Freemarker and JAX-RS". It is a Nuxeo technology, so we can expect full compatibility with the Nuxeo platform.
 The objectives of the webapp being quite humble, and this webapp being temporary by design, the Nuxeo Webengine technology was chosen for its simplicity and its out-of-the-box compatibility with Nuxeo.
