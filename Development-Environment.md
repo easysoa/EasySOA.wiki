@@ -87,7 +87,7 @@ get and install the [latest Maven 2.x](http://maven.apache.org/docs/2.2.1/releas
 
 ## buildr
 (to build the release)
-
+First of all you need to install [Ruby and RubyGems](http://rubyonrails.org).
 on linux, as [said on its website](http://buildr.apache.org/installing.html), use [this bash script](http://buildr.apache.org/scripts/install-linux.sh) to install Buildr (installing rubygems and doing a gem install does not work anymore).
 
 on windows (using cygwin with wget, ruby) in the cygwin shell, do  
