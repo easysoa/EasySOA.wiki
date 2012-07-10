@@ -12,7 +12,28 @@ Ultimately, the webapp shall enable:
 * Selection of a set of services to be extracted from the browser to be processed in Eclipse.
 
 # Technical issue #1: Embed a web UI in Eclipse
+Our main technical issue is not only to display a web page in Eclipse, but chiefly to extract information from this page: once the user selected some EasySOA Core objects, we want to know _which_ objects were selected.
+
 It seems the e4 project has carried out an [in-depth study](http://www.slideshare.net/bokowski/embedding-web-uis-in-your-eclipse-application) of this issue.
+
+To sum up, SWT offers a browser widget. To extract information from this widget, we have several solutions
+
+1. Use browser listeners, which can listen to several types of events, such as "the URL is about to change/just changed" or "an authentication is required".
+2. Use Javascript-to-Java mappings, which allows to inject a Java function in the browser and expose it as a javascript function to the page. This is somewhat limited, though, since it only allows to exchange simple information, structured either as Doubles, Strings, Booleans or arrays of these types.
+
+In the first case:
+
+* The user would select objects on the web page, then validate his choice
+* The webapp would redirect the browser to another page, containing raw information about the selection
+* Our Eclipse plugin would detect this change thanks to a listener (by using a URL pattern, or maybe by detecting a content-type change)
+* The Eclipse plugin would then extract information from the page and close the browser
+
+In the second case:
+
+* The user would select objects on the web page, then validate his choice
+* The webapp would redirect the browser to another page, containing mainly javascript manipulating the information we want
+* The javascript would call our injected Java function with the information we want as arguments
+* The Java function would then extract information from its arguments and close the browser
 
 # Technical issue #2: technology of the webapp accessing EasySOA
 Nuxeo offers [several solutions](http://doc.nuxeo.com/display/NXDOC/UI+frameworks#UIframeworks-JSF%2FSeam) to access its content through a web UI.
