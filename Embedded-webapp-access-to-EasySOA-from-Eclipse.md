@@ -1,7 +1,7 @@
 This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features.
 
 # Why?
-This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: act as a middleware between the EasySOA model and applications based on some parts of this model. This kind of "uncoupling layer" is needed because the EasySOA model is frequently subject to changes (at the moment we write these lines, i.e. 2012/07/05).
+This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: allow to extract information from EasySOA in an Eclipse plug-in whithout coupling the plugin to the whole EasySOA model. This kind of "uncoupling layer" is needed because the EasySOA model is frequently subject to changes (at the moment we write these lines, i.e. 2012/07/05).
 
 # What?
 Ultimately, the webapp shall enable:
