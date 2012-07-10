@@ -170,5 +170,6 @@
   * [[Code processors study|Code processors]]
   * [[Runtime management architecture]]
   * [[EasySOA and workflow build process]]
+  * [[Embedded webapp access to EasySOA from Eclipse]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
