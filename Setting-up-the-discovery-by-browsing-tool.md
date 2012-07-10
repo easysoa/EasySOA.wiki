@@ -1,4 +1,3 @@
-
 ***
 # Setting up the discovery by browsing tool
 
@@ -20,7 +19,7 @@
 * In order to use the discovery by browsing client, browse to http://127.0.0.1:8083/easysoa/core/.
 * If you are in Chrome browser and you don't discover any services or some authentication problems because of proxy configuration problems. Run :
 
-      chromium-browser --proxy-server="127.0.0.1:8081" --proxy-bypass-list="" 
+      `chromium-browser --proxy-server="127.0.0.1:8081" --proxy-bypass-list=""` 
 It will launch the browser with the good configuation.
 
 ***
