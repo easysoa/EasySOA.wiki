@@ -1,7 +1,8 @@
 This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features.
 
 # Why?
-This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: allow to extract information from EasySOA in an Eclipse plug-in whithout coupling the plugin to the whole EasySOA model. This kind of "uncoupling layer" is needed because the EasySOA model is frequently subject to changes (at the moment we write these lines, i.e. 2012/07/05).
+This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: allow to extract information from EasySOA in an Eclipse plug-in whithout coupling the plugin to the whole EasySOA model.
+This kind of "uncoupling layer" is needed because the EasySOA model is frequently subject to changes (at the moment we write these lines, i.e. 2012/07/05).
 
 # What?
 Ultimately, the webapp shall enable:
@@ -48,4 +49,4 @@ There is entrypoints in the Nuxeo documentation about registering:
 * a new [JSF view](http://doc.nuxeo.com/display/NXDOC/Views+on+documents), which is a full, dynamic XHTML page (*.xhtml extension), or a static non-XHTML document (any other extension).
 * a new [Nuxeo ContentView](http://doc.nuxeo.com/display/NXDOC/Content+views), which is only some part of the page, the one describing the currently displayed document.
 * new [Nuxeo Layouts and Widgets](http://doc.nuxeo.com/display/NXDOC/Custom+layout+and+widget+templates), which are parts of a ContentView.
-* a new [Nuxeo Action](http://doc.nuxeo.com/display/NXDOC/User+Actions+%28links%2C+buttons%2C+icons%2C+tabs%29), which results in a link or a button on the interface, performing either a call to a bean (when attribute "link" is like "#{bean.method()}" or a redirection to some other page (when attribute "link" matches the "from-outcome" part of a "navigation-case", i.e. a JSF view).
+* a new [Nuxeo Action](http://doc.nuxeo.com/display/NXDOC/User+Actions+%28links%2C+buttons%2C+icons%2C+tabs%29), which results in a link or a button on the interface, performing either a call to a bean (when attribute "link" is like "#{bean.method()}") or a redirection to some other page (when attribute "link" matches the "from-outcome" part of a "navigation-case", i.e. a JSF view).
