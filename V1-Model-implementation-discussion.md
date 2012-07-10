@@ -156,6 +156,7 @@ Lorsqu'un document est mis à jour, besoin de 'snapshoter' tous les Systèmes qu
     * The same document can be seen in a certain place but not another
   * (?) Better compatibility with the CMIS specification
   * Both allow basically to navigate within a graph (except relations allow for naming the relations & has a specific query API)
+   * NB. while live proxies target the current version of a document, "regular" proxies target fixed versions (and are therefore used in publishing)
 * Documents (= Live proxies) are usually better than "virtual nodes" stored as metadata on the parent(s) document(s)
   * Again, proxies are compatible with the rights engine
   * Storing information as metadata might be more complex to set up - and query - for *1..n* and especially *n..n* relations
