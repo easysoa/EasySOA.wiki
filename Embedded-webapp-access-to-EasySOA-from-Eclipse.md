@@ -47,6 +47,6 @@ For a full integration to Nuxeo, our custom pages should use the same framework 
 There is entrypoints in the Nuxeo documentation about registering:
 
 * a new [JSF view](http://doc.nuxeo.com/display/NXDOC/Views+on+documents), which is a full, dynamic XHTML page (*.xhtml extension), or a static non-XHTML document (any other extension).
-* a new [Nuxeo ContentView](http://doc.nuxeo.com/display/NXDOC/Content+views), which is only some part of the page, the one describing the currently displayed document.
+* a new [Nuxeo ContentView](http://doc.nuxeo.com/display/NXDOC/Content+views), which is only some part of the page, the one describing the currently displayed document. [Faceted search](http://doc.nuxeo.com/display/NXDOC/Faceted+Search) uses content views.
 * new [Nuxeo Layouts and Widgets](http://doc.nuxeo.com/display/NXDOC/Custom+layout+and+widget+templates), which are parts of a ContentView.
 * a new [Nuxeo Action](http://doc.nuxeo.com/display/NXDOC/User+Actions+%28links%2C+buttons%2C+icons%2C+tabs%29), which results in a link or a button on the interface, performing either a call to a bean (when attribute "link" is like "#{bean.method()}") or a redirection to some other page (when attribute "link" matches the "from-outcome" part of a "navigation-case", i.e. a JSF view).
