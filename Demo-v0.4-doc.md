@@ -2,40 +2,38 @@
 
 1. [Prerequisites](#wiki-1)
 2. [Setup](#wiki-2)
+  1. [Installing the demo](#wiki-21)
+  2. [Browser configuration](#wiki-22)
+3. [Running the demo](#wiki-3)
+4. [Troubleshooting](#wiki-4)
 
+## <a name="1" />Prerequisites
 
+The only prerequisite for running the demo (not the same as for [[contributing|Development-Environment]]) is **Java JDK 6** (use the one from Sun). You'll also need to set your **JAVA_HOME** variable to your Java install directory.
 
-## Prerequisites
+## <a name="2" />Setup
 
-The only prerequisite for running the demo (for contributing, see [[Development-Environment]]) is **Java JDK 6** (use the one from Sun). You'll need to set your **JAVA_HOME** variable to your Java install directory.
+### <a name="21" />Installing the demo
 
-Get the archive on [our website](http://www.easysoa.org), and unzip it. You can then use the start script `run.sh` or `run.bat` to launch all EasySOA servers.
+Get the archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
 
-### Configuration
+### <a name="22" />Browser configuration
 
-* At first launch, you might be asked to configure Nuxeo using the online wizard. When you're asked, select _"embedded database"_.
-* As explained in the welcome page, you will need to configure your browser to use our proxy (and remove from exclusion any localhost or 127.0.0.1), like this:
+One feature of the demo requires that you use a specific proxy for your browser. You will need to set your HTTP proxy to `http://127.0.0.1:8081`, like below. Not that you have to remove any proxy exception, such as *localhost* or *127.0.0.1*.
 
 [[FirefoxProxy.png]]
 
-## Running the demo
+## <a name="3" />Running the demo
 
-If you meet any issue while using the demo, see below the [Troubleshooting](#troubleshooting) section. 
+* **Start** the demo by running `./run.sh` on Linux, `./run.bat` on Windows.
+* **Stop** it by pressing any key in the console while the demo is launched.
+* **Reset** the whole demo by deleting the *serviceRegistry/nxserver/data* folder when the demo is stopped.
 
-* The demo root is at http://127.0.0.1:8083 (the start script should open a web page, else go there)
-* The root page contains link to all applications:
-  * The service registry is at http://127.0.0.1:8080/nuxeo
-  * The discovery client at http://127.0.0.1:8083/easysoa/core
-  * The Service scaffolder at http://127.0.0.1:8083/easysoa/light
-
-## Restarting the demo
-
-* To **reset the whole demo**, delete old & unwanted services in Nuxeo and restart the `run` script.
-* To **restart Nuxeo manually**, click on Stop in the Launch user interface or launch bin\Stop Nuxeo.bat, check it is stopped in the windows Task Manager, then click on Start or launch bin\Start Nuxeo.bat
+The demo welcome page is at http://127.0.0.1:8083 (the `run` script should open a browser automatically). If you meet any issue while using the demo, refer to the troubleshooting section below.
 
 ## <a name="troubleshooting"></a>Troubleshooting
 
-Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue](https://github.com/easysoa/easysoa-model-demo/issues).
+Here are the most frequent problems you can get while using EasySOA (remember that it's just a demo!). If your problem is not here, feel free to [create an issue](https://github.com/easysoa/EasySOA/issues).
 
 ### Discovery by browsing
 
