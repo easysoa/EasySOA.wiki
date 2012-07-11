@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td>[[Using the EasySOA demo v0.4|Demo v0.4 Doc]]</td>
+<td><b>[[Using the EasySOA demo v0.4|Demo v0.4 Doc]]</b></td>
 <td><b>[[Using the EasySOA demo v0.3|Demo v0.3 Doc]]</b></td>
 <td>[[v0.2|Demo v0.2 Doc]]</td>
 <td>[[v0.1|Demo v0.1 Doc]]</td>
