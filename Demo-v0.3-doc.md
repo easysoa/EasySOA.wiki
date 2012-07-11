@@ -28,7 +28,7 @@ If you meet any issue while using the demo, see below the [Troubleshooting](#tro
 
 ## <a name="troubleshooting"></a>Troubleshooting
 
-Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue](https://github.com/easysoa/easysoa-model-demo/issues).
+Here are the most frequent problems you can get while using the demo (remember that it's just a demo!). If your problem is not here, you can create an [issue](https://github.com/easysoa/EasySOA/issues).
 
 ### Discovery by browsing
 
