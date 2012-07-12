@@ -41,7 +41,7 @@ Here are the most frequent problems you can get while using EasySOA (remember th
 
 Check your browser configuration for proxy exclusions, ex. 'localhost, 127.0.0.1': you need to remove all of these.
 
-If you are in Chrome browser and you don't discover any services or some authentication problems because of proxy configuration problems. Run : `chromium-browser --proxy-server="127.0.0.1:8081" --proxy-bypass-list=""`. It will launch the browser with the good configuration.
+If you are using the Chrome browser, you can also try to run : `chromium-browser --proxy-server="127.0.0.1:8081" --proxy-bypass-list=""`. It will launch the browser with the right configuration.
 
 ### Service registry
 
