@@ -2,27 +2,22 @@ The first step you should do is installing ruby on rails Framework, and get Nuxe
 
 ## Install Ruby on Rails
 
-Recommanded version >=Ruby 1.9.3, download it on [ruby on rails](http://rubyonrails.org/) and follow the instructions of the readme file.
+Recommanded version >=Ruby 1.9.3, download the sources on [ruby on rails](http://rubyonrails.org/) and follow the instructions of the readme file.
 
-When you finished the ruby installation, run the command 
-sudo gem install rails _install the rails gems_
-sudo gem install thin  _install thin server for start the application_
+When you finished the ruby installation, run the commands:
+* `sudo gem install rails` _install the rails gems_
+* `sudo gem install thin`  _install thin server for start the application_
 
 ## Download and configure the application
 
-Clone the git repository https://github.com/wilfried2006/easysoamonitoringrails.git
+Clone the git repository: `git clone git://github.com/wilfried2006/easysoamonitoringrails.git`
  
-Enter in the easysoamonitoringrails folder, 
+Enter in the *easysoamonitoringrails* folder, and run these commands:
 
-Run this command:
-
-bundle install    _This install all the needed gems of the application_
-
-rake db:create    _This will create a sqlite database in the db's folder of the application_
-
-rake db:migrate   _This will create all the tables needed subscriptions, users..._
-
-rake db:seed      _This will insert some data in the tables previously created_
+* `bundle install`    _This install all the needed gems of the application_
+* `rake db:create`    _This will create a sqlite database in the db's folder of the application_
+* `rake db:migrate`   _This will create all the tables needed subscriptions, users..._
+* `rake db:seed`      _This will insert some data in the tables previously created_
 
 ## Configure Nuxeo 
 
