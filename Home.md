@@ -6,6 +6,7 @@
 
 <table>
 <tr>
+<td><b>[[Using the EasySOA demo v0.4|Demo v0.4 Doc]]</b></td>
 <td><b>[[Using the EasySOA demo v0.3|Demo v0.3 Doc]]</b></td>
 <td>[[v0.2|Demo v0.2 Doc]]</td>
 <td>[[v0.1|Demo v0.1 Doc]]</td>
@@ -151,7 +152,7 @@
 
 ### Miscellaneous
 
-  * [[Maven tips and good practices]] | [[Video recording process]] | [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
+  * [[Maven tips and good practices]] | [[Debugging node.js]] | [[Video recording process]] | [Markdown notes conversion](https://github.com/easysoa/EasySOA/tree/master/communication/markup)
 
 ## Specifications
   * **[[Final SOA model design]]**
@@ -170,5 +171,6 @@
   * [[Code processors study|Code processors]]
   * [[Runtime management architecture]]
   * [[EasySOA and workflow build process]]
+  * [[Embedded webapp access to EasySOA from Eclipse]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]

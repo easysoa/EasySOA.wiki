@@ -24,3 +24,7 @@ Inside the test's sources in package com.openwide.easysoa.galaxydemotest GalaxyD
 This test should be launched after launching  The PureAirFlowers Server and the Smart Travel
 
 Enter in easysoa samples project folder then in easy-soasample-events, run the EventPafSampleGlueStarter test class.
+
+The test will process like the schema:
+
+![d](sample-events.png)

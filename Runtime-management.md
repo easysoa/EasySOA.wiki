@@ -52,7 +52,7 @@ Once this is done, these can be attached to an AppliImpl by using the service re
 
 ## Setting the required deployables
 
-Now, all we need before to be able to control the server, is to know which deployables are needed. Currently the only reliable way to define deployables is through the [[REST Discovery API|Discovery REST API documentation]]: you can use any REST client to do that (below is used [RESTClient](https://addons.mozilla.org/en-US/firefox/addon/restclient/), a Firefox Extension):
+Now, all we need before to be able to control the server, is to know which deployables are needed. Currently the only reliable way to define deployables is through the [[REST Discovery API|Discovery REST API documentation]] (which overrides set properties, so no deployable merge): you can use any REST client to do that (below is used [RESTClient](https://addons.mozilla.org/en-US/firefox/addon/restclient/), a Firefox Extension):
 
 [[/img/runtimeManagement/setDeployables.png]]
 
