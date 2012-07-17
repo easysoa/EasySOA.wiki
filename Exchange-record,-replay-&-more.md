@@ -36,4 +36,10 @@ In order to make a feature such as the [[scheduled validation|Scheduled validati
 
 ## <a name="2" />Replay & validation using the service registry
 
-TODO
+Once you have recorded a run, it is possible to use it to trigger a run-based validation. 
+
+1. Open the service registry
+2. Browse to the EasySOA tab (on the top menu), and choose "Validation"
+3. Confirm to run the validation and make the report appear.
+
+[[/img/validation/validationForm.jpg]]
