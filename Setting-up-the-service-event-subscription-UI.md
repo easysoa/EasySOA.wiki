@@ -24,10 +24,10 @@ Enter in the *easysoamonitoringrails* folder, and run these commands:
 Start nuxeo using the 8080's port. connect yourself as Administrator, then access to  
 'Admin Center' -> 'Oauth OpenSocial'->'Consumers' then add a new one with these properties: 
 
-Consumer Key	'bob'	
-Consumer Secret 'bob'
-Allow OAuth verifier check bypass	Yes	
-Enabled                 Yes
+* Consumer Key: **'bob'	**
+* Consumer Secret: **'bob'**
+* Allow OAuth verifier check bypass:	**Yes	**
+* Enabled:              **  Yes**
 	
 Now your nuxeo is ready to share with the rails application.
 
