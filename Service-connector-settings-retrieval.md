@@ -10,5 +10,7 @@ This solution is highly dependent on the editor. In Bonita, for example, paramet
 
 ## Solution #2: Web application + in-editor browser
 When adding an "application" (JWT) or a "connector" (Bonita Studio, others?), a browser window opens up and allows to select the service.
-To get the response, we can "get called with selection info as for Talend Studio" (see [bug #108](https://github.com/easysoa/EasySOA/issues/108))
+To get the response, we can "get called with selection info as for Talend Studio" (see [bug #108](https://github.com/easysoa/EasySOA/issues/108)).
+
+More information on this solution on the page [[Embedded webapp access to EasySOA from Eclipse]]
 
