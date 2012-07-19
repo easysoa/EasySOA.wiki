@@ -32,8 +32,6 @@ Since mounting filesystems on one another is typically an operating system job, 
 Working this way would probably induce some limitations; for example, we may need to create "Workflow" items in Nuxeo before being able to create workflow diagrams at the right place.
 
 #### Synchronization to EasySOA Core model
-**TODO**
-
 * can we use webdav to change file "properties"?
   * Yes we can, but not relationships. See [[http://www.slideshare.net/nuxeo/cmis-overview]]
   * WebDAV spec: [[http://www.webdav.org/specs/#dav]]
@@ -46,7 +44,7 @@ Saving & loading are fully compatible with any desktop editor.
 **TODO** Synchronization to EasySOA Core model
 
 #### Compatibility with other ECMs
-**TODO**
+Probably OK, since WebDAV is a widespread standard.
 
 #### Versioning
 Versioning would be handled by Nuxeo, and should work out-of-the-box.
@@ -67,8 +65,6 @@ Insert a plugin in each editor, which uses a library performing file transfer wi
 For editors which can't be modified, Nuxeo's web interface is used to upload or download files.
 
 ### Details
-**TODO**: refine this idea.
-Note (mdutoo): better for integrating ECM into applications
 See also:
 * [EFS](http://wiki.eclipse.org/EFS)
 * [EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/)
@@ -77,7 +73,7 @@ See also:
 * [a CMIS tutorial](http://ecmarchitect.com/archives/2009/11/23/1094)
 
 #### Data transfer
-CMIS allows transfering files using either a REST API or a SOAP API.
+CMIS allows transferring files using either a REST API or a SOAP API.
 
 #### Synchronization to EasySOA Core model
 It probably wouldn't be trivial, as the diagram would have to be "split" into several documents in EasySOA, each of them having relationships. These relationships would have to be managed, especially when updating.
@@ -115,39 +111,8 @@ Same as <a href="#solution2">solution 2</a>, but the plugin would use Nuxeo-spec
 
 This would, in particular, allow using [Nuxeo's Content Automation](http://doc.nuxeo.com/display/NXDOC/Content+Automation) in order to move the EasySOA-related business logic to the server side.
 
-### Details
-#### Data transfer
-**TODO**
 
-#### Synchronization to EasySOA Core model
-**TODO**
-
-### Constraints
-#### Compatibility with vanilla editors
-See same section in <a href="#solution2">solution 2</a>.
-
-#### Compatibility with other ECMs
-Non-existent.
-
-#### Versioning
-Versioning would be handled by Nuxeo, and should work out-of-the-box.
-
-#### Offline mode
-**TODO**
-
-### JWT point of view
-**TODO**
-
-## Miscelaneous
-### Offline Nuxeo
-In order to add offline support to any solution, we could set up a local instance of Nuxeo on each designer's machine, and keep it in sync with the central instance when the network is on.
-
-It doesn't seem feasible though, since an [old version of Nuxeo's documentation](http://community.nuxeo.com/5.3/books/nuxeo-book/html/admin-synch.html) mentions it but in _read-only_ mode.
-I (Y. Rodière) could not find a matching page in the [current documentation](http://doc.nuxeo.com/display/MAIN/Nuxeo+Documentation+Center+Home)), though. The closest matches were:
-* a page about [Android sync](http://doc.nuxeo.com/display/NXDOC/Nuxeo+Android+Connector), which mentions "offline usage"
-* a [page with an "offline client" section](http://doc.nuxeo.com/display/NXDOC53/Deployment+options), which, sadly, is empty
-
-### Generic, unidirectional model synchronization
+## Generic, unidirectional model synchronization
 We want not only to save workflow files to an ECM, but also to be able to alter the ECM's model to reflect the current workflow configuration. We'll call this process "model synchronization".
 
 In this section, we discuss how to make the process of synchronizing information from the editor to an ECM generic, i.e. flexible enough to be able to be adapted to any server-side model (we'll call it an "implementation").
@@ -175,7 +140,7 @@ We can imagine that there's probably still some implementation-specific behavior
 
 The next subsections detail the important aspects of the generic synchronization, and details the types of rules to be handled.
 
-#### File location
+### File location
 A particular workflow "project" may contain several files (e.g. a "diagram" file and a "model" file, as in JWT for instance, but also potentially several model files). These files are to be stored on particular objects, which depends on the implementation model. Here we need to assume that whatever the implementation model, each file's location on the ECM is:
 
 1. Independent of changes in this file
@@ -185,14 +150,14 @@ Which basically means that, once a file has been created on the ECM, it won't mo
 
 As a result, the "implementation-specific transformation" above will be subject to the following constraint: objects carrying a workflow-project-related file will always be present in the output (else their ID wouldn't be valid anymore, thus it would break the loading/saving features).
 
-#### Object matching
+### Object matching
 In order to do proper "updates", as opposed to simply adding new objects in the ECM, we need a way to identify the server objects that "are the same" as local objects. These objects may be renamed, and potentially a lot of properties can change between two saves.
 
 Solutions:
 * Use pre-existing editor-specific IDs in the ECM. Requires changes in the ECM implementation model.
 * Use CMIS IDs already available in the ECM and store them in the workflow file. Requires changes in the editor model.
 
-#### Model consistency
+### Model consistency
 We need a way to keep the server model consistent, i.e. we should not only add & update information, but also remove obsolete information.
 
 In order to do this, we need a clear definition of what's only automatically-generated data (which should be automatically overwritten/removed if necessary) and what might be user-generated data (which should be left alone unless instructed otherwise).
@@ -203,7 +168,7 @@ Solutions:
 
 In practice, a combination of both might be ideal. We could then specify "general rules" per type and "exceptions" per object.
 
-#### Conflict resolution
+### Conflict resolution
 The behavior to adopt when automatically generated data (from the editor model) conflicts with potentially user-defined data might change from a user to another, and from an entity (document, relationship, property, ...) to another.
 
 We can imagine at least three potential behaviors:
@@ -211,6 +176,15 @@ We can imagine at least three potential behaviors:
 * resolve in favor of the editor (overwrite)
 * resolve in favor of the ECM (don't change)
 * ask the user to choose
+
+## Miscelaneous
+### Offline Nuxeo
+In order to add offline support to any solution, we could set up a local instance of Nuxeo on each designer's machine, and keep it in sync with the central instance when the network is on.
+
+It doesn't seem feasible though, since an [old version of Nuxeo's documentation](http://community.nuxeo.com/5.3/books/nuxeo-book/html/admin-synch.html) mentions it but in _read-only_ mode.
+I (Y. Rodière) could not find a matching page in the [current documentation](http://doc.nuxeo.com/display/MAIN/Nuxeo+Documentation+Center+Home)), though. The closest matches were:
+* a page about [Android sync](http://doc.nuxeo.com/display/NXDOC/Nuxeo+Android+Connector), which mentions "offline usage"
+* a [page with an "offline client" section](http://doc.nuxeo.com/display/NXDOC53/Deployment+options), which, sadly, is empty
 
 ### Eclipse editors
 #### Eclipse editors (JWT) save process
