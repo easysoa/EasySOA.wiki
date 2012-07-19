@@ -86,7 +86,7 @@ Additional, non-trivial features could capitalize on these added information in 
 
 ### Notes
 1. <a name="userstorynote1"/>In our case, we'll start with a simple use case where all users rely on Eclipse JWT
-2. <a name="userstorynote2"/>Context information are all information relative to the process, e.g. the system it's related to. The exact information is still to do.
+2. <a name="userstorynote2"/>Context information are all information relative to the process, e.g. the system it's related to. The exact information still has to be determined.
 3. <a name="userstorynote3"/>Optionally, we could provide facilities to add new services to EasySOA directly from JWT.
 4. <a name="userstorynote4"/>The exact information about the services stored in JWT are still to be defined. We can store only their name and an ID that EasySOA could understand, or we can also store more technical information, as WSDL URLs, ...
 
