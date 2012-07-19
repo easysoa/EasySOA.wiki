@@ -62,6 +62,10 @@ You may need to specify your API's business domain or your application's environ
 
 Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
+##### On windows, changing JAVA_OPTS, JAVA_HOME or nuxeo.log.dir in bin/nuxeo.conf doesn't work
+
+Workaround : set them in bin/nuxeoctl.bat (for JAVA_OPTS, look for the line beginning by : "%JAVA_OPTS%" == "").
+
 ### EasySOA Light
 
 ##### When using a service, I get an "Error code 0"
