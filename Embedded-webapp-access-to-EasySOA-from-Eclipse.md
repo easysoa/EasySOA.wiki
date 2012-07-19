@@ -1,4 +1,4 @@
-This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features.
+This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features. Some more information is available [on the EasySOA consortium mailing list](https://groups.google.com/d/msg/easysoa-consortium/GvU3ZGm5X44/1VABwf-E-V8J)
 
 # Why?
 This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: allow to extract information from EasySOA in an Eclipse plug-in whithout coupling the plugin to the whole EasySOA model.
@@ -11,6 +11,14 @@ Ultimately, the webapp shall enable:
 * Listing of the services available to the authenticated user
 * Multiple-criteria search among the available services
 * Selection of a set of services to be extracted from the browser to be processed in Eclipse.
+
+# <a name="status" /> Status
+Projects were created in the [EasySOA-Incubation repository](https://github.com/easysoa/EasySOA-Incubation) they are children of the [easysoa-registry-query](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query) project.
+
+* [easysoa-registry-query-nuxeo-test-model](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-nuxeo-test-model) is a Nuxeo package defining a basic EasySOA model. It is used as a stable ground for the other projects, which enables developing independently from the ongoing model refactoring. It will be removed once the actual EasySOA model is up & running.
+* [easysoa-registry-query-eclipse-browser](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-eclipse-browser) is an Eclipse plugin addressing the technical issue #1 below. It is really just a test project for now.
+* [easysoa-registry-query-nuxeo-contentviews](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-nuxeo-contentviews) is a Nuxeo package exploring various aspects of Nuxeo customization in order to implement a service listing web app. It uses, in particular, [JSF technology](http://doc.nuxeo.com/display/NXDOC/UI+frameworks#UIframeworks-JSF%2FSeam).
+* [easysoa-registry-query-nuxeo-webengine](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-nuxeo-webengine) is completely unusable for now and is intended to implement a service listing web application based on [Nuxeo WebEngine](http://doc.nuxeo.com/display/NXDOC/UI+frameworks#UIframeworks-WebEngine).
 
 # Technical issue #1: Embed a web UI in Eclipse
 Our main technical issue is not only to display a web page in Eclipse, but chiefly to extract information from this page: once the user selected some EasySOA Core objects, we want to know _which_ objects were selected.
