@@ -12,6 +12,23 @@ This page is about technical solutions to provide seamless import/export of work
   * Workflow files shall be versioned, i.e. each past version of the files shall be available as well as the current version.
   * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 
+## <a name="status" /> Status
+The chosen solution is solution #2.
+
+Work has started on the "ecm_support" branch of the [JWT SVN repository](http://wiki.eclipse.org/JWT_SVN).
+The model synchronization was identified as a priority, thus there is not file loading/saving support for now.
+
+A good entry point to CMIS Synchronization would be the `org.eclipse.jwt.transformation.ecm.atl.AbstractDmsSynchronizationTransformation` class, in the `transformations/jwt-transformation-ecm-atl` project. It is extended in particular in the `ecm/jwt-ecm-sync-demo` project.
+
+In this branch, the following projects are of interest:
+
+* `ecm/jwt-ecm-sync-base`: the implementation of Model synchronization. It takes an EMF model as input and connects to a CMIS repository to make it look like the given EMF model.
+* `ecm/jwt-ecm-sync-cmis-model`: the EMF model definition of a "CMIS synchronization target". It is used to describe "what we want" on a remote Document Management System, i.e. the "target". It is intended to be instantiated by synchronization users, for example by the mean of an ATL transformation from their own model to this one. 
+* `ecm/jwt-ecm-sync-demo`: a demonstration of how the synchronizer can be used. It features an ATL transformation from the JWT model to a simple model either on Alfresco or Nuxeo.
+* `transformations/jwt-transformation-ecm` and `transformations/jwt-transformation-ecm-atl`: various tools for implementation of model synchronization using the JWT transformation framework. Both projects are based on the `transformations/jwt-transformation-base` project, version 1.3 (see below). 
+
+To integrate model synchronization to the JWT transformations framework, this framework had to be updated. Indeed, until this update it only allowed transformations to take strings as an input, which prevented full introspection of a modeler instance, for example to easily generate pictures of a process. Now we can give any Java object as an input to a transformation, including an modeler instance (WEEditor in JWT). These updates were performed in the `transformations/jwt-transformation-base` project.
+
 ## <a name="solution1" /> Solution #1: WebDAV mountpoint
 ### Idea
 Mount a remote Nuxeo view on the user's filesystem. Then, editors work as usual: they are "fooled", since they don't "know" about EasySOA. Users could browse this filesystem to save/load files at relevant places.
