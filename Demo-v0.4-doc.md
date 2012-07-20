@@ -66,6 +66,9 @@ Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.don
 
 Workaround : set them in bin/nuxeoctl.bat (for JAVA_OPTS, look for the line beginning by : "%JAVA_OPTS%" == "").
 
+##### Buggy WSDLs
+Bugg WSDLs, such as having bad XML, no version and / or containing no service endpoint, are in EasySOA Core the cause of 1. strange api or service names or wsdl and 2. validation failure, and in logs "failed to lock database, timeout" errors. To solve it, remove them all.
+
 ### EasySOA Light
 
 ##### When using a service, I get an "Error code 0"
