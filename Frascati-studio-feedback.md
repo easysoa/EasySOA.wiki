@@ -57,6 +57,7 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
 
 * local deployment didnt work, despite our best efforts. Here's what we got (though zip looks OK, see it in attachement) :
 
+```
 Hibernate: select filetype0_.location as col_0_0_ from FileType filetype0_ where filetype0_.name=? limit ?
 2073256 [qtp5708429-53] INFO org.mortbay.log - build directory for file /tmp/deploy3276767921318141444
 2073256 [qtp5708429-53] INFO org.mortbay.log - build parent directory for zip entry lib/FiboApp1.jar
@@ -317,3 +318,4 @@ java.lang.Exception: Exception trying to deploy contribution in: http://localhos
 	at org.eclipse.jetty.io.nio.SelectChannelEndPoint$1.run(SelectChannelEndPoint.java:40)
 	at org.eclipse.jetty.util.thread.QueuedThreadPool$3.run(QueuedThreadPool.java:529)
 	at java.lang.Thread.run(Thread.java:722)
+```
