@@ -319,3 +319,9 @@ java.lang.Exception: Exception trying to deploy contribution in: http://localhos
 	at org.eclipse.jetty.util.thread.QueuedThreadPool$3.run(QueuedThreadPool.java:529)
 	at java.lang.Thread.run(Thread.java:722)
 ```
+
+
+
+## Franck - 20120724
+
+When we try to set a value to a reference's wsdlLocation in frascati studio. We save correctly but the value is always 'null'.
