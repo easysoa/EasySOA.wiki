@@ -325,7 +325,7 @@ java.lang.Exception: Exception trying to deploy contribution in: http://localhos
 ## Franck - 20120724
 
 When we try to set a value to a reference's wsdlLocation in frascati studio. We save correctly but the value is always 'null'.
-Fixed by [dirix](https://github.com/dirix)  in commit 5402!(svn)
 
 [[pbfrascatistudio.png]]
 
+Fixed by [dirix](https://github.com/dirix)  in commit 5402!(svn)
