@@ -13,7 +13,7 @@ This page is about technical solutions to provide seamless import/export of work
   * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 
 ## <a name="status" /> Status
-The chosen solution is number 2.
+We chose solution number 2.
 
 Work has started on the "ecm_support" branch of the [JWT SVN repository](http://wiki.eclipse.org/JWT_SVN).
 The model synchronization was identified as a priority, thus there is not file loading/saving support for now.
