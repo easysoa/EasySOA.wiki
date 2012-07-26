@@ -13,7 +13,8 @@ This page is about technical solutions to provide seamless import/export of work
   * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 
 ## <a name="status" /> Status
-We chose solution number 2.
+### What's been done
+We chose <a href="#solution2">solution 2</a>.
 
 Work has started on the "ecm_support" branch of the [JWT SVN repository](http://wiki.eclipse.org/JWT_SVN).
 The model synchronization was identified as a priority, thus there is not file loading/saving support for now.
@@ -30,6 +31,17 @@ In this branch, the following projects are of interest:
 To integrate model synchronization to the JWT transformations framework, this framework had to be updated. Indeed, until this update it only allowed transformations to take strings as an input, which prevented full introspection of a modeler instance, for example to easily generate pictures of a process. Now we can give any Java object as an input to a transformation, including an modeler instance (WEEditor in JWT). These updates were performed in the `transformations/jwt-transformation-base` project.
 
 **NOTE:** Keep in mind that, if using Nuxeo, version 5.5-HF09 is required. Previous versions were a bit buggy, especially relating to CMIS relationships support. Note that [a bug is still around](https://jira.nuxeo.com/browse/NXP-9632), preventing Nuxeo Relations from being in sync with CMIS relationships.
+
+### What's left to do
+**Model synchronization:** Once the actual [EasySOA Core model](Final-SOA-model-design) has been defined and implemented, we'll have to create an Eclipse plug-in based on `ecm/jwt-ecm-sync-base` and `transformations/jwt-transformation-ecm-atl` that:
+
+* defines an ATL transformation extracting the information we want on Nuxeo from the JWT model
+* defines the way remote (Nuxeo) objects are matched to local (EMF) ones, and which changes can be performed on the EasySOA repository (see respectively `org.eclipse.jwt.ecm.sync.cmis.strategy.matching.MatchingStrategy` and `org.eclipse.jwt.ecm.sync.cmis.strategy.filtering.FilteringStrategy` in the `ecm/jwt-ecm-sync-base` project)
+* defines a JWT transformation and its input/output definitions. It may be useful to implement some editor-wide settings relative to these IO definitions (to avoid repeatedly typing EasySOA Core's URL, for instance)
+
+That would close the model synchronization issue, provided [Nuxeo's bug](https://jira.nuxeo.com/browse/NXP-9632) is fixed.
+
+**File saving/loading:** For now, we only studied the problem. The Filesystem-level implementation at the bottom of this page describes how we could implement this feature, but this would require to start a new Eclipse plugin from scratch. Integration with the model synchronization feature, in particular, promises to be tricky.
 
 ## <a name="solution1" /> Solution #1: WebDAV mountpoint
 ### Idea
@@ -222,7 +234,7 @@ The URIConverter interface seems to be implemented by org.eclipse.emf.ecore.reso
 * FileURIHandlerImpl (file:/)
 * PlatformResourceURIHandlerImpl (platform:/)
 
-#### Eclipse editors (JWT) load process
+#### Eclipse editors (JWT) loading process
 When an org.eclipse.ui.part.MultiPageEditorPart is created, the org.eclipse.ui.part.MultiPageEditorPart.createPages method is called.
 
 In WEEditor, this method calls org.eclipse.jwt.we.editors.WEEditor.createModel, which:
@@ -234,13 +246,13 @@ In WEEditor, this method calls org.eclipse.jwt.we.editors.WEEditor.createModel, 
 #### Implementation alternatives
 The actual implementation of our "import/export" feature in an Eclipse-based application can take different forms, from the user point of view.
 
-1. Remote resources configured in the project properties, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could be handled at different levels:
+1. Remote resources in an Eclipse project, which would be loaded and saved transparently. According to the [IFile interface definition](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2Fpackage-summary.html), files can be remote, but it seems like a temporary state for not-fetched-yet resources. This could be handled at different levels:
   1. at editor level. A specific editor which would directly provide the model to the sync facility
   2. at filesystem level, using Eclipse File System.
 2. Imported resources, using [the import wizard](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2Fdialogs_wizards_importWizards.htm). 
 3. Synchronized resources. The ECM would act as a Git or SVN repository. This involves adding [team support](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/team.htm) to the plugin.
 
-See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html).
+See also [PTP remote projects](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.ptp.doc.user%2Fhtml%2FlocalVsRemote.html), which seems to be a dead feature.
 
 ##### Editor-level implementation
 ###### File saving/loading
@@ -252,7 +264,7 @@ However, it seems that, when opening "things" in the package/project navigator u
 In order to synchronize the remote model, we would need to either:
 
 * subclass one or several of the org.eclipse.emf.ecore.resource.Resource implementations, and change the default org.eclipse.emf.ecore.resource.Resource.Factory.Registry of the relevant org.eclipse.emf.ecore.resource.ResourceSet in order to create the subclasses in place of the base class. The subclass would handle the "save" method in a special way, not only serializing the resource in a file but also connecting to the ECM to update the model
-* handle the synchronization in WEEditor.save, after saving the files.
+* handle the synchronization externally, by inspecting the JWT model (for example in WEEditor.save, after saving the files)
 
 ##### Filesystem-level implementation
 See [Eclipse help on contributing an alternative filesystem](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_intro.htm). [This subsection dealing with cross-filesystem projects (using links)](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresAdv_efs_resources.htm) and [this page dealing with linked resources](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Fguide%2FresInt_linked.htm) may be especially useful.
@@ -260,9 +272,9 @@ See [Eclipse help on contributing an alternative filesystem](http://help.eclipse
 ###### File saving/loading
 [EFS-CMIS](http://code.google.com/a/eclipselabs.org/p/efs-cmis/) lets you create folders in Eclipse projects wich are actually links to folders on remote ECMs. It was tested against [Alfresco public repository](http://cmis.alfresco.com/) and a local Nuxeo 5.5 instance. 
 
-JWT-WE had to be slightly modified in order to work with EFS-CMIS. The Converter assumes that all files are on the local filesystem (explicit calls to FileInputStream constructor). Therefore, it had to be by-passed when using remote files.
+When testing, JWT-WE had to be slightly modified in order to work with EFS-CMIS. The Converter assumes that all files are on the local filesystem (explicit calls to FileInputStream constructor). Therefore, it had to be by-passed when using remote files.
 
 Otherwise, this seems to work perfectly. It may have to be re-implemented in order to use it in JWT, though, since it uses Alfresco code and some "org.oasis_open.docs" (?) libraries.
 
 ###### Model synchronization
-Does not seem possible. The IFile interface is already defined and cannot be extended since EFS purpose is genericity. Moreover, when saving a file, the Resources are already serialized (to XML, for example): it is impossible to (elegantly) analyze these resources. 
+Does not seem possible at this level. The IFile interface is already defined and cannot be extended since EFS purpose is genericity. Moreover, when saving a file, the Resources are already serialized (to XML, for example): it is impossible to (elegantly) analyze these resources. 
