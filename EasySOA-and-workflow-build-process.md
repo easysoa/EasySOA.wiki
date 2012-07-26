@@ -6,7 +6,7 @@
 * <a href="#jwt">Impact on JWT</a>
 
 ## <a name="analysis" /> Analysis
-Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main functionality is about documenting.
+Here is a rough description of the workflow "build process" as we see it. We chose the perspective of information flow, as EasySOA's main feature is about documenting.
 The notation is loosely based on UML. Here is the meaning of each construct in this particular notation:
 
 * Actors are human users
