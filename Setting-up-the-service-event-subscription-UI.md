@@ -2,7 +2,7 @@ The first step you should do is installing ruby on rails Framework, and get Nuxe
 
 ## Install Ruby on Rails
 
-Recommanded version >=Ruby 1.9.3, download the sources on [ruby on rails](http://rubyonrails.org/) and follow the instructions of the readme file.
+Recommanded version >=Ruby 1.9.3p194, download the sources on [ruby on rails](http://www.ruby-lang.org/en/news/2012/04/20/ruby-1-9-3-p194-is-released/) and follow the instructions of the readme file.
 
 When you finished the ruby installation, run the commands:
 * `sudo gem install rails` _install the rails gems_
