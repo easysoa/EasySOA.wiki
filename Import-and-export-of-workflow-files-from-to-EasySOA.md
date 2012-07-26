@@ -13,7 +13,7 @@ This page is about technical solutions to provide seamless import/export of work
   * (optional) An offline mode should be available, while keeping the data's consistency -- to avoid spreading data on several storages.
 
 ## <a name="status" /> Status
-The chosen solution is solution #2.
+The chosen solution is number 2.
 
 Work has started on the "ecm_support" branch of the [JWT SVN repository](http://wiki.eclipse.org/JWT_SVN).
 The model synchronization was identified as a priority, thus there is not file loading/saving support for now.
@@ -28,6 +28,8 @@ In this branch, the following projects are of interest:
 * `transformations/jwt-transformation-ecm` and `transformations/jwt-transformation-ecm-atl`: various tools for implementation of model synchronization using the JWT transformation framework. Both projects are based on the `transformations/jwt-transformation-base` project, version 1.3 (see below). 
 
 To integrate model synchronization to the JWT transformations framework, this framework had to be updated. Indeed, until this update it only allowed transformations to take strings as an input, which prevented full introspection of a modeler instance, for example to easily generate pictures of a process. Now we can give any Java object as an input to a transformation, including an modeler instance (WEEditor in JWT). These updates were performed in the `transformations/jwt-transformation-base` project.
+
+**NOTE:** Keep in mind that, if using Nuxeo, version 5.5-HF09 is required. Previous versions were a bit buggy, especially relating to CMIS relationships support. Note that [a bug is still around](https://jira.nuxeo.com/browse/NXP-9632), preventing Nuxeo Relations from being in sync with CMIS relationships.
 
 ## <a name="solution1" /> Solution #1: WebDAV mountpoint
 ### Idea
