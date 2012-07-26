@@ -13,7 +13,7 @@ Ultimately, the webapp shall enable:
 * Selection of a set of services to be extracted from the browser to be processed in Eclipse.
 
 # <a name="status" /> Status
-Projects were created in the [EasySOA-Incubation repository](https://github.com/easysoa/EasySOA-Incubation) they are children of the [easysoa-registry-query](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query) project.
+Several projects were created in the [EasySOA-Incubation repository](https://github.com/easysoa/EasySOA-Incubation). They are children of the [easysoa-registry-query](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query) project. For now, they're only "experimental" projects, focusing more on the exploratory part ("how to do this?") than on the actual achievement of the wanted features.
 
 * [easysoa-registry-query-nuxeo-test-model](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-nuxeo-test-model) is a Nuxeo package defining a basic EasySOA model. It is used as a stable ground for the other projects, which enables developing independently from the ongoing model refactoring. It will be removed once the actual EasySOA model is up & running.
 * [easysoa-registry-query-eclipse-browser](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-query/easysoa-registry-query-eclipse-browser) is an Eclipse plugin addressing the technical issue #1 below. It is really just an experiment for now. Since it uses Tycho, you must use Maven 3 to build it.
