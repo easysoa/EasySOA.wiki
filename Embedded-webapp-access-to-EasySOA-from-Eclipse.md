@@ -1,4 +1,4 @@
-This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features. Some more information is available [on the EasySOA consortium mailing list](https://groups.google.com/d/msg/easysoa-consortium/GvU3ZGm5X44/1VABwf-E-V8J)
+This page gathers information needed to create an webapp designed to be embedded in an Eclipse browser and enabling access to EasySOA features. Some more information is available [on the EasySOA consortium mailing list (in french)](https://groups.google.com/d/msg/easysoa-consortium/GvU3ZGm5X44/1VABwf-E-V8J)
 
 # Why?
 This technique is considered in the EasySOA project in two separate cases ([[Service connector settings retrieval]] and Talend Open Studio integration). In both cases, it has the same purpose: allow to extract information from EasySOA in an Eclipse plug-in whithout coupling the plugin to the whole EasySOA model.
