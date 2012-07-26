@@ -17,7 +17,7 @@ This page is about technical solutions to provide seamless import/export of work
 We chose <a href="#solution2">solution 2</a>.
 
 Work has started on the "ecm_support" branch of the [JWT SVN repository](http://wiki.eclipse.org/JWT_SVN).
-The model synchronization was identified as a priority, thus there is not file loading/saving support for now.
+The model synchronization was identified as a priority, thus there is no file loading/saving support for now.
 
 A good entry point to CMIS Synchronization would be the `org.eclipse.jwt.transformation.ecm.atl.AbstractDmsSynchronizationTransformation` class, in the `transformations/jwt-transformation-ecm-atl` project. It is extended in particular in the `ecm/jwt-ecm-sync-demo` project.
 
