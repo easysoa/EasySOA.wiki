@@ -64,22 +64,22 @@ Additional, non-trivial features could capitalize on these added information in 
 * Ted, technical architect
 
 ### User story #1
-* Bob creates a new BP diagram in his favorite editor <a href="userstorynote1">[1]</a>
-* Before drawing anything, he defines, in the process properties, the "context information" <a href="userstorynote2">[2]</a>
+* Bob creates a new BP diagram in his favorite editor <a href="#userstorynote1">[1]</a>
+* Before drawing anything, he defines, in the process properties, the "context information" <a href="#userstorynote2">[2]</a>
 * Bob draws diagrams. He saves periodically the file to EasySOA, where clients can review the models later if they wish.
 * When clients are content with the model, Bob saves the last version and closes his editor.
 * Bob informs Ted that he can start working.
 
-* Ted imports the diagram from EasySOA in his favorite editor <a href="userstorynote1">[1]</a>. Thus he creates a new, "technical" workflow diagram in EasySOA (**TODO**: is it mandatory? (e.g. in JWT))
+* Ted imports the diagram from EasySOA in his favorite editor <a href="#userstorynote1">[1]</a>. Thus he creates a new, "technical" workflow diagram in EasySOA (**TODO**: is it mandatory? (e.g. in JWT))
 * While working, Ted periodically saves his diagram to EasySOA.
 * Optionally, Ted completes the "context" <a href="userstorynote2">[2]</a> with technical information
 * Ted reviews the business architecture
 * Optionally, Ted refactors the diagram to reflect the technical architecture. He can split the process into several subprocesses, each one related to a subsystem.
-* Ted adds web service applications (each one modeling a provided service already known in EasySOA <a href="userstorynote3">[3]</a>). Each time he adds an application:
+* Ted adds web service applications (each one modeling a provided service already known in EasySOA <a href="#userstorynote3">[3]</a>). Each time he adds an application:
   * a wizard appears, listing all available services (in the process context)
   * Ted filters the web services (by name, by including system, ...)
   * Ted selects the service he wants to add
-  * A new application appears on the diagram, showing at least some cosmetic information (service name) <a href="userstorynote4">[4]</a>
+  * A new application appears on the diagram, showing at least some cosmetic information (service name) <a href="#userstorynote4">[4]</a>
 * When he's done, Ted saves one last time
 * Ted exports his model from JWT to an executable format, e.g. Bonita's ".bar" files.
 * Ted closes his editor.
