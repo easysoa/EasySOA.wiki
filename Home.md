@@ -163,7 +163,7 @@
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]] | [[Nuxeo and SOAP]]
   * [[EasySOA Light Architectural Issues]]
-  * [[FraSCAti Architectural Issues]] | [[Frascati in Nuxeo Alternatives]]
+  * [[Frascati in Nuxeo Architecture]] | [[FraSCAti Architectural Issues]] | [[Frascati in Nuxeo Alternatives]]
   * [[Monitoring authentication alternatives]]
   * [[List of prototyped features]]
   * [[EasySOA proxy use cases]]
