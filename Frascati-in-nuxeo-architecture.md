@@ -12,7 +12,8 @@
 * FraSCAti lib dir : nxserver/frascati/lib and its <app>/lib dirs for apps : httpdiscoveryproxy, 
 
 ## 3. Reapply those rules on current source tree :
-Minimalize and interfacize (A) and (B). Then what remains in there, still any required implementations that would ask for splitting in new interfaces-only projects ?
+* put shared libs in their true place when clear, ex. smarttravel-model to frascati/(apps/smarttravel/)lib
+* Minimalize and interfacize (A) and (B). Then what remains in there, still any required implementations that would ask for splitting in new interfaces-only projects ?
 
 ## 4. Rearchitecture :
 TODO architecture session with Jérémie (including : having a remote FraSCAti, FraSCAti Studio...)
