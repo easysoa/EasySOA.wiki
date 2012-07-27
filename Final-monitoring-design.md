@@ -129,6 +129,23 @@ Monitoring architecture has to be flexible, so that it can be fed by QoSEvents f
 ### Talend compatibility
 see example http://jira.talendforge.org/browse/TESB-1682
 
+#### Talend service activity monitoring
+Here's what's in Talend about monitoring right now.
+
+what : http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition
+
+service : MonitoringService.putEvents() https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-common/src/main/java/org/talend/esb/sam/common/service
+
+agent :
+* monitoring events produced by interceptor https://github.com/Talend/tesb-rt-se/tree/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent
+* with the following info : https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/eventproducer/MessageToEventMapper.java
+* then collected at bus level and sent to remote (central) sam service https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/collector/EventCollector.java
+* by spring scheduler (by default 500 ms) https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/resources/META-INF/tesb/agent-context.xml
+
+server : persists monitoring events using spring jdbctemplate, simple servlet based ui https://github.com/Talend/tesb-rt-se/tree/master/sam/sam-server/src/main/java/org/talend/esb/sam/server
+
+on both sides : handlers (password removal, custom info), filters (jxpath)
+
 ### Final model
 
 ExchangeMonitoringEvent :
