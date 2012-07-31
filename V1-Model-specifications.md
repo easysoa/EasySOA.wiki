@@ -7,7 +7,7 @@
 3. [Deployment-level](#wiki-3)
 4. [Transversal](#wiki-4)
 
-<img src="img/v1/model-small.png" />
+<img src="img/v1/model.png" />
 
 
 ## <a name="1" />Design-level
