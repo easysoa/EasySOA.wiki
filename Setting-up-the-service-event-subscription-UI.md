@@ -37,9 +37,9 @@ In the main application folder run the command:
 
 thin start        _This will launch a rails web server_ 
 
-Access this url http://localhost:3000/users/connexion with your prefered web vbrower.
+Access this url http://localhost:3000/users/connexion with your prefered web brower.
 
-Then enter login and password, this will redirect you to the nuxeo authorize url, enter your nuxeo's nuxeo information then It will ask you about the time you want your access token been available.
+Then enter login and password, this will redirect you to the nuxeo authorize url, enter your nuxeo's information then It will ask you about the time you want your access token been available.
 if you are already registered in the application database, you will be redirect to the welcome page, if not you will be redirect to the register page,If you complete and validateteh form you will access to the welcome page.
 
 
