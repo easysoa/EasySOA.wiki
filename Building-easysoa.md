@@ -75,7 +75,7 @@ mvn -Dtest=*MyClassName install
 In the surefire plugin conf, set forkMode to "always". To debug forked tests, add -Dmaven.surefire.debug="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000 -Xnoagent" to the mvn command line.
 
 #### Maven doesn't work (FraSCAti, Nuxeo)
- * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or in the MAVEN_OPTS env var (export MAVEN_OPTS=”-Xmx512m”) or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
+ * OutOfMemory errors : increase maven's RAM by adding -Xmx512m either in your mvn.sh/.bat or in the MAVEN_OPTS env var (```export MAVEN_OPTS=”-Xmx512m”``` in command line shell or in your $HOME/.bashrc ) or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
 
 #### Maven find errors in Nuxeo POMs
 
