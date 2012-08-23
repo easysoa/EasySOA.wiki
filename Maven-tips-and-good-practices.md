@@ -40,7 +40,7 @@ Use the "-N" Maven option (-N,--non-recursive: Do not recurse into sub-projects)
 
 ## How to solve m2e "Plugin execution not covered by lifecycle configuration" problem in pom.xml :
 
-Ignore it by adding in pom.xml a snippet like said at http://wiki.eclipse.org/M2E_plugin_execution_not_covered#ignore_plugin_goal , or use one of the other methods listed there.
+Like said [here](http://wiki.eclipse.org/M2E_plugin_execution_not_covered#ignore_plugin_goal), tell m2e to ignore it, either by adding in pom.xml a snippet in pluginManagement or by right-click > Quick Fix on error in Problems view, or use one of the other methods listed there.
 
 ## More tips and options
 
