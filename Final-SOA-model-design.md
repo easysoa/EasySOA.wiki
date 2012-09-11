@@ -56,7 +56,9 @@
 </tr>
 <tr>
 <th>Nuxeo Content Model implementation</th>
-<td>[[Folder versioning]]</td>
+<td>[[Folder versioning]]<br/>
+[[Folder versioning and publishing]]
+</td>
 </tr>
 <tr>
 <th>REST API design</th>
