@@ -7,7 +7,12 @@
 * **TODO** To make it easy to maintain and enrich, keep the number of shared libs fixed and small. If possible only have API jars, since there won't be a risk they pull other problematic dependencies along, and they also ensure a good architectural splitting.
 
 ## 2. For now (20120726) :
-* shared lib dir (serviceRegistry/lib i.e. tomcat's) : cxf, proxy-api-* ((A) called by filter in Nuxeo), registry-api-* ((B) FraSCAti calls Nuxeo at SCA parsing discovery)
+* shared lib dir (serviceRegistry/lib i.e. tomcat's) :
+ * cxf, JAXWS annotations, jaxb-impl, WSDL4j, Xalan
+ * jetty,
+ * FraSCAti API (SCA / OSOA / FraSCAti models as well as ecore / XMI / EMF),
+ * proxy-api-* (called by filter in Nuxeo (A)) as well as http-client, various commons, some json libs, easywsdl, esper (?!)
+ * registry-api-* (FraSCAti calls Nuxeo at SCA parsing discovery (B))
 * Nuxeo lib dirs : nxserver/lib and OSGi bundle dirs : nxserver/bundles, nxserver/plugins
 * FraSCAti lib dir : nxserver/frascati/lib and its <app>/lib dirs for apps : httpdiscoveryproxy, 
 
