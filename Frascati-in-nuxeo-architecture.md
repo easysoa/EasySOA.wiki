@@ -6,7 +6,7 @@
 * FraSCAti application dependencies (ex. smarttravel model) go in app/lib (**TODO** also for proxy)
 * **TODO** To make it easy to maintain and enrich, keep the number of shared libs fixed and small. If possible only have API jars, since there won't be a risk they pull other problematic dependencies along, and they also ensure a good architectural splitting.
 
-## 2. For now (20120726) :
+## 2. For now (20120918) :
 * shared lib dir (serviceRegistry/lib i.e. tomcat's) :
  * cxf, jaxb-impl, WSDL4j
  * jetty,
@@ -24,3 +24,8 @@
 
 ## 4. Rearchitecture :
 TODO architecture session with Jérémie (including : having a remote FraSCAti, FraSCAti Studio...)
+
+## BONUS shared lib dir 20120918 :
+```
+d
+```
