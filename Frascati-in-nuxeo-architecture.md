@@ -8,11 +8,13 @@
 
 ## 2. For now (20120726) :
 * shared lib dir (serviceRegistry/lib i.e. tomcat's) :
- * cxf, JAXWS annotations, jaxb-impl, WSDL4j, Xalan
+ * cxf, jaxb-impl, WSDL4j
  * jetty,
  * FraSCAti API (SCA / OSOA / FraSCAti models as well as ecore / XMI / EMF),
- * proxy-api-* (called by filter in Nuxeo (A)) as well as http-client, various commons, some json libs, easywsdl, esper (?!)
+ * proxy-api-* (called by filter in Nuxeo (A)) as well as http-client, various commons, some json libs, esper (?!)
  * registry-api-* (FraSCAti calls Nuxeo at SCA parsing discovery (B))
+ * Scaffolder **TODO move near Scaffolder** : easywsdl, xalan, xom
+ * also : JAXWS annotations, maven
 * Nuxeo lib dirs : nxserver/lib and OSGi bundle dirs : nxserver/bundles, nxserver/plugins
 * FraSCAti lib dir : nxserver/frascati/lib and its <app>/lib dirs for apps : httpdiscoveryproxy, 
 
