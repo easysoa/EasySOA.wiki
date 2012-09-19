@@ -9,11 +9,11 @@
 ## 2. For now (20120918) :
 * shared lib dir (serviceRegistry/lib i.e. tomcat's) :
  * cxf, jaxb-impl, WSDL4j
- * jetty,
+ * jetty (required by CXF, used by frascati-binding-ws module),
  * FraSCAti API (SCA / OSOA / FraSCAti models as well as ecore / XMI / EMF),
  * proxy-api-* (called by filter in Nuxeo (A)) as well as http-client, various commons, some json libs, esper (?!)
  * registry-api-* (FraSCAti calls Nuxeo at SCA parsing discovery (B))
- * Scaffolder **TODO move near Scaffolder** : easywsdl, xalan, xom
+ * Scaffolder **TODO move near Scaffolder** : easywsdl (moved in frascati lib folder), xalan, xom (xalan and xom are also required for CXF, not only by easywsdl)
  * also : JAXWS annotations, maven
 * Nuxeo lib dirs : nxserver/lib and OSGi bundle dirs : nxserver/bundles, nxserver/plugins
 * FraSCAti lib dir : nxserver/frascati/lib and its <app>/lib dirs for apps : httpdiscoveryproxy, 
@@ -71,12 +71,12 @@ easysoa-samples-smarttravel-currency-model-0.5-SNAPSHOT.jar
 easysoa-samples-smarttravel-meteo-model-0.5-SNAPSHOT.jar
 easysoa-samples-smarttravel-summary-model-0.5-SNAPSHOT.jar
 easysoa-samples-smarttravel-translate-model-0.5-SNAPSHOT.jar
-easywsdl-schema-2.1.jar
-easywsdl-wsdl-2.1.jar
+easywsdl-schema-2.1.jar (Moved in frascati lib folder)
+easywsdl-wsdl-2.1.jar (Moved in frascati lib folder)
 ecore-2.4.0.jar
 ecore-xmi-2.4.0.jar
 el-api.jar
-esper-4.2.0.jar
+esper-4.2.0.jar (Moved in frascati lib folder)
 ezmorph-1.0.4.jar
 frascati-model-2.0.1.3.jar
 freemarker-2.3.11.jar
