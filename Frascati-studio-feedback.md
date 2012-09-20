@@ -4,6 +4,7 @@
 
 Checkouted the source from SVN, create MySQL, database & filled it, compiled & run.
 
+### http://jira.ow2.org/browse/FRASCATI-91
 * add to README
    - to create & fill database in command line : ```create database easysoasimplified``` in mysql -u root -p then in command line : ```mysql -u root -p < *.sql```
    - to debug : export MAVEN_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 $MAVEN_OPTS"
@@ -13,16 +14,21 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
 * add to README FAQ
     - to avoid error "java.lang.OutOfMemoryError: PermGen space" : export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS" (happens ex. when proxying http://www.w3schools.com/webservices/tempconvert.asmx?WSDL )
 
-* we've succeeded in creating a account without home directory => better check or rollback ?
-
+### http://jira.ow2.org/browse/FRASCATI-89
 * [frascati studio home]/lib is not created automatically, therefore SCACompiler.getClassPath() fails ("not found") until it exists
 
+### http://jira.ow2.org/browse/FRASCATI-90 More complete application generation 
+
+### http://jira.ow2.org/browse/FRASCATI-92
 * composite templates come with a script implementation, but loading / saving its script source does not work. We've had to patch ServiceManagerImpl.isFileInApplication() by adding :
 
         if (file.endsWith(".js")) {
         	file = file.substring(0, file.length() -3);
         	file = file.replace(File.separator, ".");
         }
+
+### others
+* we've succeeded in creating a account without home directory => better check or rollback ?
 
 * local deployment didnt work, despite our best efforts. Here's what we got (though zip looks OK, see it in attachement) :
 
