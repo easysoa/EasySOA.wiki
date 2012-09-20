@@ -39,6 +39,7 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
 
 
 * add to README how to
+   - create & fill database in command line : ```create database easysoasimplified``` in mysql -u root -p then in command line : ```mysql -u root -p < *.sql```
    - debug : export MAVEN_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 $MAVEN_OPTS"
    - package & deploy in production / standalone / without maven
 
