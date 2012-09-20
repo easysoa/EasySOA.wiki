@@ -4,14 +4,14 @@
 
 Checkouted the source from SVN, create MySQL, database & filled it, compiled & run.
 
-
-* add to README how to
-   - create & fill database in command line : ```create database easysoasimplified``` in mysql -u root -p then in command line : ```mysql -u root -p < *.sql```
-   - debug : export MAVEN_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 $MAVEN_OPTS"
-   - package & deploy in production / standalone / without maven
+* add to README
+   - to create & fill database in command line : ```create database easysoasimplified``` in mysql -u root -p then in command line : ```mysql -u root -p < *.sql```
+   - to debug : export MAVEN_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 $MAVEN_OPTS"
+   - how to package & deploy in production / standalone / without maven
    - The Frascati studio service is deployed at [http://localhost:8095/easySoa/](http://localhost:8095/easySoa/)
 
-* error when proxying http://www.w3schools.com/webservices/tempconvert.asmx?WSDL : java.lang.OutOfMemoryError: PermGen space => export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS"
+* add to README FAQ
+    - to avoid error "java.lang.OutOfMemoryError: PermGen space" : export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS" (happens ex. when proxying http://www.w3schools.com/webservices/tempconvert.asmx?WSDL )
 
 * we've succeeded in creating a account without home directory => better check or rollback ?
 
