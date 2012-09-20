@@ -11,6 +11,8 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
    - package & deploy in production / standalone / without maven
    - The Frascati studio service is deployed at [http://localhost:8095/easySoa/](http://localhost:8095/easySoa/)
 
+* error when proxying http://www.w3schools.com/webservices/tempconvert.asmx?WSDL : java.lang.OutOfMemoryError: PermGen space => export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS"
+
 * we've succeeded in creating a account without home directory => better check or rollback ?
 
 * [frascati studio home]/lib is not created automatically, therefore SCACompiler.getClassPath() fails ("not found") until it exists
