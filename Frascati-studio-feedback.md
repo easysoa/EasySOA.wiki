@@ -1,6 +1,14 @@
 # FraSCAti Studio feedback
 
-## Franck & Marc - 20120723
+## perimeter to test
+* standalone :
+ * redoing in FraSCAti Studio the Fibonacci sample, first as Java and then as JavaScript TODO source
+ * creating WS proxies for WSDLs provided by EasySOA samples : PureAirFlowers & SmartTravel WSDLs (if possible also its Currency & Weather WSDLs TODO URLs), see https://github.com/easysoa/EasySOA/blob/master/samples
+ * redoing in FraSCAti Studio the Glue sample : https://github.com/easysoa/EasySOA/blob/master/samples/easysoa-samples-events/src/test/resources/eventPafSample.composite 
+
+* with EasySOA Core : WSDL (or even JAXWS/RS) lookup in EasySOA, register app in EasySOA, on-demand proxies
+
+## Franck & Marc - 20120723 and Jérémie & Marc - 20120920
 
 Checkouted the source from SVN, create MySQL, database & filled it, compiled & run.
 
@@ -27,8 +35,10 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
         	file = file.replace(File.separator, ".");
         }
 
-### others
+### http://jira.ow2.org/browse/FRASCATI-92
 * we've succeeded in creating a account without home directory => better check or rollback ?
+
+### others
 
 * local deployment didnt work, despite our best efforts. Here's what we got (though zip looks OK, see it in attachement) :
 
