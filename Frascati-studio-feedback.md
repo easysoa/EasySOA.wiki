@@ -2,7 +2,7 @@
 
 ## perimeter to test
 * standalone :
- * redoing in FraSCAti Studio the Fibonacci sample, first as Java and then as JavaScript TODO source
+ * redoing in FraSCAti Studio the Fibonacci sample (using basic service template with an http binding), first as Java and then as JavaScript (TODO source)
 
 Java Interface source :
 
