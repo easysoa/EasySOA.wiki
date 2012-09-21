@@ -4,7 +4,7 @@
 * standalone :
  * redoing in FraSCAti Studio the Fibonacci sample, first as Java and then as JavaScript TODO source
 
-Interface
+Java Interface source :
 
 ```
 package org.ow2.frascati.api;
@@ -16,7 +16,7 @@ public interface MyFibo2 {
 }
 ```
 
-Implementation
+Java Implementation souce :
 
 ```
 package org.ow2.frascati.impl;
