@@ -8,11 +8,8 @@ Interface
 
 `
 package org.ow2.frascati.api;
-
 public interface MyFibo2 {
-    
     public int computeFibo(int i);
-    
 }
 `
 
@@ -23,24 +20,18 @@ package org.ow2.frascati.impl;
 import java.util.HashMap;
 import java.util.Map;
 import org.ow2.frascati.api.MyFibo2;
-
 public class MyFibo2Impl implements MyFibo2 {
-
     private static Map<Integer, Integer> map = new HashMap<Integer, Integer>();
-
     public int computeFibo(int param0){
         if (param0 == 1 || param0 == 2) {
             return 1;
         }
- 
         Integer valeur = map.get(param0);
         if (valeur != null) {
             return valeur;
         }
- 
         valeur = computeFibo(param0 - 1) + computeFibo(param0 - 2);
         map.put(param0, valeur);
- 
         return valeur;        
     }
 }
