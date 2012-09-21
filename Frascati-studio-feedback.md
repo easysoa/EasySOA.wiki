@@ -6,7 +6,7 @@
 
 Interface
 
-`
+```
 package org.ow2.frascati.api;
 
 public interface MyFibo2 {
@@ -14,7 +14,7 @@ public interface MyFibo2 {
     public int computeFibo(int i);
 
 }
-`
+```
 
 Implementation
 
