@@ -18,7 +18,7 @@ public interface MyFibo2 {
 
 Implementation
 
-`
+```
 package org.ow2.frascati.impl;
 import java.util.HashMap;
 import java.util.Map;
@@ -38,7 +38,7 @@ public class MyFibo2Impl implements MyFibo2 {
         return valeur;        
     }
 }
-`
+```
 
  * creating WS proxies for WSDLs provided by EasySOA samples : PureAirFlowers & SmartTravel WSDLs (if possible also its Currency & Weather WSDLs TODO URLs), see https://github.com/easysoa/EasySOA/blob/master/samples
  * redoing in FraSCAti Studio the Glue sample : https://github.com/easysoa/EasySOA/blob/master/samples/easysoa-samples-events/src/test/resources/eventPafSample.composite 
