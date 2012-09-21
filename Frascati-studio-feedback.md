@@ -55,7 +55,8 @@ Checkouted the source from SVN, create MySQL, database & filled it, compiled & r
    - to debug : export MAVEN_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=8000 $MAVEN_OPTS"
    - how to package & deploy in production / standalone / without maven
    - The Frascati studio service is deployed at [http://localhost:8095/easySoa/](http://localhost:8095/easySoa/)
-   - To deploy localy, the cloud simulation service must be launched in a separated process with this command : "mvn -Pexplorer -Pweb" executed in "frascati-studio\src\test\resources\Helloworld" folder.
+   - To deploy localy, the cloud simulation service must be launched in a separated process with this command : ```mvn -Pexplorer -Pweb``` executed in ```frascati-studio\src\test\resources\Helloworld``` folder
+
 
 * add to README FAQ
     - to avoid error "java.lang.OutOfMemoryError: PermGen space" : export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS" (happens ex. when proxying http://www.w3schools.com/webservices/tempconvert.asmx?WSDL )
