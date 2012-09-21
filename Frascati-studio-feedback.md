@@ -305,9 +305,12 @@ java.lang.Exception: Exception trying to deploy contribution in: http://localhos
 	at java.lang.Thread.run(Thread.java:722)
 ```
 
+## OK
 
+### when deploying, fails if app/lib does not exist
+**OK** Created at app init in ServiceManagerImpl.createApplication() (seen line 164 of rev 5481 by mdutoo 20120921)
 
-## Franck - 20120724
+### Franck - 20120724
 
 When we try to set a value to a reference's wsdlLocation in frascati studio. We save correctly but the value is always 'null'.
 
