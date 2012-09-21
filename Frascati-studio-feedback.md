@@ -41,6 +41,11 @@ public class MyFibo2Impl implements MyFibo2 {
 ```
 
  * creating WS proxies for WSDLs provided by EasySOA samples : PureAirFlowers & SmartTravel WSDLs (if possible also its Currency & Weather WSDLs TODO URLs), see https://github.com/easysoa/EasySOA/blob/master/samples
+
+Pure air flowers WSDL address : ```http://localhost:9010/PureAirFlowers/?wsdl```
+Smart travel currency WSDL address : ```http://localhost:9020/CurrencyServerWebService?wsdl```
+Smart travel weather WSDL address : ```http://localhost:9020/WeatherService?wsdl```
+
  * redoing in FraSCAti Studio the Glue sample : https://github.com/easysoa/EasySOA/blob/master/samples/easysoa-samples-events/src/test/resources/eventPafSample.composite 
 
 * with EasySOA Core : WSDL (or even JAXWS/RS) lookup in EasySOA, register app in EasySOA, on-demand proxies
