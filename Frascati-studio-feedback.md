@@ -2,7 +2,7 @@
 
 ## perimeter to test
 * standalone :
- * redoing in FraSCAti Studio the Fibonacci sample (using basic service template with an http binding), first as Java and then as JavaScript (TODO source)
+ * redoing in FraSCAti Studio the Fibonacci sample (using basic service template with an http binding), first as Java and then as JavaScript (With the last Frascati studio snapshot version updated today 21/09/2012, it is not possible to create a basic service with javascript implementation, only java is displayed in list)
 
 Java Interface source :
 
