@@ -1,8 +1,9 @@
 # FraSCAti Studio feedback
 
 ## perimeter to test
-* standalone :
- * Basic service template : redoing in FraSCAti Studio the Fibonacci sample, with a WS or JAXRS binding, first as Java and then as JavaScript. **21/09/2012** : it is not possible to create a basic service with javascript implementation (only java is displayed in list) ; JAXRS fails ([FRASCATI-100](http://jira.ow2.org/browse/FRASCATI-100))
+
+### perimeter to test - standalone :
+* Basic service template : redoing in FraSCAti Studio the Fibonacci sample, with a WS or JAXRS binding, first as Java and then as JavaScript. **21/09/2012** : it is not possible to create a basic service with javascript implementation (only java is displayed in list) ; JAXRS fails ([FRASCATI-100](http://jira.ow2.org/browse/FRASCATI-100))
 
 Java Interface source :
 
@@ -40,7 +41,7 @@ public class MyFibo2Impl implements MyFibo2 {
 }
 ```
 
- * creating WS proxies for WSDLs provided by EasySOA samples : PureAirFlowers & SmartTravel WSDLs (if possible also its Currency & Weather WSDLs), see https://github.com/easysoa/EasySOA/blob/master/samples
+* creating WS proxies for WSDLs provided by EasySOA samples : PureAirFlowers & SmartTravel WSDLs (if possible also its Currency & Weather WSDLs), see https://github.com/easysoa/EasySOA/blob/master/samples
 
 Pure air flowers WSDL address : ```http://localhost:9010/PureAirFlowers/?wsdl```
 
@@ -48,12 +49,13 @@ Smart travel currency WSDL address : ```http://localhost:9020/CurrencyServerWebS
 
 Smart travel weather WSDL address : ```http://localhost:9020/WeatherService?wsdl```
 
- * redoing in FraSCAti Studio the Glue sample : https://github.com/easysoa/EasySOA/blob/master/samples/easysoa-samples-events/src/test/resources/eventPafSample.composite 
+* redoing in FraSCAti Studio the Glue sample : https://github.com/easysoa/EasySOA/blob/master/samples/easysoa-samples-events/src/test/resources/eventPafSample.composite 
 
-* with EasySOA Core :
- * **TODO spec** WSDL (or even JAXWS/RS) lookup in EasySOA,
- * **TODO spec** register app in EasySOA,
- * **TODO spec** on-demand proxies
+### perimeter to test - with EasySOA Core :
+* **TODO spec** WSDL (or even JAXWS/RS) lookup in EasySOA,
+* **TODO spec** register app in EasySOA,
+* **TODO spec** on-demand proxies
+
 
 ## Franck & Marc - 20120723 and Jérémie & Marc - 20120920
 
