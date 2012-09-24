@@ -369,6 +369,10 @@ When we try to set a value to a reference's wsdlLocation in frascati studio. We 
 
 Fixed by [dirix](https://github.com/dirix)  in commit 5402!(svn) - **OK** checked by jguillemotte 20120920
 
+## Easysoa Use cases
+
+TODO : Describe the tests made with cxf intents => how to reproduce, explain the modifications, ....
+
 
 ## 20120430 Tested features
 
