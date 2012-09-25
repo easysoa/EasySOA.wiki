@@ -371,8 +371,25 @@ Fixed by [dirix](https://github.com/dirix)  in commit 5402!(svn) - **OK** checke
 
 ## Easysoa Use cases
 
-TODO : Describe the tests made with cxf intents => how to reproduce, explain the modifications, ....
+Add a FraSCAti CXF intent in a FraSCAti studio App.
 
+* First test with Logging intent. Make a Proxy WS app implemented in javascript (for instance named ProxyWsWeatherService) with Easysoa smart travel Weather service (http://localhost:9020/WeatherService?wsdl).
+To add the intent, go to your personnal directory (eg : /home/your/name/documents) and find the frascati-studio folder. Then open it and go to the ProxyWsWeatherService folder and go in the src/main/ressources folder. Open the composite file with a text editor and find the client binding WS (the sca:binding.ws tag is included in a sca:reference tag). Then just add the following attribute in the client binding WS tag :  ```requires="Logging"```. Save the modification and redeploy the app.
+
+* Second test with Proxy WS intent. Make a Proxy WS app implemented in javascript (for instance named ProxyWsWeatherService) with Easysoa smart travel Weather service (http://localhost:9020/WeatherService?wsdl).
+To add the intent, go to your personnal directory (eg : /home/your/name/documents) and find the frascati-studio folder. Then open it and go to the ProxyWsWeatherService folder and go in the src/main/ressources folder. 
+Add a new file named cxfProxyIntentConf.composite containing the following code :
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<composite xmlns="http://www.osoa.org/xmlns/sca/1.0" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="cxfProxyIntentConf">
+  <include name="ProxyServerIntent"/>
+  <property name="ProxyServer">localhost</property>
+  <property name="ProxyServerPort" type="xsd:int">8082</property>
+</composite>
+```
+
+Open the composite file named ProxyWsWeatherService.composite with a text editor and find the client binding WS (the sca:binding.ws tag is included in a sca:reference tag). Then just add the following attribute in the client binding WS tag :  ```requires="cxfProxyIntentConf"```. Save the modification and redeploy the app.
 
 ## 20120430 Tested features
 
