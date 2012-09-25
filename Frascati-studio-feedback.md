@@ -379,7 +379,7 @@ To add the intent, go to your personnal directory (eg : /home/your/name/document
 * Second test with Proxy WS intent. Make a Proxy WS app implemented in javascript (for instance named ProxyWsWeatherService) with Easysoa smart travel Weather service (http://localhost:9020/WeatherService?wsdl).
 To add the intent, go to your personnal directory (eg : /home/your/name/documents) and find the frascati-studio folder. Then open it and go to the ProxyWsWeatherService folder and go in the src/main/ressources folder. 
 Open the composite file named ProxyWsWeatherService.composite with a text editor and find the client binding WS (the sca:binding.ws tag is included in a sca:reference tag). Then just add the following attribute in the client binding WS tag :  ```requires="cxfProxyIntentConf"```.
-Add a new file named cxfProxyIntentConf.composite containing the following code :
+Add a new file named 'cxfProxyIntentConf.composite' containing the following code :
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
