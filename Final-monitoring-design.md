@@ -152,3 +152,34 @@ ExchangeMonitoringEvent :
 
 
 * ...
+
+###Installation Talend Service Activity Monitoring server (working with mysql) in Easysoa :
+
+* Copy mysql-connector-java-5.1.22-bin.jar in serviceRegistry/lib
+* Copy sam-server-war.war in serviceRegistry/webapps
+* copy create_mysql.sql file in serviceRegistry/webapps or create manually the base (samDB) in mysql with this script.
+* Open the tomcat context.xml file in serviceRegistry/conf/ and add this resource tag :
+```<Resource name="jdbc/datasource" auth="Container"
+              type="javax.sql.DataSource" username="root" password=""
+              driverClassName="com.mysql.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/samDB"
+              maxActive="8" maxIdle="30" maxWait="10000"/>```
+
+* Modify the file serviceRegistry/webapps/logserver.properties :
+comment the block derby and uncomment the block mysql
+
+```#for Derby (by default)
+#db.datasource=java:comp/env/jdbc/datasource
+#db.dialect=derbyDialect
+#db.recreate=true
+#db.createsql=create.sql
+
+#for Mysql
+db.datasource=java:comp/env/jdbc/datasource
+db.dialect=mysqlDialect
+db.recreate=false
+db.createsql=create_mysql.sql```
+
+To check if the SAM server is started, go to : http://localhost:8080/sam-server-war/
+
+The SAM server expose a WSDL at : http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl
