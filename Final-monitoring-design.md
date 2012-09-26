@@ -188,4 +188,4 @@ comment the block derby and uncomment the block mysql
 
 To check if the SAM server is started, go to : http://localhost:8080/sam-server-war/
 
-The SAM server expose a WSDL at : http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl
+The SAM server expose a WSDL at : [http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/main/resources/SAMWebService.wsdl)
