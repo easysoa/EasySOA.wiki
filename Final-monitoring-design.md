@@ -157,7 +157,7 @@ ExchangeMonitoringEvent :
 
 * Copy mysql-connector-java-5.1.22-bin.jar in serviceRegistry/lib
 * Copy sam-server-war.war in serviceRegistry/webapps
-* Copy create_mysql.sql file in serviceRegistry/webapps or create manually the base (samDB) in mysql with this script.
+* Copy create_mysql.sql file in serviceRegistry/webapps or create manually the base (samDB) in mysql with this script. **Warning** : the storage engine for the database tables must be 'MyIsam'. If it is not the case, the SAM server will send back a success response but the events will not be persisted in the database.
 * Open the tomcat context.xml file in serviceRegistry/conf/ and add this resource tag :
 ```
 <Resource name="jdbc/datasource" auth="Container"
