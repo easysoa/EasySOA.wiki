@@ -198,7 +198,7 @@ Architecture of the solution : ... link
 limits : no message id or flow id, so can't correlate among req / resps & client / server
 
 ### Using SAM from FraSCAti - LATER v2 alternatives : call SAM Server from a dedicated CXF Intent
-* Add Message & FlowIdProducer using another CXF InterceptorIntent, like in []()
-* Try using SAM Agent by setting up its feature from FraSCAti as in []()
+* Add Message & FlowIdProducer using another CXF InterceptorIntent, like in [https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/feature/EventFeature.java](https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/feature/EventFeature.java)
+* Try using SAM Agent by setting up its feature from FraSCAti as in [https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/feature/EventFeature.java](https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/feature/EventFeature.java)
    * either in CXF InterceptorIntents,
    * or by writing a new CXFFeatureIntent **TODO Q pmerle ?**
