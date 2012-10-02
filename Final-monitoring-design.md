@@ -194,7 +194,13 @@ The following screen must be displayed :
 * The SAM server Web Service WSDL can be found here : [http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/main/resources/SAMWebService.wsdl)
 
 ### Using SAM from FraSCAti - v1 : call SAM Server from a dedicated CXF Intent
-Architecture of the solution : ... link
+
+Architecture of the solution : 
+
+
+
+The sources of the CXF Monitoring intent are available here : [https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent](https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent)
+
 limits : no message id or flow id, so can't correlate among req / resps & client / server
 
 ### Using SAM from FraSCAti - LATER v2 alternatives : call SAM Server from a dedicated CXF Intent
