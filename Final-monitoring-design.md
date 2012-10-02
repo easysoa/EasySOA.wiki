@@ -197,7 +197,11 @@ The following screen must be displayed :
 
 Architecture of the solution : 
 
+The CXF Monitiring intent is based on FraSCAti CXF Intents. This intent work with a FraSCAti binding ws reference to the SOAP web service exposed by the SAM server. Here is the [intent composite](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/main/resources/cxfMonitoringIntent.composite).
 
+The CXFMonitoringIntent class extends the AbstractHandlerIntent class and implements the Handler<MessageContext> interface. With the handleMessage(MessageContext context) method, we have access to the CXF Message context and to the CXF Message. The CXF message is then transformed by a MessageToEventMapper object into a SAM Event and send to the server.
+
+The CXF monitoring intent can be used only on a FraSCAti binding.ws tag. Here the [sample composite](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/test/resources/cxfMonitoringIntentTest.composite)
 
 The sources of the CXF Monitoring intent are available here : [https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent](https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent)
 
