@@ -192,3 +192,13 @@ The following screen must be displayed :
 ![zzzzz](img/architecture/captureSamServerTalend.png)
 
 * The SAM server Web Service WSDL can be found here : [http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/main/resources/SAMWebService.wsdl)
+
+### Using SAM from FraSCAti - v1 : call SAM Server from a dedicated CXF Intent
+Architecture of the solution : ... link
+limits : no message id or flow id, so can't correlate among req / resps & client / server
+
+### Using SAM from FraSCAti - LATER v2 alternatives : call SAM Server from a dedicated CXF Intent
+* Add Message & FlowIdProducer using another CXF InterceptorIntent, like in []()
+* Try using SAM Agent by setting up its feature from FraSCAti as in []()
+   * either in CXF InterceptorIntents,
+   * or by writing a new CXFFeatureIntent **TODO Q pmerle ?**
