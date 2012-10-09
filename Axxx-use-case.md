@@ -13,6 +13,7 @@ It is a market solution developed in .NET that has been customized.
 
 ### SIREPA :
 This backend manages holiday voucher orders.
+
 It is used through stored procedures written in its Oracle database.
 
 ### Uniserv :
@@ -25,15 +26,21 @@ It has various frontends including SOAP web services.
 ### APV Web :
 This web application supports the APV social program of the DPS.
 It is a custom developed (subcontracted) Java solution.
+
 It mainly allows AXXX's social partners (mainly NGOs) to fill forms to request holidays fundings for underpriviledged people they are in contact with.
+
 [OPTIONAL] It also provides an approval workflow, business monitoring and reporting.
+
 Integration :
 * with the DCV's Pivotal CRM application to initialize and update administrative information about social partners and update funding request indicators. For this, Pivotal CRM is exposed as SOAP ContactService through custom development, and APV Web as SOAP TdrService.
-* with Uniserv to check adresses, using its SOAP web service. TODO BASE SUR un talend open studio !! TODO introduction par Cédric
+* with Uniserv to check adresses, using its SOAP web service.
 
 ### BSV Web :
 This web application supports the BSV social program of the DPS.
-partenaires tiers ex. pierre et vacances : vendre des produits voyage dégriffés
 It is very similar to APV Web up to integration.
+
 Integration :
 * In addition, it orders holiday vouchers using the SIREPA backend, which has to be exposed as SOAP services. [OPTIONAL] expose stored procedures as SOAP.
+
+### Others
+There are several other planned applications integrating various internal & external services.
