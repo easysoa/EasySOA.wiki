@@ -401,7 +401,14 @@ In my case (Jeremie) : Make a try with the online FraSCAti studio.
 
 ## How to add a new app template in FraSCAti Studio
 
-TODO
+The goal is to add a new app template in the FraSCAti studio. This new will be a discovery proxy as the first one developped for FraSCAti. [See here](https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy)
+
+Things to do :
+
+- Add a class in the package org.easysoa.frascatiModel named 
+
+
+
 
 ## Bugs
 * **Minor**: When using the ProxyWSDL template to create an app, got a stacktrace when clicking 'load' when the URL is empty (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error2.png))
