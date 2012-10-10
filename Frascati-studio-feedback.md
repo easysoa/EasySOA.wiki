@@ -399,6 +399,10 @@ In my case (Jeremie) : Make a try with the online FraSCAti studio.
 - Application deployment on jelastic : no problem to report during the first try (24/04/2012). On the second try today (26/04/2012), the undeployment works but when i tried to deploy the application again, got an error (Exception trying to deploy contribution in: http://frascati-deployment.jelastic.com/deploymessage: Error while trying to deploy the zip)
 - FraSCAti explorer : get the proxied form to send a request to the temparature converter service : it works. 
 
+## How to add a new app template in FraSCAti Studio
+
+TODO
+
 ## Bugs
 * **Minor**: When using the ProxyWSDL template to create an app, got a stacktrace when clicking 'load' when the URL is empty (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error2.png))
 * While on the application editor:
