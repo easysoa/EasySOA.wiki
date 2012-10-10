@@ -42,5 +42,11 @@ It is very similar to APV Web up to integration.
 Integration :
 * In addition, it orders holiday vouchers using the SIREPA backend, which has to be exposed as SOAP services. [OPTIONAL] expose stored procedures as SOAP.
 
-### Others
-There are several other planned applications integrating various internal & external services.
+### [OPTIONAL] Others
+There are several other planned applications similar to APV Web. Some even feature cross-entreprise integration.
+
+An OpenLDAP, integrated with the DCV's User Directory, manages user information for all DPS applications, both for AXXX employees and external partners.
+
+TiersService is a later refactoring to centralize the business part of this user and company information.
+Integration :
+* ESB or other SOA infrastructure as required.
