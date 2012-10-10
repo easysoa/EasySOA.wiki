@@ -110,3 +110,4 @@ Go in the project where you want to merge another project. Then execute the foll
 
 ## Tips
    * To delete all the files marked as 'deleted' on the same time, use this command : 'git ls-files --deleted | xargs git rm'
+   * To reset the index but keep changes : git reset
