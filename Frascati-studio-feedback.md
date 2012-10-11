@@ -405,10 +405,13 @@ The goal is to add a new app template in the FraSCAti studio. This new will be a
 
 Things to do :
 
-- Add a class in the package org.easysoa.frascatiModel named 
+- Add a class in the package org.easysoa.frascatiModel named TemplateActionDiscoveryProxy.java
+- Add a Velocity file in src/resources/templates named discoveryProxyComposite.vm
+- Modification of easysoa.composite : add 2 blocks to wire the new app template and templateAction components.
+- Modification of pom.xml to include easysoa dependencies. If the easysoa dependencies are not added in the pom.xml, the composite compilation generates an error and the project cannot be created.
+- Add a class named HttpBindingProcessor in org.easysoa.processor for http binding.
 
-
-
+**To be completed**
 
 ## Bugs
 * **Minor**: When using the ProxyWSDL template to create an app, got a stacktrace when clicking 'load' when the URL is empty (see [screenshot](https://github.com/easysoa/EasySOA/wiki/img/fstudio/error2.png))
