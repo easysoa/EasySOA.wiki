@@ -2,6 +2,10 @@
 
 The service registry, being based on an ECM product, provides built-in collaborative features.
 
+## Attachments
+
+Files (word documents, images...) can be uploaded and attached on all model elements.
+
 ## Comments
 
 <img src="img/collaborative/comments.jpg" />
