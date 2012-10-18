@@ -18,8 +18,8 @@
 <table>
 <tr>
 <th>Service discovery</th>
-<td><code>At design time</code><br />[[Importing an SCA model]], *UPCOMING* Exporting from Eclipse JWT et al.(for now only in [Incubation](https://github.com/easysoa/EasySOA-Incubation)</td>
-<td><code>At development time</code><br />*UPCOMING* By parsing Java source code, by using Talend Studio (for now only in [Incubation](https://github.com/easysoa/EasySOA-Incubation)</td>
+<td><code>At design time</code><br />[[Importing an SCA model]], **UPCOMING** Exporting from Eclipse JWT et al.(for now only in [Incubation](https://github.com/easysoa/EasySOA-Incubation)</td>
+<td><code>At development time</code><br />**UPCOMING** By parsing Java source code, by using Talend Studio (for now only in [Incubation](https://github.com/easysoa/EasySOA-Incubation)</td>
 <td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]], [[By classpath analysis|Discovery by classpath analysis]]</td>
 </tr>
 <tr>
