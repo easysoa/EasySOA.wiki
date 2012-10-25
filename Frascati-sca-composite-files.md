@@ -33,7 +33,7 @@ To use a composite in an implementation.composite tag, there are several rules t
 Rules :
 
 In the main composite : 
- * the implementation.composite tag must be used inside a service
+ * the implementation.composite tag must be used inside a service.
  * the service from the implemented composite must be wired if used with a reference tag.
 
 In the included composite :
