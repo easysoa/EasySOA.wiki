@@ -4,7 +4,9 @@
 
 To use a composite in an implementation.composite tag, there are several rules to respect, here is an code sample :
 
-```<sca:component name="httpProxyService">
+Main composite
+```
+<sca:component name="httpProxyService">
     <sca:reference name="handlerManager">
         <sca:interface.java interface="org.easysoa.proxy.core.api.exchangehandler.HandlerManager" />
     </sca:reference>
@@ -18,5 +20,12 @@ To use a composite in an implementation.composite tag, there are several rules t
         <sca:interface.java interface="org.easysoa.proxy.core.api.exchangehandler.HandlerManager" />
     </sca:service>
     <sca:implementation.composite name="handlerManagerBase.composite"/>
-</sca:component>```
+</sca:component>
+```
 
+Included composite
+```
+<sca:service name="handlerManagerComponentService" promote="handlerManagerComponent/handlerManagerServiceBase">
+    <sca:interface.java interface="org.easysoa.proxy.core.api.exchangehandler.HandlerManager" />
+</sca:service>
+```
