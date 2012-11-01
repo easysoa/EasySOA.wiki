@@ -50,3 +50,9 @@ An OpenLDAP, integrated with the DCV's User Directory, manages user information 
 TiersService is a later refactoring to centralize the business part of this user and company information.
 Integration :
 * ESB or other SOA infrastructure as required.
+
+
+## Specifications phase
+Business requirements are modeled for AXXX.
+
+![AXXX requirements modeled in EasySOA Core Registry v1](AXXX_specs_infoService.png)
