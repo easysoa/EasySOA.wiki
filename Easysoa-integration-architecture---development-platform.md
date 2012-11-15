@@ -1,6 +1,47 @@
 For now, it's mainly FraSCAti Studio that is used as a blueprint of development platform integration.
 
 
+## EasySOA with development platform (FraSCAti Studio, resp. Talend) - features
+NB. old study : https://github.com/easysoa/EasySOA/issues/100
+
+### FStudio query - SimpleServiceRegistryService :
+
+alternatives :
+* lookup everywhere (i.e. FS is in a project always depending on all others in a given entreprise-wide environment ex. staging) :
+ * in all published (sub-)project versions OR in their latest version OR in a configured *entreprise-wide* environment ("Light") OR also according to further criteria on project or service ("visible to Light" on IS...).
+ * Harder to contribute app back to a given project : OPT must copy app in it and redo matching, or externally link app to it (like Nuxeo docItems) TODO but using which UI ?? TODO same for records ?! TODO not versioned along with project (but no versioning in FraSCAti Studio or Deployer for now anyway)
+* lookup in (sub-)project (id provided at OPT ex. in app name at creation from EasySOA UI) that it is in.
+
+specifications :
+* WSDLs : select * from InformationService where (name like '%search%' or desc like '%search%') [and projectId=appGivenProjectId || projectId in (allProjectIdsReferredByFraSCAtiStudioProject)] and platform_service_standard='SOAP[1.1]' [and ws_binding_transport(_type)='http://schemas.xmlsoap.org/soap/http'] [and platform='fraSCAtiStudioPlatformId']
+ * UNION SOAP Endpoints WSDLs, OPT UNION (re)source WSDLs
+ * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=InformationService(Endpoint), wsdlDownloadUrl=attachedFileUrl
+ * OPT EasySOA id stored as component (service ??) name in composite (so it is available at SCA discovery time), OPT EasySOA id is a "pretty" versioned id
+ * to download WSDL : in a first time use hardcoded BasicAuth (Administrator:Administrator) in FraSCAti client (or Apache HTTPClient)
+* SOAP Endpoints : select * from Endpoint where ...
+ * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=Endpoint, endpointUrl [, wsdlUrl=deduced, wsdlDownloadUrl=attachedFileUrl]
+ * endpointUrl is enough to identify it in EasySOA. OPT store EasySOA id anyway in binding name in composite.
+* helper : (Light)RegistryService.getAllProjectIdsPublishedIn(Light)Environment(ex. "staging")
+
+### FStudio register app - DevAppRegistryService (or mere Discovery ?) :
+* in FraSCAti Studio-dedicated "Light" project depending on all others, or in given project (id provided ex. in app name at creation OPT from EasySOA UI),
+* (find or) create Component of platform FStudio and FStudioAppDeliverable (OPT IntegratedLightPlatformDeliverable) OR only top-level deliverable / "application", with infos about platform & app (user as author or IF NOT LOGGED as "source", name, description). OPT sub hierarchy could be created, either dedicated to Template (ex. HTTPProxy) or using SCA discovery
+* (find or) create Java or OPT Javascript Impls / endpoints OPT and consumptions. By FraSCAti discovery at startup in FraSCAti Cloud Deployer (OR introspection) configured with said Component / Deliverable (AT WORSE in ThreadLocal context), atomic or grouped.
+* link to or create thanks to said Component / Deliverable if enough, else by matching dashboard
+* OPT case of using element first found in EasySOA :
+ * when calling endpoints (SCA References), url is enough to resolve in said Component / Deliverable context
+ * when implementing uploaded IS WSDL, store service id (or projectId + soaname ??) in db TODO WHERE EASY FOR SCA DISCO
+
+### Talend register app - DevAppRegistryService (or mere Discovery ?) :
+* in given project (id provided along with EasySOA url & login at first login in EasySOA, OPT by browsing),
+* (find or) create Component of platform FStudio OR only top-level deliverable / "application".
+* (find or) create TalendJobDeliverable (or MavenDeliverable are / could be known on Talend Studio side ?? TODO Q ccarbone) (OPT OSGi deliverable ??)
+* (in a first time, Talend Impls endpoints (& impls) won't be created)
+* OPT case of using element first found in EasySOA (implementing IS WSDL or calling Endpoint url) : store found service info (including id) in Talend Studio service metas, provide it at register
+* OPT case of other elements (i.e. designing or implementing services in Talend) : TODO Talend IS & impl discovery
+* LATER OPT Talend ESB availability probe could have a discovery mode (merely by providing rather endpoint url to EndpointStateService ??)
+
+
 ## EasySOA with development platform (FraSCAti Studio, resp. Talend) - auth
 
 ### about auth :
