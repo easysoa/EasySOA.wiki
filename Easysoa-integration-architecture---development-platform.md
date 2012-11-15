@@ -6,21 +6,22 @@ NB. old study : https://github.com/easysoa/EasySOA/issues/100
 
 ### FStudio query - SimpleServiceRegistryService :
 
-alternatives :
+What FraSCAti Studio sees in EasySOA Registry - alternatives :
 * lookup everywhere (i.e. FS is in a project always depending on all others in a given entreprise-wide environment ex. staging) :
  * in all published (sub-)project versions OR in their latest version OR in a configured *entreprise-wide* environment ("Light") OR also according to further criteria on project or service ("visible to Light" on IS...).
  * Harder to contribute app back to a given project : OPT must copy app in it and redo matching, or externally link app to it (like Nuxeo docItems) TODO but using which UI ?? TODO same for records ?! TODO not versioned along with project (but no versioning in FraSCAti Studio or Deployer for now anyway)
 * lookup in (sub-)project (id provided at OPT ex. in app name at creation from EasySOA UI) that it is in.
 
 specifications :
-* WSDLs : select * from InformationService where (name like '%search%' or desc like '%search%') [and projectId=appGivenProjectId || projectId in (allProjectIdsReferredByFraSCAtiStudioProject)] and platform_service_standard='SOAP[1.1]' [and ws_binding_transport(_type)='http://schemas.xmlsoap.org/soap/http'] [and platform='fraSCAtiStudioPlatformId']
+* SimpleServiceRegistryService.query(WSDL)Interfaces(...) : select * from InformationService where (name like '%search%' or desc like '%search%') [and projectId=appGivenProjectId || projectId in (allProjectIdsReferredByFraSCAtiStudioProject)] and platform_service_standard='SOAP[1.1]' [and ws_binding_transport(_type)='http://schemas.xmlsoap.org/soap/http'] [and platform='fraSCAtiStudioPlatformId']
  * UNION SOAP Endpoints WSDLs, OPT UNION (re)source WSDLs
  * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=InformationService(Endpoint), wsdlDownloadUrl=attachedFileUrl
  * OPT EasySOA id stored as component (service ??) name in composite (so it is available at SCA discovery time), OPT EasySOA id is a "pretty" versioned id
  * to download WSDL : in a first time use hardcoded BasicAuth (Administrator:Administrator) in FraSCAti client (or Apache HTTPClient)
-* SOAP Endpoints : select * from Endpoint where ...
+* SimpleServiceRegistryService.query(SOAP)Endpoints(...) : select * from Endpoint where ...
  * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=Endpoint, endpointUrl [, wsdlUrl=deduced, wsdlDownloadUrl=attachedFileUrl]
  * endpointUrl is enough to identify it in EasySOA. OPT store EasySOA id anyway in binding name in composite.
+* OPT for JAXRS interfaces (as JavaServiceImplementations) & Endpoints
 * helper : (Light)RegistryService.getAllProjectIdsPublishedIn(Light)Environment(ex. "staging")
 
 ### FStudio register app - DevAppRegistryService (or mere Discovery ?) :
