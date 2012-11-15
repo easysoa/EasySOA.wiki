@@ -1,4 +1,9 @@
-TODO translate
+TODO translate fully
+
+### Jasmine for EasySOA - What it brings :
+* Computes business indicators from technical service events according to EasySOA-known SLA configuration
+* Displays business indicators back in EasySOA Dashboard, for CIOs
+* also Jasmine console (configured) for technical operators
 
 ### Monitoring - Indicateurs :
 NB. à propos d'indicateurs monitoring etc. : voir WSLA ex. http://clip.dia.fi.upm.es/Projects/S-CUBE/.../keller03:wsla_framework.pdf
@@ -13,26 +18,76 @@ un indicateur est :
 * période sur laquelle est défini l'indicateur
 * NB. rattachés sur SLA ou OLA
 
-Service Level Indicators dashboard UI :
+EasySOA Service Level Indicators dashboard UI :
 (for a Project + Environment) lists InformationServices (per BusinessService...) and their
 * service name,
 * SLA ou OLA name,
+* environnement,
 * noms client et fournisseur,
-* indicateur : TODO Q aboulze le dernier, les 10 derniers, de la journée, UI navigation... ?
+* indicateur : dans période fournie par l'utilisateur (OPT navigation paginée), par défaut : de la journée
 
-### Monitoring - EndpointStateService :
-Spécifications :
-* updateSlaOlaIndicators(slaOrOlaId, environment, [versionedProjectId, ] indicators { timestamp, serviceLevelHealth=green/orange/red, serviceLevelViolation=true/false})
- * slaOrOlaId est à récupérer manuellement du modèle EasySOA des Specifications et mettre dans la configuration de la plateforme de monitoring
- * TODO Q aboulze : serviceLevelHealth = rather gold/silver/bronze, serviceLevelViolation = rather their count ??
- * OPT slaOrOlaId peut aussi être un id métier extrait du fichier de configuration du SLA (ex. SLA/service et SLA/provider dans l'exemple d'Alain)
-* get[Last/Paginated/InPeriod]Indicator(s)(slaOrOlaId, [paramètres selon besoin UI])
- * TODO Q aboulze paramètres = le dernier, les 10 derniers, de la journée, UI navigation... ?
+### Overall Architecture
+Feeding Jasmine with events :
+* Talend SAM database & Adapter probe : production SOA solution fills SQL database with technical events, using the Talend SAM (Service Activity Monitoring) format (*). Jasmine EasySOA Adapter looks in Talend SAM database, fills it in Jasmine database.
+* Other Jasmine probes may be used to fill Jasmine with events.
 
-Réalisation côté serveur Nuxeo :
+In Jasmine :
+* these technical events are processed by rules according to SLA technical configuration which produces business indicators.
+* Jasmine sends these business indicators to EasySOA Registry which stores them, and is now able to display them in SOA Dashboard UI.
+
+(*) To feed it :
+* use Talend ESB SAM feature activated as SOA solution
+* or use EasySOA HTTP Proxy or FraSCAti or FraSCAti Studio with https://github.com/easysoa/EasySOA/tree/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent (prototype, doesn't fill the MI_MESSAGE_ID & MI_FLOW_ID fields so can't compute SOA latency)
+* or write your own service intercepting probe, see Talend SAM (Service Activity Monitoring) database format at http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition and architecture analysis at the bottom of https://github.com/easysoa/EasySOA/wiki/Final-monitoring-design .
+
+### Sonde disponibilité de services Talend :
+ses infos sont mashupées par les règles d'Alain avec les autres, dans le cadre d'un indicateur classique
+
+=> TODO Q ccarbone quelle sonde JMX, où est-elle ?
+
+### Integration Architecture Analysis
+Matcher l'event Talend avec le modèle EasySOA :
+* sur l'url de l'Endpoint (étant donné l'id nuxeo du sous-projet de déploiement et l'environnement)
+* Talend SAM database provides : ORIG_HOSTNAME, ORIG_IP, MI_PORT_TYPE (and MI_OPERATION_NAME, see http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition )
+
+=> TODO Q ccarbone pas d'URL, quid si plusieurs implémentations du même portType sur le même hôte ?? Faut-il rajouter des CustomKey (remplies par custom handler ex. https://github.com/Talend/tesb-rt-se/blob/83011aebc68c67cb177ff7e800afbe9bbcab7049/sam/sam-common/src/main/java/org/talend/esb/sam/common/handler/impl/CustomInfoHandler.java )
+
+Matcher l'indicateur métier aggrégé avec le modèle EasySOA : retrouver à la fois
+* l'Endpoint : id nuxeo du sous-projet de déploiement (versionné) + environnement + url endpoint (requis pour matching Talend) OU id EasySOA métier du service (requis pour affichage en console Jasmine). Ou seulement par l'id nuxeo versionné de l'Endpoint, plus performant pour EasySOA (ou n'importe lequel entre ces deux extrémités).
+* le SLA ou OLA : id nuxeo du sous-projet de déploiement (ou de spécifications) + id EasySOA métier du SLA ou OLA (requis pour affichage en console Jasmine). Ou seulement par l'id nuxeo versionné du SLA/OLA (ou n'importe lequel entre ces deux extrémités). NB. un seul SLA sur BusinessService, plusieurs OLA sur InformationService.
+
+La configuration technique assemblée en mémoire Jasmine comprend donc, pour chaque SLA/OLA :
+* id nuxeo du sous-projet de déploiement (versionné)
+* environnement
+* url endpoint
+* id nuxeo versionné de l'Endpoint
+* id EasySOA métier du SLA ou OLA
+
+Cette configuration technique est
+* dans un premier temps : écrite (toutes ces propriétés) à la main à partir des infos du modèle EasySOA
+* (OPT on pourrait écrire un template Nuxeo générant un début de fichier de configuration technique avec que les identifiants EasySOA)
+* OPT dans un deuxième temps : étant donné un id de sous-projet de déploiement versionné, Jasmine récupére la première fois tous les fichiers SLAs & OLAs plus les identifiants EasySOA et endpointUrls et les assemble en un fichier de configuration technique
+ * se fait par une recherche dans Nuxeo en NXQL, envoyée par l'API REST Automation
+ * OPT plutôt envoyée par un service REST à développer, qui retourne non pas les informations mais un fichier de configuration technique généré (à partir d'un template ex. freemarker)
+
+Sending aggregated business indicators to EasySOA :
+* done by Jasmine EasySOA Adapter calling EasySOA's EndpointStateService.updateSlaOlaIndicators()
+* using Jersey client. NB. not in Jasmine out of the box but already used elsewhere, perfectly appropriate : also used by Nuxeo, several options for authentication (see technical analysis below)
+* in a first time, only Basic authentication ("Administrator:Administrator")
+* OPT then : trusting authenticator if developed for FraSCAti Studio, else TLS/SSL if FraSCAti is embedded in Nuxeo. NB. OAuth 2-legged support is too limited in Nuxeo (supports POST only for web forms).
+
+### Monitoring - EndpointStateService - Spécifications
+updateSlaOlaIndicators({endpointId, slaOrOlaName, timestamp, serviceLevelHealth=gold/silver/bronze, serviceLevelViolation=true/false})
+* endpointId et slaOrOlaName sont à récupérer du modèle EasySOA des Specifications et mettre dans la configuration de la plateforme de monitoring (d'abord manuellement puis récupérés automatiquement au démarrage étant donné l'id du sous-projet de déploiement versionné)
+
+get[Daily/Paginated/InPeriod]Indicator(s)(slaOrOlaId, [paramètres selon besoin UI])
+* pouvoir rentrer une période (OPT navigation paginée), par défaut : de la journée
+
+### Monitoring - EndpointStateService - Réalisation côté serveur Nuxeo :
 * réalisation : dans Nuxeo, par AuditLog
- * TODO Q tdelprat, aboulze accroché à endpointDocId, ou à slaOrOlaDocId avec environnement et id projet déployant (voire versionné) dans d'autres champs (lesquels ??) ? A fournir par Jasmine tel quel (plus simple), ou à (vérifier) résoudre depuis leur nom métier (soaname), côté serveur ou (OPT caché) côté client Jasmine ?
- * TODO Q tdelprat sauver : NXAuditEventService newLogEntry(), newExtendedInfo(), addLogEntries() ; principalName, eventId (none ? required ??), date, docUUID (slaOrOlaId, env voire (if not live) versioned endpointId), docPath docType docLifeCycle repositoryId (auto ?), category (string ex. easysoa.endpointState), extendedInfos (timestamp, slh, slv), comment
+ * TODO rather using Directory
+ * accroché à endpointDocId et slaOrOlaName
+ * TODO Q tdelprat sauver : NXAuditEventService newLogEntry(), newExtendedInfo(), addLogEntries() ; principalName, eventId (none ? required ??), date (timestamp ??), docUUID (slaOrOlaId, env voire (if not live) versioned endpointId), docPath docType docLifeCycle repositoryId (auto ?), category (string ex. easysoa.endpointState), extendedInfos (timestamp, slh, slv), comment
  * TODO Q tdelprat OU BIEN créé par Event, quoi renseigné alors ?? comme dans https://github.com/nuxeo/nuxeo-platform-audit-web-access/blob/master/src/main/java/org/nuxeo/ecm/platform/audit/web/access/WebAccessLogActionListener.java
  * lister : tous, HQL query on what was logged (extendedInfos)... voir http://community.nuxeo.com/5.3/books/nuxeo-book/html/audit-service.html
   NXAuditEventService audit = Framework.getService(NXAuditEventService.class); 
@@ -43,18 +98,18 @@ Réalisation côté serveur Nuxeo :
 * UI : dashboard décrit plus haut, utilisant EndpointStateService.getIndicators()
  * OPT dashboard UI graphe de l'évolution des indicateurs
 
-Réalisation côté client Jasmine :
-* EndpointStateService.updateSlaOlaIndicators() est appelé dans les règles EasiFab
-* TODO Q jlegrand, aboulze : par quel client, protocole et authentification ?
- * protocole : REST privilégié
- * authentification (en tant qu'utilisateur système / "monitoring") : 2-legged OAuth privilégié voir http://developer.yahoo.com/blogs/ydn/posts/2010/04/a_twolegged_oauth_serverclient_example/ , sinon Basic éventuellement encrypté par TLS/SSL, au pire une liste d'hôtes de confiance).
- * Pour cela, quel client est disponible ou embarquable côté Jasmine ?
+### Monitoring - service client in JASMINE - auth
+* In a first time there will be no authentication until it works.
+* Then auth will be added in the chosen solution, which must therefore support it.
 
-### Monitoring - service client - quelques pistes :
+About Nuxeo auth : see https://github.com/easysoa/EasySOA/wiki/Easysoa-integration-architecture---development-platform
+
+Quelques pistes :
+
 * client HTTP - Apache HTTPClient : supporte BasicAuth, TLS/SSL, 2-legged OAuth (avec signpost http://code.google.com/p/oauth-signpost , voir http://forum.springsource.org/showthread.php?103067-How-to-configure-2-Legged-OAuth ), 3-legged OAuth (voir http://www.ibm.com/developerworks/web/library/wa-oauthsupport/index.html )
 * client HTTP OAuth - Scribe : supporte 2-legged OAuth ex. http://devlog.bafford.us/two-legged-oauth-in-java-using-scribe-to-acce , sinon voir https://github.com/fernandezpablo85/scribe-java/wiki/getting-started )
  * utilisé par FraSCAti Studio pour appeler Facebook etc. voir http://websvn.ow2.org/filedetails.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2Fsrc%2Fmain%2Fjava%2Forg%2Feasysoa%2Fcatalog%2FFacebookCatalogServices.java
-* client JAXRS - CXF : supporte BasicAuth, OAuth (voir http://cxf.apache.org/docs/jax-rs-oauth.html#JAX-RSOAuth-2legOAuthFlow ), TLS/SSL
+* client JAXRS - CXF : supporte BasicAuth, OAuth (voir http://cxf.apache.org/docs/jax-rs-oauth.html#JAX-RSOAuth-2legOAuthFlow ), TLS/SSL. Utilisable par JAXRSClientFactory.create(serverUrl, MyService.class) (voir FraSCAtiStudio DeployProcessor) et de la configuration programmatique.
 * client JAXRS - FraSCAti : supporte (au-dessus de CXF) BasicAuth, TLS/SSL (voir https://github.com/easysoa/EasySOA/issues/27 ), pas OAuth mais TODO
 * client JAXRS - Jersey :
  * utilisé par les proxy OW de découverte pour appeler le DiscoveryService en BasicAuth
