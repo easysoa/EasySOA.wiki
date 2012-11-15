@@ -177,3 +177,4 @@
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
   * [[AXXX Use Case]] 
+  * [[EasySOA Integration Architecture]]
