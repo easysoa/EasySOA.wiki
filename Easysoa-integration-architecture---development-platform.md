@@ -42,6 +42,29 @@ specifications :
 * OPT case of other elements (i.e. designing or implementing services in Talend) : TODO Talend IS & impl discovery
 * LATER OPT Talend ESB availability probe could have a discovery mode (merely by providing rather endpoint url to EndpointStateService ??)
 
+### FStudio create on-demand proxy - GeneratedAppService
+TODO INRIA implement https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-httpdiscoveryproxy/src/main/java/org/easysoa/proxy/management/FraSCAtiStudioGeneratedAppService.java
+
+It is used in an architecture that allows to bypass it if not available, using always the EasySOA embeddy proxy instead :
+
+* (WS/)HTTPProxy(s)ManagementService.getHttpProxy(HttpProxyConfiguration extends EasySOAGeneratedAppConfiguration) returns ProxyInfo. Its is implemented on embedded proxy or FStudio side. HttpProxyConfiguration must contain params for EasySOAGeneratedApp.getId() and Template, which it extracts. It then calls :
+* (Embedded/PerUser/AndComponent)EasySOAGeneratedAppIdFactoryStrategy.getId(user, projectId, componentIds [, other SoaNode ids ex. service, impl TODO components also ?]) returns easysoaGeneratedAppId
+* getAvailablePort(conditions ex. > 20000) TODO Q pmerle implement by storing ports in FStudio db (already there ?) or by introspection (or AT WORST mere json) ??
+* (Single/Instanciating)EasySOAGeneratedApp(s)Registry.get(id, Template (httpProxy), templateParams which are easysoaGeneratedApp param PLUS port etc.)
+* finally, calls HttpProxyConfigurationService.update((proxyid,) HttpProxyConfiguration) which dispatches to Handlers
+
+FraSCAtiStudioEasySOAGeneratedApp(s)RegistryService extends InstanciatingEasySOAGeneratedApp(s)Registry
+* its get(id, Template (httpProxy), templateParams including easysoaGeneratedApp params PLUS fixed port etc.) returns EasySOAGeneratedAppInfo, and calls :
+* it calls (FraSCAtiStudio)GeneratedAppService.generateAndDeploy(id, Template (httpProxy), templateParams) returns service (or id ?), .delete(id) (also removes from availablePorts), TODO pmerle impl on top of ServiceManagerImpl.createApplication() and DeployProcessor.deploy()
+
+EasySOAGeneratedAppInfo :
+* easySOAGeneratedAppId ; only ??
+* (full EasySOAGeneratedAppConfiguration)
+
+Using EasySOAGeneratedApp :
+* NB. features (ex. proxy embedded record UI, proxy record stores, get or update conf, or even app UI in FStudio) can be accessed knowing only id
+* TODO OW EasySOAGeneratedApps (ex. HTTPProxy) must expose a management UI at /ui/management, at least showing (HttpProxy and EasySOAGeneratedApp) configuration (which tells how to use it : host / port ..., can also be accessed by HttpProxyConfigurationService.get(proxyid))
+
 
 ## EasySOA with development platform (FraSCAti Studio, resp. Talend) - auth
 
