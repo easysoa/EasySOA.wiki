@@ -161,6 +161,14 @@
   * **[[Final monitoring design]]**
   * **[[EasySOA 1.0 specs]]**
 
+## Use Case
+  * [[AXXX Use Case]] 
+
+## EasySOA Integration Architecture
+  * EasySOA Integration Architecture - Design Platform (see JWT below)
+  * [[EasySOA Integration Architecture - Development Platform]] (FraSCAti Studio, Talend Studio)
+  * [[EasySOA Integration Architecture - Monitoring Platform]] (JASMINE)
+
 ## General discussion
   * [[Global Issues]]
   * [[Nuxeo Architectural Issues]] | [[Nuxeo and SOAP]]
@@ -176,5 +184,3 @@
   * [[Embedded webapp access to EasySOA from Eclipse]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
-  * [[AXXX Use Case]] 
-  * [[EasySOA Integration Architecture]]
