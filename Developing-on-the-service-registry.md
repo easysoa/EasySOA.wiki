@@ -28,6 +28,14 @@ To debug Nuxeo, in bin/nuxeo.conf uncomment or adapt the following line :
 
 Then restart the server, connect your debugging environment (ex. Eclipse > Debug configurations... > Remote Application) to said local port (here 8787), and start placing breakpoints. You can switch `suspend=n` to `suspend=y` if you want to monitor Nuxeo right from the start (Java will wait for you to connect with Eclipse before to start Nuxeo).
 
+To get the Nuxeo code : if you're using working with the latest (HEAD) EasySOA code, clone the Nuxeo github code, execute clone.py and you'll then be able to link to this source from Eclipse :
+
+    git clone http://github.com/nuxeo/nuxeo
+    cd nuxeo
+    ./clone.py
+
+Otherwise if you're using a released version's source, check in Eclipse Preferences > Maven the "download sources" checkbox.
+
 ## Testing
 
 To test (with JUnit) Nuxeo developments, there must be a runnning Nuxeo server, or at least part of it. There are several ways :
