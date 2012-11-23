@@ -13,12 +13,12 @@ What FraSCAti Studio sees in EasySOA Registry - alternatives :
 * lookup in (sub-)project (id provided at OPT ex. in app name at creation from EasySOA UI) that it is in.
 
 specifications :
-* SimpleServiceRegistryService.query(WSDL)Interfaces(...) : select * from InformationService where (name like '%search%' or desc like '%search%') [and projectId=appGivenProjectId || projectId in (allProjectIdsReferredByFraSCAtiStudioProject)] and platform_service_standard='SOAP[1.1]' [and ws_binding_transport(_type)='http://schemas.xmlsoap.org/soap/http'] [and platform='fraSCAtiStudioPlatformId']
+* [SimpleServiceRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/SimpleRegistryService.java).query(WSDL)Interfaces(...) : select * from InformationService where (name like '%search%' or desc like '%search%') [and projectId=appGivenProjectId || projectId in (allProjectIdsReferredByFraSCAtiStudioProject)] and platform_service_standard='SOAP[1.1]' [and ws_binding_transport(_type)='http://schemas.xmlsoap.org/soap/http'] [and platform='fraSCAtiStudioPlatformId']
  * UNION SOAP Endpoints WSDLs, OPT UNION (re)source WSDLs
  * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=InformationService(Endpoint), wsdlDownloadUrl=attachedFileUrl
  * OPT EasySOA id stored as component (service ??) name in composite (so it is available at SCA discovery time), OPT EasySOA id is a "pretty" versioned id
  * to download WSDL : in a first time use hardcoded BasicAuth (Administrator:Administrator) in FraSCAti client (or Apache HTTPClient)
-* SimpleServiceRegistryService.query(SOAP)Endpoints(...) : select * from Endpoint where ...
+* [SimpleServiceRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/SimpleRegistryService.java).query(SOAP)Endpoints(...) : select * from Endpoint where ...
  * returns : (sub)projectId, (nuxeo id,) name(title), description, soaname, objectType=Endpoint, endpointUrl [, wsdlUrl=deduced, wsdlDownloadUrl=attachedFileUrl]
  * endpointUrl is enough to identify it in EasySOA. OPT store EasySOA id anyway in binding name in composite.
 * OPT for JAXRS interfaces (as JavaServiceImplementations) & Endpoints
