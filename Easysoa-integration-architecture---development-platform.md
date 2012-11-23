@@ -4,7 +4,7 @@ For now, it's mainly FraSCAti Studio that is used as a blueprint of development 
 ## EasySOA with development platform (FraSCAti Studio, resp. Talend) - features
 NB. old study : https://github.com/easysoa/EasySOA/issues/100
 
-### FStudio query - SimpleServiceRegistryService :
+### FStudio query - [SimpleServiceRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/SimpleRegistryService.java) :
 
 What FraSCAti Studio sees in EasySOA Registry - alternatives :
 * lookup everywhere (i.e. FS is in a project always depending on all others in a given entreprise-wide environment ex. staging) :
