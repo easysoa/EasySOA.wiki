@@ -184,3 +184,4 @@
   * [[Embedded webapp access to EasySOA from Eclipse]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
+  * [[FraSCAti component migration]]
