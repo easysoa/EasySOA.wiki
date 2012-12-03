@@ -24,8 +24,9 @@ Specifications :
  * endpointUrl is enough to identify it in EasySOA. OPT store EasySOA id anyway in binding name in composite.
 * OPT for JAXRS interfaces (as JavaServiceImplementations) & Endpoints
 * helper : (Light)RegistryService.getAllProjectIdsPublishedIn(Light)Environment(ex. "staging")
+* 20121203 added queryServicesWithEndpoints : returns services of the given subProject that match the search, for each along with the array of all its endpoints. This is a convenience method to avoid to do a lot of queries. It is especially useful to external platforms that want to synchronize all endpoints.
 
-### FStudio register app - DevAppRegistryService (or mere Discovery ?) :
+### FStudio register app - [DevAppRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/DevAppRegistryService.java) (or mere Discovery ?) :
 * in FraSCAti Studio-dedicated "Light" project depending on all others, or in given project (id provided ex. in app name at creation OPT from EasySOA UI),
 * (find or) create Component of platform FStudio and FStudioAppDeliverable (OPT IntegratedLightPlatformDeliverable) OR only top-level deliverable / "application", with infos about platform & app (user as author or IF NOT LOGGED as "source", name, description). OPT sub hierarchy could be created, either dedicated to Template (ex. HTTPProxy) or using SCA discovery
 * (find or) create Java or OPT Javascript Impls / endpoints OPT and consumptions. By FraSCAti discovery at startup in FraSCAti Cloud Deployer (OR introspection) configured with said Component / Deliverable (AT WORSE in ThreadLocal context), atomic or grouped.
@@ -34,7 +35,7 @@ Specifications :
  * when calling endpoints (SCA References), url is enough to resolve in said Component / Deliverable context
  * when implementing uploaded IS WSDL, store service id (or projectId + soaname ??) in db TODO WHERE EASY FOR SCA DISCO
 
-### Talend register app - DevAppRegistryService (or mere Discovery ?) :
+### Talend register app - [DevAppRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/DevAppRegistryService.java) (or mere Discovery ?) :
 * in given project (id provided along with EasySOA url & login at first login in EasySOA, OPT by browsing),
 * (find or) create Component of platform FStudio OR only top-level deliverable / "application".
 * (find or) create TalendJobDeliverable (or MavenDeliverable are / could be known on Talend Studio side ?? TODO Q ccarbone) (OPT OSGi deliverable ??)
