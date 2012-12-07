@@ -60,7 +60,7 @@ And use the -Dtest option, ex.
 ```mvn -Dtest=*FullMockedDiscovery* clean install```
 
 Or to start it in debug mode :
-See "debug forker tests" in the FAQ below.
+See "debug forked tests" in the FAQ below.
 
 
 ## Build FAQ
@@ -71,13 +71,16 @@ mvn dependency:sources
 #### Launch a single test
 mvn -Dtest=*MyClassName install
 
-#### Fork tests
+#### Debug tests
+add ```-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8002,server=y,suspend=y``` in the MAVEN_OPTS environment variable (```export MAVEN_OPTS="..."``` in command line shell or in your $HOME/.bashrc )
+
+#### Debug forked tests
 In the surefire plugin conf, set forkMode to "always". To debug forked tests, add -Dmaven.surefire.debug="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000 -Xnoagent" to the mvn command line.
 
 #### Maven OutOfMemory errors
 Increase maven's memory limits (Heap and / or PermGen space)
 
-* by adding ```-Xmx512m -XX:MaxPermSize=128m``` either in your mvn.sh/.bat or in the MAVEN_OPTS env var (```export MAVEN_OPTS="..."``` in command line shell or in your $HOME/.bashrc )
+* by adding ```-Xmx512m -XX:MaxPermSize=128m``` either in your mvn.sh/.bat or in the MAVEN_OPTS environment variable (```export MAVEN_OPTS="..."``` in command line shell or in your $HOME/.bashrc )
 * or if in Eclipse (especially with an external installation of maven) in Run configuration > JRE parameters
 
 #### Maven find errors in Nuxeo POMs
