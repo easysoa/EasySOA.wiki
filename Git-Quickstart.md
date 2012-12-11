@@ -82,6 +82,8 @@ This being said that in praise of rebase, here is the full list of alternatives 
 * if you've committed but not pushed yet, use a rebase as said above, or delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`.
 * if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
 
+Finally, you can get visual help for merging by using : `git mergetool` and installing one of the visual tools it lists, such as [Meld](http://meldmerge.org/).
+
 
 ## Repo refactoring
 
