@@ -1,8 +1,9 @@
 # Nuxeo quick reference
 * document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
-* [query reference & examples] (https://doc.nuxeo.com/display/NXDOC/NXQL)
-* bundles, components & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
-* [javadoc] (http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
+* [query reference & examples (NXQL)] (https://doc.nuxeo.com/display/NXDOC/NXQL)
+* bundles, components, extension points & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
+* [how to get the Nuxeo source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code#GettingtheNuxeosourcecode-Gettingthedevelopmentbranch), to be able to target it when your IDE wants to open the source of Java code being executed
+* [javadoc](http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
 
 
 # FAQ
