@@ -132,6 +132,6 @@ Nuxeo link to FS (UI, newFromTemplateUsingWizard ; copyAppAndLink ?) => how not 
 * AT FIRST for services no auth (but still provide user in business data), until they work
 * when Nuxeo calls FraSCAti services in Studio : TLS/SSL
 * when calling Nuxeo services :
- * if client is FraSCAti, provide user in business data and write custom trusting interceptor on Nuxeo side to log user in. NB. TLS/SSL can be used for trust (and confidentiality) but user still has to be logged in in Nuxeo.
- * migrating to FraSCAti server on Nuxeo side requires writing custom trusting Intent to log user in
+ * if client is FraSCAti, provide user in business data and write custom trusting interceptor on Nuxeo side to log user in. NB. TLS/SSL (configured in a global Intent) can be used for trust (or at worse by Administrator login) but user still has to be logged in in Nuxeo.
+ * OPT migrating to FraSCAti server on Nuxeo side requires writing custom trusting Intent to log user in
  * Otherwise OAuth (but harder to migrate to FraSCAti server in Nuxeo), or in Talend maybe Basic using Eclipse-stored passwords TODO Q ccarbone ?
