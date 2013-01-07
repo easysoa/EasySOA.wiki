@@ -48,9 +48,13 @@ ses infos sont mashupées par les règles d'Alain avec les autres, dans le cadre
 ### Integration Architecture Analysis
 Matcher l'event Talend avec le modèle EasySOA :
 * sur l'url de l'Endpoint (étant donnés l'id nuxeo du sous-projet de déploiement et l'environnement)
-* Talend SAM database provides : ORIG_HOSTNAME ex. "owsi5", ORIG_IP (comprenant le port) ex. "127.0.1.1", MI_PORT_TYPE ex. "{http://www.axxx.com/dps/apv}PrecomptePartenaireService" (and MI_OPERATION_NAME ex. "{http://www.axxx.com/dps/apv}creerPrecompte"). See other fields at http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition
- * => **TODO Q Bull ou Talend** quel est le format de ces champs, les exemples indiqués ci-dessus sont-ils corrects ?? L'IP est elle locale (127.*) ?
- * => **TODO ccarbone** si l'IP est locale (127.*), comment configurer la bonne valeur ?
+* Talend SAM database provides fields :
+ * ORIG_HOSTNAME ex. "owsi5", ORIG_IP (comprenant le port) ex. "127.0.1.1",
+ * MI_PORT_TYPE ex. "{http://www.axxx.com/dps/apv}PrecomptePartenaireService"
+ * (and MI_OPERATION_NAME ex. "{http://www.axxx.com/dps/apv}creerPrecompte"). See other fields at http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition
+* about these fields :
+ * => **TODO Q Bull ou Talend** champ ORIG_IP : l'IP est elle locale (127.*) ? Si oui, comment configurer la bonne valeur ?
+ * => **TODO Q Bull ou Talend** de même pour les autres champs, le format donné dans les exemples ci-dessus est-il correct ??
  * => **TODO Q ccarbone** (pas besoin ici mais) où est le port TCP, dans ORIG_HOSTNAME et / ou ORIG_IP ?
  * => **TODO Q ccarbone** pas d'URL, (pas besoin ici mais) alors quid si plusieurs implémentations du même portType sur le même hôte ?? Faut-il rajouter des CustomKey (remplies par custom handler ex. https://github.com/Talend/tesb-rt-se/blob/83011aebc68c67cb177ff7e800afbe9bbcab7049/sam/sam-common/src/main/java/org/talend/esb/sam/common/handler/impl/CustomInfoHandler.java )
 * solution la plus simple en l'état :
