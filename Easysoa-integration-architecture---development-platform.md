@@ -26,6 +26,12 @@ Specifications :
 * helper : (Light)RegistryService.getAllProjectIdsPublishedIn(Light)Environment(ex. "staging")
 * 20121203 added queryServicesWithEndpoints : returns services of the given subProject that match the search, for each along with the array of all its endpoints. This is a convenience method to avoid to do a lot of queries. It is especially useful to external platforms that want to synchronize all endpoints.
 
+**UPDATE 20121210** see source of
+* service definition at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/SimpleRegistryService.java
+* service implementation (including returning all endpoints of a service) at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/main/java/org/easysoa/registry/integration/SimpleRegistryServiceImpl.java
+* how to use it remotely using Jersey client in test https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/test/java/org/easysoa/registry/integration/SimpleRegistryServiceTest.java
+* (ONLY DONE FOR SIMPLEREGISTRYSERVICE FOR NOW) how to use it remotely using [FraSCAti client](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-integration-base/src/test/java/org/easysoa/registry/integration/SimpleRegistryServiceFraSCAtiTest.java) or [CXF HTTPClient](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-integration-base/src/test/java/org/easysoa/registry/integration/SimpleRegistryServiceCXFClientTest.java)
+
 ### FStudio register app - [DevAppRegistryService](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/DevAppRegistryService.java) (or mere Discovery ?) :
 * in FraSCAti Studio-dedicated "Light" project depending on all others, or in given project (id provided ex. in app name at creation OPT from EasySOA UI),
 * (find or) create Component of platform FStudio and FStudioAppDeliverable (OPT IntegratedLightPlatformDeliverable) OR only top-level deliverable / "application", with infos about platform & app (user as author or IF NOT LOGGED as "source", name, description). OPT sub hierarchy could be created, either dedicated to Template (ex. HTTPProxy) or using SCA discovery
