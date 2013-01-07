@@ -26,7 +26,7 @@ Specifications :
 * helper : (Light)RegistryService.getAllProjectIdsPublishedIn(Light)Environment(ex. "staging")
 * 20121203 added queryServicesWithEndpoints : returns services of the given subProject that match the search, for each along with the array of all its endpoints. This is a convenience method to avoid to do a lot of queries. It is especially useful to external platforms that want to synchronize all endpoints.
 
-**UPDATE 20121210** see source of
+**UPDATE 20121207** see source of
 * service definition at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/SimpleRegistryService.java
 * service implementation (including returning all endpoints of a service) at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/main/java/org/easysoa/registry/integration/SimpleRegistryServiceImpl.java
 * how to use it remotely using Jersey client in test https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/test/java/org/easysoa/registry/integration/SimpleRegistryServiceTest.java
