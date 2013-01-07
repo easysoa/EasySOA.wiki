@@ -47,10 +47,16 @@ ses infos sont mashupées par les règles d'Alain avec les autres, dans le cadre
 
 ### Integration Architecture Analysis
 Matcher l'event Talend avec le modèle EasySOA :
-* sur l'url de l'Endpoint (étant donné l'id nuxeo du sous-projet de déploiement et l'environnement)
-* Talend SAM database provides : ORIG_HOSTNAME, ORIG_IP, MI_PORT_TYPE (and MI_OPERATION_NAME, see http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition )
-
-=> TODO Q ccarbone pas d'URL, quid si plusieurs implémentations du même portType sur le même hôte ?? Faut-il rajouter des CustomKey (remplies par custom handler ex. https://github.com/Talend/tesb-rt-se/blob/83011aebc68c67cb177ff7e800afbe9bbcab7049/sam/sam-common/src/main/java/org/talend/esb/sam/common/handler/impl/CustomInfoHandler.java )
+* sur l'url de l'Endpoint (étant donnés l'id nuxeo du sous-projet de déploiement et l'environnement)
+* Talend SAM database provides : ORIG_HOSTNAME ex. "owsi5", ORIG_IP (comprenant le port) ex. "127.0.1.1", MI_PORT_TYPE ex. "{http://www.axxx.com/dps/apv}PrecomptePartenaireService" (and MI_OPERATION_NAME ex. "{http://www.axxx.com/dps/apv}creerPrecompte"). See other fields at http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition
+ * => **TODO Q Bull ou Talend** quel est le format de ces champs, les exemples indiqués ci-dessus sont-ils corrects ?? L'IP est elle locale (127.*) ?
+ * => **TODO ccarbone** si l'IP est locale (127.*), comment configurer la bonne valeur ?
+ * => **TODO Q ccarbone** (pas besoin ici mais) où est le port TCP, dans ORIG_HOSTNAME et / ou ORIG_IP ?
+ * => **TODO Q ccarbone** pas d'URL, (pas besoin ici mais) alors quid si plusieurs implémentations du même portType sur le même hôte ?? Faut-il rajouter des CustomKey (remplies par custom handler ex. https://github.com/Talend/tesb-rt-se/blob/83011aebc68c67cb177ff7e800afbe9bbcab7049/sam/sam-common/src/main/java/org/talend/esb/sam/common/handler/impl/CustomInfoHandler.java )
+* solution la plus simple en l'état :
+ * avoir côté Jasmine une map : ORIG_HOSTNAME (ou sinon ORIG_IP) + MI_PORT_TYPE => identifiants de l'élement du modèle EasySOA (i.e. endpoint et SLA/OLA). NB. ces deux champs de la base correspondent grossièrement aux éléments "provider" et "service" de la configuration EasiFab "historique".
+ * cette map doit avoir été obtenue à partir du modèle EasySOA. Dans un premier temps elle peut être établie manuellement dans un fichier de configuration .properties. Ensuite elle sera obtenu en appelant le [SimpleRegistryService](https://github.com/easysoa/EasySOA/wiki/Easysoa-integration-architecture---development-platform) qui retourne : endpointUrl + **TODO OW** wsdlPortType, et en déduisant de l'endpointUrl ORIG_HOSTNAME ou ORIG_IP.
+ * elle peut alors être exploitée pour obtenir, à partir d'une ligne de la base Talend SAM, l'endpoint et le SLA/OLA pour lesquels remonter un indicateur.
 
 Matcher l'indicateur métier aggrégé avec le modèle EasySOA : retrouver à la fois
 * l'Endpoint : id nuxeo du sous-projet de déploiement (versionné) + environnement + url endpoint (requis pour matching Talend) OU id EasySOA métier du service (requis pour affichage en console Jasmine). Ou seulement par l'id nuxeo versionné de l'Endpoint, plus performant pour EasySOA (ou n'importe lequel entre ces deux extrémités).
@@ -80,7 +86,10 @@ Sending aggregated business indicators to EasySOA :
 
 **UPDATE 20121217** see source of
 * service definition at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/integration/EndpointStateService.java
-* (still partial) service implementation at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/main/java/org/easysoa/registry/integration/EndpointStateServiceImpl.java
+* service implementation (update, but also paginated getters) at https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/main/java/org/easysoa/registry/integration/EndpointStateServiceImpl.java
+* how to use it remotely using Jersey client in test https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-server/src/test/java/org/easysoa/registry/integration/EndpointStateServiceTest.java
+* (ONLY DONE FOR SIMPLEREGISTRYSERVICE FOR NOW) how to use it remotely using FraSCAti or CXF clients in tests https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-v1/easysoa-registry-integration-base/src/test/java/org/easysoa/registry/integration
+* **TODO OW** UI in nuxeo webengine using said (paginated) getters
 
 updateSlaOlaIndicators({endpointId, slaOrOlaName, timestamp, serviceLevelHealth=gold/silver/bronze, serviceLevelViolation=true/false})
 * endpointId et slaOrOlaName sont à récupérer du modèle EasySOA des Specifications et mettre dans la configuration de la plateforme de monitoring (d'abord manuellement puis récupérés automatiquement au démarrage étant donné l'id du sous-projet de déploiement versionné)
