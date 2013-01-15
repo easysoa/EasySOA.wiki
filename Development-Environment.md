@@ -30,6 +30,8 @@ Windows (in the cygwin shell):
 And copy the generated .ssh/ files to your home, and there in ssh/ because eclipse needs it, see 
 http://www.slideshare.net/loianeg/using-the-egit-eclipse-plugin-with-git-hub-2578587
 
+Then copy the public key contents to your online github profiles' SSH keys, as described at https://help.github.com/articles/generating-ssh-keys .
+
 More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 
 * **See also [[Git quickstart]]**
