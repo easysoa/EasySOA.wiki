@@ -2,9 +2,9 @@
 
 1. [Prerequisites](#wiki-1)
 2. [Setup](#wiki-2)
-  1. [Installing the demo](#wiki-21)
+  1. [Installing it](#wiki-21)
   2. [Browser configuration](#wiki-22)
-3. [Running the demo](#wiki-3)
+3. [Running it](#wiki-3)
 4. [Troubleshooting](#wiki-4)
 
 ## <a name="1" />Prerequisites
@@ -14,9 +14,15 @@
 
 ## <a name="2" />Setup
 
-### <a name="21" />Installing the demo
+### <a name="21" />Installing it
 
-Get the archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
+Get the EasySOA Registry 1.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere. It also provides Discovery by Browsing and the Java source code Discovery plugin.
+
+Other EasySOA 1.0 components are released independently and are available :
+* EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
+* EasySOA Light - EasySOA Proxy (HTTP Mining features) from the [[Demo-v0.4-doc]]
+* EasySOA PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[Demo-v0.4-doc]]
+* EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](), [documentation](), [source]())
 
 ### <a name="22" />Browser configuration
 
@@ -24,7 +30,7 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 [[FirefoxProxy.png]]
 
-## <a name="3" />Running the demo
+## <a name="3" />Running it
 
 * **Start** EasySOA Registry by going in the *bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its user interface is at http://127.0.0.1:8080/nuxeo .
 * **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
@@ -46,7 +52,7 @@ If you are using the Chrome browser, you can also try to run : `chromium-browser
 
 ##### The dashboard fails with "403 error" or "500 error"
 
-* "500 error": just restart the demo, it's a known Nuxeo bug ([NXP-7663](https://jira.nuxeo.com/browse/NXP-7663): "InvalidReferenceException: Expression lang is undefined on line 2, column 23 in dynamic-translations.ftl" , due to unsafe threading)
+* "500 error": just restart it, it's a known Nuxeo bug ([NXP-7663](https://jira.nuxeo.com/browse/NXP-7663): "InvalidReferenceException: Expression lang is undefined on line 2, column 23 in dynamic-translations.ftl" , due to unsafe threading)
 * "403 error": we're not sure yet why it happens, but disabling the proxy can help.
 
 ##### Nuxeo doesn't restart at the end of the wizard
