@@ -10,8 +10,7 @@
 ## <a name="1" />Prerequisites
 
 * **Java JDK 6** (use the one from Sun). Make sure the **JAVA_HOME** variable is set to your Java install directory.
-* [[node.js]](http://www.nodejs.org/download/) 0.8.3 ([[for Windows]](http://nodejs.org/dist/v0.8.3/node-v0.8.3-x86.msi), [[for Mac]](http://nodejs.org/dist/v0.8.3/node-v0.8.3.pkg), [[source code]](http://nodejs.org/dist/v0.8.3/node-v0.8.3.tar.gz))
-The only prerequisite for running the demo (not the same as for [[contributing|Development-Environment]]) is 
+* (for Discovery by Browsing) [node.js](http://www.nodejs.org/download/) 0.8.3 ([for Windows](http://nodejs.org/dist/v0.8.3/node-v0.8.3-x86.msi), [for Mac]](http://nodejs.org/dist/v0.8.3/node-v0.8.3.pkg), [source code](http://nodejs.org/dist/v0.8.3/node-v0.8.3.tar.gz))
 
 ## <a name="2" />Setup
 
@@ -21,21 +20,19 @@ Get the archive on [the official website](http://www.easysoa.org/welcome/downloa
 
 ### <a name="22" />Browser configuration
 
-One feature of the demo requires that you use a specific proxy for your browser. You will need to set your HTTP proxy to `http://127.0.0.1:8081`, like below. Not that you have to remove any proxy exception, such as *localhost* or *127.0.0.1*.
+You have to set a specific HTTP proxy for your browser if you want to use Discovery by Browsing in HTTP Proxy mode (otherwise the Bookmarklet model is still available). This proxy si the port 8081 of the machine where you've installed Discovery by Browsing, for instance if it's on your own computer : `http://127.0.0.1:8081`, like below (in which case you have to remove any proxy exception, such as *localhost* or *127.0.0.1*).
 
 [[FirefoxProxy.png]]
 
 ## <a name="3" />Running the demo
 
-* **Start** the demo by running `./run.sh` on Linux, `./run.bat` on Windows.
-* **Stop** it by pressing any key in the console while the demo is launched.
-* **Reset** the whole demo by deleting the *serviceRegistry/nxserver/data* folder when the demo is stopped.
-
-The demo welcome page is at http://127.0.0.1:8083 (the `run` script should open a browser automatically). If you meet any issue while using the demo, refer to the troubleshooting section below.
+* **Start** EasySOA Registry by going in the *bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its user interface is at http://127.0.0.1:8080/nuxeo .
+* **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
+* **Reset** all data by deleting the *serviceRegistry/nxserver/data* folder once it is stopped.
 
 ## <a name="troubleshooting"></a>Troubleshooting
 
-Here are the most frequent problems you can get while using EasySOA (remember that it's just a demo!). If your problem is not here, feel free to [create an issue](https://github.com/easysoa/EasySOA/issues).
+Here are the most frequent problems you can get while using EasySOA. If your problem is not here, feel free to [create an issue](https://github.com/easysoa/EasySOA/issues).
 
 ### Discovery by browsing
 
@@ -47,26 +44,14 @@ If you are using the Chrome browser, you can also try to run : `chromium-browser
 
 ### Service registry
 
-##### SCA Import: my application doesn't appear
-
-Try logging out and in again, it's probably a caching problem.
-
 ##### The dashboard fails with "403 error" or "500 error"
 
 * "500 error": just restart the demo, it's a known Nuxeo bug ([NXP-7663](https://jira.nuxeo.com/browse/NXP-7663): "InvalidReferenceException: Expression lang is undefined on line 2, column 23 in dynamic-translations.ftl" , due to unsafe threading)
 * "403 error": we're not sure yet why it happens, but disabling the proxy can help.
 
-##### I can't find my documents using the virtual navigations
-
-You may need to specify your API's business domain or your application's environment to allow documents to be nicely classified. However the virtual navigation currently has a few bugs, and you shouldn't rely on it too much (especially the navigation by server).
-
 ##### Nuxeo doesn't restart at the end of the wizard
 
 Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
-
-##### On windows, changing JAVA_OPTS, JAVA_HOME or nuxeo.log.dir in bin/nuxeo.conf doesn't work
-
-Workaround : set them in bin/nuxeoctl.bat (for JAVA_OPTS, look for the line beginning by : "%JAVA_OPTS%" == "").
 
 ##### Buggy WSDLs
 Buggy WSDLs, such as having bad XML, no version and / or containing no service endpoint, are in EasySOA Core the cause of 1. strange api or service names or wsdl and 2. validation failure, and in logs "failed to lock database, timeout" errors. To solve it, remove them all.
