@@ -16,7 +16,9 @@
 
 ### <a name="21" />Installing it
 
-Get the EasySOA Registry 1.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere. It also provides Discovery by Browsing and the Java source code Discovery plugin.
+Get the EasySOA Registry 1.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
+
+Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and "portal" (indicators, service browsing, matching) user interfaces for collaborative documentation. Its release also provides Discovery by Browsing and the Java source code Discovery plugin.
 
 Other EasySOA 1.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
@@ -32,7 +34,7 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 ## <a name="3" />Running it
 
-* **Start** EasySOA Registry by going in the *bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its user interface is at http://127.0.0.1:8080/nuxeo .
+* **Start** EasySOA Registry by going in the *bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Its dedicated "service portal" user interfaces are at http://127.0.0.1:8080/nuxeo/site/easysoa .
 * **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
 * **Reset** all data by deleting the *serviceRegistry/nxserver/data* folder once it is stopped.
 
