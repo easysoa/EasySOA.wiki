@@ -18,12 +18,12 @@
 
 Get the EasySOA Registry 1.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
 
-Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and [["portal"||Service Portal]] (service indicators, service browsing, matching, endpoint state indicators) user interfaces for collaborative documentation. Its release also provides [[Discovery by Browsing]] and the [[Java source code Discovery plugin||Parsing Java source code]].
+Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and [["portal"||Service Portal]] ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]) user interfaces for collaborative documentation. Its release also provides [[Discovery by Browsing]] and the [[Java source code Discovery plugin||Parsing Java source code]].
 
 Other EasySOA 1.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
-* EasySOA Light - EasySOA Proxy (HTTP Mining features) from the [[Demo-v0.4-doc]]
-* EasySOA PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[Demo-v0.4-doc]]
+* EasySOA Light - EasySOA Proxy (HTTP Mining features) from the [[demo 0.4|Demo-v0.4-doc]]
+* EasySOA PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[demo 0.4|Demo-v0.4-doc]]
 * EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](), [documentation](), [source]())
 
 ### <a name="22" />Browser configuration
