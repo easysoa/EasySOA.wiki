@@ -6,6 +6,7 @@
 
 <table>
 <tr>
+<td><b>[[Using EasySOA v1.0|EasySOA v1.0 Doc]]</b></td>
 <td><b>[[Using the EasySOA demo v0.4|Demo v0.4 Doc]]</b></td>
 <td>[[v0.3|Demo v0.3 Doc]]</td>
 <td>[[v0.2|Demo v0.2 Doc]]</td>
@@ -18,21 +19,21 @@
 <table>
 <tr>
 <th>Service discovery</th>
-<td><code>At design time</code><br />[[Importing an SCA model]], <b>UPCOMING</b> Exporting from Eclipse JWT et al.(for now only in <a href="https://github.com/easysoa/EasySOA-Incubation">Incubation</a>)</td>
-<td><code>At development time</code><br /><b>UPCOMING</b> By parsing Java source code, by using Talend Studio (for now only in <a href="https://github.com/easysoa/EasySOA-Incubation">Incubation</a>)</td>
-<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]], [[By classpath analysis|Discovery by classpath analysis]]</td>
+<td><code>At design time</code><br />[[Importing an SCA model]] (in 0.4), [[Exporting from Eclipse JWT et al.]] (in 1.0)</td>
+<td><code>At development time</code><br />[[Parsing Java source code]] (in 1.0), by using FraSCAti or Talend's Studios</td>
+<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]] (in 0.4), [[By classpath analysis|Discovery by classpath analysis]](in 0.4), Using OW2 Jasmine probes (in 1.0)</td>
 </tr>
 <tr>
 <th>Service registry</th>
 <td>[[Setting up the service registry]]</td>
 <td>[[Overview|The Service Registry]]</td>
-<td>[[Services monitoring dashboard]]</td>
+<td>[[Services monitoring dashboard]] (in 0.4)</td>
 </tr>
 <tr>
 <th></th>
+<td>[[Matching Dashboard]] (in 1.0)</td>
 <td>[[Collaborative features]]</td>
-<td>[[Runtime management]]</td>
-<td></td>
+<td>[[Runtime management]] (in 0.4)</td>
 </tr>
 <tr>
 <th>Using services</th>
