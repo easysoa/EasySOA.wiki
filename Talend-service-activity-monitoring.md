@@ -1,4 +1,4 @@
-Here's what's in Talend about monitoring right now.
+## Study of Talend SAM architecture
 
 what : http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CXF+Services+Calls+with+Talend+ESB+Standard+Edition
 
@@ -14,7 +14,7 @@ server : persists monitoring events using spring jdbctemplate, simple servlet ba
 
 on both sides : handlers (password removal, custom info), filters (jxpath)
 
-###Installation Talend Service Activity Monitoring server (working with mysql) in Easysoa :
+## Installation Talend Service Activity Monitoring server (working with mysql) in Easysoa :
 
 * Copy mysql-connector-java-5.1.22-bin.jar in serviceRegistry/lib
 * Copy sam-server-war.war in serviceRegistry/webapps
@@ -53,6 +53,9 @@ The following screen must be displayed :
 ![zzzzz](img/architecture/captureSamServerTalend.png)
 
 * The SAM server Web Service WSDL can be found here : [http://localhost:8080/sam-server-war/services/MonitoringServiceSOAP?wsdl](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-intents/easysoa-proxy-intents-cxfMonitoringIntent/src/main/resources/SAMWebService.wsdl)
+
+
+## Using SAM from FraSCAti
 
 ### Using SAM from FraSCAti - v1 : call SAM Server from a dedicated CXF Intent
 
