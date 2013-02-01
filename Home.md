@@ -192,4 +192,5 @@
   * [[Embedded webapp access to EasySOA from Eclipse]]
   * [[Survey: Rapid Application Development]]
   * [[FraSCAti Studio feedback]]
+  * [[Talend service activity monitoring]]
   * [[Frascati internal components migration (tinfi, juliac, fractal ...)]]
