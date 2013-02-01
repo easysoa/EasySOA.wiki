@@ -1,0 +1,3 @@
+EasySOA Registry can be fed with runtime, live-computed business indicators that show how much expected business service levels are met. This requires 
+* having specified Service Level Agreements (SLA) and / or Operation Level Agreements (OLA) in a Specifications phase that is referred by the Deploiement phase used in operations.
+* having configured a monitoring solution such as [OW2 Jasmine](http://jasmine.ow2.org) to use technical service monitoring such as [[Talend service activity monitoring]] (SAM).
