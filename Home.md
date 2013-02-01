@@ -26,12 +26,12 @@
 <tr>
 <th>Service registry</th>
 <td>[[Setting up the service registry]]</td>
-<td>[[Overview|The Service Registry]]</td>
+<td>[[Overview|The Service Registry]] (OBSOLETE for 0.4)</td>
 <td>[[Services monitoring dashboard]] (in 0.4)</td>
 </tr>
 <tr>
 <th></th>
-<td>[[Matching Dashboard]] (in 1.0)</td>
+<td>[[Service Portal]] (service indicators, service browsing, matching, endpoint state indicators) (in 1.0)</td>
 <td>[[Collaborative features]]</td>
 <td>[[Runtime management]] (in 0.4)</td>
 </tr>
