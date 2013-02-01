@@ -32,7 +32,7 @@
 <tr>
 <th></th>
 <td>[[Service browsing]]</td>
-<td>[[Setting up the service registry outside of a release]]</td>
+<td>[[Setting up the service registry outside of a release||Setting up the service registry]]</td>
 <td>[[Collaborative features]]</td>
 </tr>
 <tr>
