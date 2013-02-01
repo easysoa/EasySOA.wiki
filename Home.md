@@ -19,21 +19,28 @@
 <table>
 <tr>
 <th>Service discovery</th>
-<td><code>At design time</code><br />[[Importing an SCA model]] (in 0.4), [[Exporting from Eclipse JWT et al.]] (in 1.0)</td>
-<td><code>At development time</code><br />[[Parsing Java source code]] (in 1.0), by using FraSCAti or Talend's Studios</td>
-<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]] (in 0.4), [[By classpath analysis|Discovery by classpath analysis]](in 0.4), Using OW2 Jasmine probes (in 1.0)</td>
+<td><code>At design time</code><br />[[Importing an SCA model]] (in 0.4), [[Exporting from Eclipse JWT et al.]]</td>
+<td><code>At development time</code><br />[[Parsing Java source code]], by using FraSCAti or Talend's Studios</td>
+<td colspan="2"><code>At runtime</code><br />[[By Browsing|Discovery by Browsing]] ([[manual set up|Setting up the discovery by browsing tool]]), [[By Monitoring|Discovery by Monitoring]], [[At runtime startup|Discovery at runtime startup]] (in 0.4), [[By classpath analysis|Discovery by classpath analysis]](in 0.4), Using OW2 Jasmine probes</td>
 </tr>
 <tr>
 <th>Service registry</th>
-<td>[[Setting up the service registry]]</td>
-<td>[[Overview|The Service Registry]] (OBSOLETE for 0.4)</td>
-<td>[[Services monitoring dashboard]] (in 0.4)</td>
+<td>[[Service indicators]]</td>
+<td>[[Matching dashboard]]</td>
+<td>[[Endpoint state indicators]]</td>
 </tr>
 <tr>
 <th></th>
-<td>[[Service Portal]] (service indicators, service browsing, matching, endpoint state indicators) (in 1.0)</td>
+<td>[[Service browsing]]</td>
+<td>[[Setting up the service registry outside of a release]]</td>
 <td>[[Collaborative features]]</td>
+</tr>
+<tr>
+<th></th>
+<td>[[Overview|The Service Registry]] (OBSOLETE for 0.4)</td>
+<td>[[Services monitoring dashboard]] (in 0.4)</td>
 <td>[[Runtime management]] (in 0.4)</td>
+<td></td>
 </tr>
 <tr>
 <th>Using services</th>
