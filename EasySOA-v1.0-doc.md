@@ -18,7 +18,7 @@
 
 Get the EasySOA Registry 1.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
 
-If you're a developer and want to use the [[Java source code Discovery Maven plugin|Parsing Java source code]], copy the contents of the easysoa-discovery-code/m2_repo in your local Maven repository (usually below your home directory in .m2/repository ).
+If you're a developer and want to use the [[Java source code Discovery Maven plugin|Parsing Java source code]], copy the contents of the *easysoa-discovery-code-mavenplugin/m2_repo* in your local Maven repository (usually below your home directory in .m2/repository ).
 
 Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and "portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]) user interfaces for collaborative documentation. Its release also provides [[Discovery by Browsing]] and the [[Java source code Discovery plugin|Parsing Java source code]].
 
