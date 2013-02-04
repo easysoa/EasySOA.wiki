@@ -39,7 +39,7 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 ## <a name="3" />Running it
 
-* **Start** EasySOA Registry by going in the *bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Its dedicated "service portal" user interfaces are at http://127.0.0.1:8080/nuxeo/site/easysoa .
+* **Start** EasySOA Registry by going in the *nuxeo-cap-5.7-I20130111_0115-tomcat/bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl console` on Linux. Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Its dedicated "service portal" user interfaces are at http://127.0.0.1:8080/nuxeo/site/easysoa .
 * **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
 * **Reset** all data by deleting the *serviceRegistry/nxserver/data* folder once it is stopped.
 
