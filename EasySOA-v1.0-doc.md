@@ -25,9 +25,9 @@ Note that EasySOA Registry comprises the core collaborative SOA - Business regis
 Other EasySOA 1.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
 * EasySOA Light - EasySOA Proxy (HTTP Mining features) from the [[demo 0.4|Demo-v0.4-doc]]
-* EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](http://www.eclipse.org/jwt), [documentation](http://wiki.eclipse.org/JWT_ECM_Sync), [source](http://dev.eclipse.org/svnroot/soa/org.eclipse.jwt/branches/ecm_support/))
-* EasySOA Integration - Talend ESB and notably Talend Service Activity Monitoring (SAM) component
-* EasySOA Integration - OW2 Jasmine monitoring solution (and the [EasySOA Jasmine adapter](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/adapter-prototype) for the AXXX Use Case)
+* EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](http://www.eclipse.org/jwt), [documentation](http://wiki.eclipse.org/JWT_ECM_Sync), [source](http://dev.eclipse.org/svnroot/soa/org.eclipse.jwt/branches/ecm_support/)) and the [Scarbo 2](http://scarbo.ow2.org) SOA-consistent BPM solution
+* EasySOA Integration - [Talend ESB](http://www.talend.com/resource/esb.html) and notably [Talend Service Activity Monitoring (SAM)](https://help.talend.com/pages/viewpage.action?pageId=9316433) component
+* EasySOA Integration - [OW2 Jasmine](http://jasmine.ow2.org) monitoring solution (and the [EasySOA Jasmine adapter](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/adapter-prototype) for the AXXX Use Case)
 * samples - [[AXXX Use Case]] ([source](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/))
 * samples - PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[demo 0.4|Demo-v0.4-doc]]
 
