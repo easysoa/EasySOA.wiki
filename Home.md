@@ -43,15 +43,16 @@
 <td></td>
 </tr>
 <tr>
-<th>Using services</th>
+<th>Light service development</th>
+<td>[[FraSCAti Studio]]</td>
 <td>[[Service Scaffolder]]</td>
 <td>[[Exchange record, replay & more]]</td>
-<td>[[Scheduled validation & report]]</td>
 </tr>
 <tr>
-<th>Developing services</th>
-<td>[[Publishing and forking environments]]</td>
-<td>[[SOA sanity check dashboard]]</td>
+<th>Sanitizing services</th>
+<td>[[Publishing and forking environments]] (in 0.4)</td>
+<td>[[SOA sanity check dashboard]] (in 0.4)</td>
+<td>[[Scheduled validation & report]] (in 0.4)</td>
 <td></td>
 </tr>
 <tr>
@@ -59,6 +60,12 @@
 <td>[[Setting up the service event subscription UI]]</td>
 <td>[[Using the service event subscription UI in production]]</td>
 <td></td>
+</tr>
+<tr>
+<th>Integration extensions</th>
+<td>JWT ECM export</td>
+<td>Scarbo</td>
+<td>Jasmine / EasiFab business monitoring</td>
 </tr>
 </table>
 
