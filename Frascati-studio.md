@@ -49,7 +49,9 @@ The main example of this integration can be found in the ProxyWS App template. T
 [[/img/fstudio/frascati_studio_easysoa_integration_proxyws.png]]
 
 The following screen show the services retrieved from the Registry :
+
 [[/img/fstudio/frascati_studio_easysoa_integration_detail1.png]]
 
 This screen show the endpoints extracted from the selected service :
+
 [[/img/fstudio/frascati_studio_easysoa_integration_detail2.png]]
