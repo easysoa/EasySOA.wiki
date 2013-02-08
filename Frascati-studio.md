@@ -13,6 +13,8 @@ To build and deploy it, check the readme files.
 
 # Quick Tour
 
+This quick tour show the main screen of FraSCAti studio.
+
 ## Index page :
 [[/img/fstudio/frascati_studio_index_screen.png]]
 
@@ -41,3 +43,9 @@ In this page, the user can modify the generated application. The SCA strcuture o
 FraSCAti web explorer show deployed apps.
 [[/img/fstudio/frascati_studio_web_exp_screen.png]]
 
+# EasySOA extensions
+The integration of EasySOA in FraSCAti studio allow the user to have access to service informations stored in the Easysoa registry.
+The main example of this integration can be found in the ProxyWS App template. This app build a proxy from a given wsdl. The easysoa integration add in the app template several fields to search for a service information and to select a registred WSDL.
+[[/img/fstudio/frascati_studio_easysoa_integration_proxyws.png]]
+
+[[/img/fstudio/frascati_studio_easysoa_integration_detail1.png]][[/img/fstudio/frascati_studio_easysoa_integration_detail2.png]]
