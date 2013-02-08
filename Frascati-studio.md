@@ -10,27 +10,27 @@ FraSCAti studio sources can be downloaded from this page :  [FraSCAti studio SVN
 
 # Quick Tour
 
-Index page :
+## Index page :
 [[/img/fstudio/frascati_studio_index_screen.png]]
 
-Login screen :
+## Login screen :
 [[/img/fstudio/frascati_studio_login_screen.png]]
 
-Main page :
+## Main page :
 [[/img/fstudio/frascati_studio_main_screen.png]]
 
-Applications : This page show the list of applications created by the user. In this page, the user can create or delete an app, deploy or undeploy it on a cloud and edit the app.
+## Applications : This page show the list of applications created by the user. In this page, the user can create or delete an app, deploy or undeploy it on a cloud and edit the app.
 [[/img/fstudio/frascati_studio_apps_screen.png]]
 
-Application creation : This page display a choice of several templates that can be used to create SCA applications. The following templates are available :
+## Application creation : This page display a choice of several templates that can be used to create SCA applications. The following templates are available :
 * Basic service
 * Proxy WS
 * Proxy WS log
 [[/img/fstudio/frascati_studio_app_creation_screen.png]]
 
-Application edition : In this page, the user can modify the generated application. The SCA strcuture of the app is displayed on the left. On the center, an editor allows to modify the generated main class or to modify the SCA bindings.
+## Application edition : In this page, the user can modify the generated application. The SCA strcuture of the app is displayed on the left. On the center, an editor allows to modify the generated main class or to modify the SCA bindings.
 [[/img/fstudio/frascati_studio_app_edit_screen.png]]
 
-FraSCAti web explorer : FraSCAti web explorer show deployed apps.
+## FraSCAti web explorer : FraSCAti web explorer show deployed apps.
 [[/img/fstudio/frascati_studio_web_exp_screen.png]]
 
