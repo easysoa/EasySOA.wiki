@@ -4,6 +4,8 @@ Made by INRIA, FraSCAti Studio is able to deliver the value proposition « SOA o
 
 FraSCAti Studio with EasySoa extensions is a solution entirely in the developement and services light deployment cloud, reusing the existing information system services (definitions or deployments) which were discovered or defined in the EasySOA registry.
 
+FraSCAti studio is made on top of FraSCAti, using an SCA composite to organize it's comoponents. The dynamic pages are generated with Apache Velocity.
+
 # FraSCAti Studio sources
 
 FraSCAti studio sources can be downloaded from this page :  [FraSCAti studio SVN](http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2F)
