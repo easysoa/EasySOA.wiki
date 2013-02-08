@@ -8,7 +8,8 @@ FraSCAti studio is made on top of FraSCAti, using an SCA composite to organize i
 
 # FraSCAti Studio sources
 
-FraSCAti studio sources can be downloaded from this page :  [FraSCAti studio SVN](http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2F)
+FraSCAti studio sources can be downloaded from this page : [FraSCAti studio SVN](http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2F)
+To build and deploy it, check the readme files.
 
 # Quick Tour
 
