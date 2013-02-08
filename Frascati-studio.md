@@ -47,5 +47,7 @@ FraSCAti web explorer show deployed apps.
 The integration of EasySOA in FraSCAti studio allow the user to have access to service informations stored in the Easysoa registry.
 The main example of this integration can be found in the ProxyWS App template. This app build a proxy from a given wsdl. The easysoa integration add in the app template several fields to search for a service information and to select a registred WSDL.
 [[/img/fstudio/frascati_studio_easysoa_integration_proxyws.png]]
-
-[[/img/fstudio/frascati_studio_easysoa_integration_detail1.png]][[/img/fstudio/frascati_studio_easysoa_integration_detail2.png]]
+The following screen show the services retrieved from the Registry :
+[[/img/fstudio/frascati_studio_easysoa_integration_detail1.png]]
+This screen show the endpoints extracted from the selected service :
+[[/img/fstudio/frascati_studio_easysoa_integration_detail2.png]]
