@@ -12,6 +12,7 @@ FraSCAti studio sources can be downloaded from this page : http://websvn.ow2.org
 
 # Quick Tour
 
-[[/img/fstudio/frascati_studio_login_screen.png]]
+[[/img/fstudio/frascati_studio_index_screen.png]]
 
+[[/img/fstudio/frascati_studio_login_screen.png]]
 
