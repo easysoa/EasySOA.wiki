@@ -8,11 +8,25 @@ FraSCAti Studio with EasySoa extensions is a solution entirely in the developeme
 
 # FraSCAti Studio sources
 
-FraSCAti studio sources can be downloaded from this page : http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2F
+FraSCAti studio sources can be downloaded from this page :  [FraSCAti studio SVN](http://websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio%2F)
 
 # Quick Tour
 
+Index page :
 [[/img/fstudio/frascati_studio_index_screen.png]]
 
+Login screen :
 [[/img/fstudio/frascati_studio_login_screen.png]]
+
+Main page :
+[[/img/fstudio/frascati_studio_main_screen.png]]
+
+Applications :
+[[/img/fstudio/frascati_studio_apps_screen.png]]
+
+Application creation :
+[[/img/fstudio/frascati_studio_app_creation_screen.png]]
+
+FraSCAti web explorer :
+[[/img/fstudio/frascati_studio_web_exp_screen.png]]
 
