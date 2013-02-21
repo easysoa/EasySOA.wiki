@@ -40,7 +40,7 @@ Solution  :
 
 In your test annotations, change cleanup to Granularity.CLASS in
 
-   @RepositoryConfig(type = BackendType.H2, init = PublishRepositoryInit.class, user = "Administrator", cleanup = Granularity.METHOD)
+        @RepositoryConfig(type = BackendType.H2, init = PublishRepositoryInit.class, user = "Administrator", cleanup = Granularity.METHOD)
 
 
 ## JSF FAQ
