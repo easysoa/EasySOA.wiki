@@ -29,12 +29,12 @@ You can switch `suspend=n` to `suspend=y` if you want to monitor Nuxeo right fro
 ### Guice provision errors (CoreSession)
 Error :
 
-> com.google.inject.ProvisionException: Guice provision errors: 
+          com.google.inject.ProvisionException: Guice provision errors: 
    
-   1) null returned by binding at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
-    but org.nuxeo.snapshot.AbstractTestSnapshot.session is not @Nullable
-     at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
-     while locating org.nuxeo.ecm.core.api.CoreSession 
+          1) null returned by binding at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
+           but org.nuxeo.snapshot.AbstractTestSnapshot.session is not @Nullable
+            at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
+            while locating org.nuxeo.ecm.core.api.CoreSession 
 
 Solution  :
 
