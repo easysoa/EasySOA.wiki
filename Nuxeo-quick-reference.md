@@ -24,6 +24,25 @@ Open `bin/nuxeo.conf` and uncomment the "DEBUGGING" options line:
 
 You can switch `suspend=n` to `suspend=y` if you want to monitor Nuxeo right from the start (Java will wait for you to connect with Eclipse before to start Nuxeo).
 
+## Junit test FAQ
+
+### Guice provision errors (CoreSession)
+Error :
+
+   com.google.inject.ProvisionException: Guice provision errors: 
+   
+   1) null returned by binding at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
+    but org.nuxeo.snapshot.AbstractTestSnapshot.session is not @Nullable
+     at org.nuxeo.runtime.test.runner.RuntimeFeature.bind0(RuntimeFeature.java:196)
+     while locating org.nuxeo.ecm.core.api.CoreSession 
+
+Solution  :
+
+In your test annotations, change cleanup to Granularity.CLASS in
+
+   @RepositoryConfig(type = BackendType.H2, init = PublishRepositoryInit.class, user = "Administrator", cleanup = Granularity.METHOD)
+
+
 ## JSF FAQ
 
 #### String concatenation in EL (Expression Language) ####
