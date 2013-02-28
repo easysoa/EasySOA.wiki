@@ -82,6 +82,11 @@
 <td>[[Accessing the SOA model remotely]]</td>
 <td>[[Bulk export]]</td>
 </tr>
+<tr>
+<th>Discovery proxy configuration</th>
+<td>[[Discovery proxy configuration]]</td>
+<td></td>
+</tr>
 </table>
 
 
