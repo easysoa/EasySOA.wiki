@@ -17,6 +17,9 @@ The discovery proxy can be configured but at the moment, the developper have to 
 ### Composite files :
 
 - httpDiscoveryProxy.composite : contains configuration for the proxy itself and configuration for the binding rest of the runManagerDriver and the proxyManagementService.
+ * proxyInfoService rest binding
+ * runManagerDriverServiceComponent rest binding
+ * proxy port and timeouts
 
 - templateEngine.composite : The component 'ProxyWSTemplate' need to be configured with the path where the Exchange record store are stored on the file system.
 
