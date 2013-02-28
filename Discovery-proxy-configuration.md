@@ -29,8 +29,13 @@ The discovery proxy can be configured but at the moment, the developper have to 
 
 ## Problems : 
 
-The main problem is the fragmentation of the configuration. At the moment, it is hard to find where a configuration variable is used and which component / service uses it.
+The main problem is the fragmentation of the configuration in several files and in several projects. At the moment, it is hard to find where a configuration variable is used and which component / service uses it.
 
 There is 2 levels of configuration variables :
-- the first are variables only used by developpers to set at the build time the behavoir of a component / service (eg : esper engine statements).
-- the second are variables used at the run time and that can be set by the user (eg : path where the exchange store is stored).
+- the first are variables only used by developpers to set at the build time the behavoir of a component / service (eg : esper engine statements). These variables can be inclueded in a jar.
+- the second are variables used at the run time and that can be set by the user (eg : path where the exchange store is stored). These variables need to be outside the jar or to be configuered diuring the installation of Easysoa.
+
+## Solutions :
+
+- Create a project dedicated to the configuration ...
+- regroup all the configuration variables in the composite(s) file(s).
