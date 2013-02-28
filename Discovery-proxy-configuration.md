@@ -40,5 +40,4 @@ There is 2 levels of configuration variables :
 ## Solutions :
 
 - Create a project dedicated to the configuration ...
-- regroup all the configuration variables in the composite(s) file(s).
-- 
+- regroup all the configuration variables in the composite(s) file(s)
