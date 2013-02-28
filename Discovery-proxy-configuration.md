@@ -14,6 +14,8 @@ The discovery proxy can be configured but at the moment, the developper have to 
  * Esper statements
  * Regex to determine the type of exchange (used in the monitoring service)
 
+The configuration file is loaded by the ProxyPropertyManager at the start of the proxy (Not a SCA component). The proxyPropertyManager extends a generic PropertyManager.java
+
 ### Composite files :
 
 - httpDiscoveryProxy.composite : contains configuration for the proxy itself and configuration for the binding rest of the runManagerDriver and the proxyManagementService.
@@ -39,3 +41,4 @@ There is 2 levels of configuration variables :
 
 - Create a project dedicated to the configuration ...
 - regroup all the configuration variables in the composite(s) file(s).
+- 
