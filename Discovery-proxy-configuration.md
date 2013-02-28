@@ -1,10 +1,10 @@
-Easysoa discovery proxy configuration
+# Easysoa discovery proxy configuration
 
-The discovery proxy can be configuredbut at the moment, the developper have to modify several files. Here is a little article to establish a list of the concerned files.
+The discovery proxy can be configured but at the moment, the developper have to modify several files. Here is a little article to establish a list of the concerned files.
 
-The configuration variables are split in three files categories :
+## The configuration variables are split in three files categories :
 
-Configuration file :
+### Configuration file :
 
 - httpDiscoveryProxy.properties : contains configuration about : 
  * path where the exchange store is stored on the file system.
@@ -14,17 +14,20 @@ Configuration file :
  * Esper statements
  * Regex to determine the type of exchange (used in the monitoring service)
 
-Composite files :
+### Composite files :
 
 - httpDiscoveryProxy.composite : contains configuration for the proxy itself and configuration for the binding rest of the runManagerDriver and the proxyManagementService.
 
 - templateEngine.composite : The component 'ProxyWSTemplate' need to be configured with the path where the Exchange record store are stored on the file system.
 
-Classes :
+### Classes :
 
 - In the ProxyFileStore.java class, the constructor call the PropertyManager. The property manager take configuration value from a configuaration file. This file must be called httpDiscoveryProxy.properties. If the configuration file is not found, the default values will be used and will be set to 'easysoa/stores/'.
 
-Problems : 
+## Problems : 
 
 The main problem is the fragmentation of the configuration. At the moment, it is hard to find where a configuration variable is used and which component / service uses it.
 
+There is 2 levels of configuration variables :
+- the first are variables only used by developpers to set at the build time the behavoir of a component / service (eg : esper engine statements).
+- the second are variables used at the run time and that can be set by the user (eg : path where the exchange store is stored).
