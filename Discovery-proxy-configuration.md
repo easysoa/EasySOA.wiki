@@ -33,9 +33,11 @@ The configuration file is loaded by the ProxyPropertyManager at the start of the
 
 The main problem is the fragmentation of the configuration in several files and in several projects. At the moment, it is hard to find where a configuration variable is used and which component / service uses it.
 
-There is 2 levels of configuration variables :
+There are 2 levels of configuration variables :
 - the first are variables only used by developpers to set at the build time the behavoir of a component / service (eg : esper engine statements). These variables can be inclueded in a jar.
 - the second are variables used at the run time and that can be set by the user (eg : path where the exchange store is stored). These variables need to be outside the jar or to be configuered diuring the installation of Easysoa.
+
+In addtion, There is a problem with the PropertyManager. Other classes use it as a singleton but it is not initialized as a singleton.
 
 ## Solutions :
 
