@@ -2,10 +2,10 @@ EasySOA Registry can be fed with runtime, live-computed business indicators that
 * having specified Service Level Agreements (SLA) and / or Operation Level Agreements (OLA) in a Specifications phase that is referred by the Deploiement phase used in operations.
 * having configured a monitoring solution such as [OW2 Jasmine](http://jasmine.ow2.org) to use technical service monitoring such as [[Talend service activity monitoring]] (SAM).
 
-Endpoints indicator dashboard screen : 
+The Endpoints indicator dashboard screen allow to choose an endpoint : 
 
 [[/img/serviceRegistry/service_registry_endpoints_indicators_dashboard.png]]
 
-Endpoint dashboard :
+The Endpoint dashboard display the indicator for the selected endpoint :
 
 [[/img/serviceRegistry/service_registry_endpoint_indicator.png]]
