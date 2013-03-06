@@ -6,6 +6,6 @@ The Endpoints indicator dashboard screen allow to choose an endpoint :
 
 [[/img/serviceRegistry/service_registry_endpoints_indicators_dashboard.png]]
 
-The Endpoint dashboard display the indicator for the selected endpoint :
+The Endpoint dashboard display the indicators for the selected endpoint :
 
 [[/img/serviceRegistry/service_registry_endpoint_indicator.png]]
