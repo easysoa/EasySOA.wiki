@@ -3,3 +3,7 @@ EasySOA Registry's Matching Dashboard lists all discovered SOA elements (impleme
 Matching dashboard screen :
 
 [[/img/serviceRegistry/service_registry_matching_dashboard.png]]
+
+Matching dashboard classify screen :
+
+[[/img/serviceRegistry/service_registry_matching_dashboard_classify.png]]
