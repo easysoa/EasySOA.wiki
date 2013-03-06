@@ -6,4 +6,4 @@ Main screen :
 
 Context change screen :
 
-[[/img/serviceRegistry/service_registry_select_context.png]]
+[[/img/serviceRegistry/service_registry_change_context.png]]
