@@ -64,7 +64,8 @@ As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), e
       org.nuxeo.dev=true
 
 Otherwise, also possible :
-* to reload WebEngine templates, copy their sources in your deployed Nuxeo server, ex. :
+
+to reload WebEngine templates, copy their sources in your deployed Nuxeo server, ex. :
 
       cp -rf easysoa-registry-rest-server/src/main/resources/skin easysoa-registry-marketplace/target/nuxeo-cap-5.7-I20130111_0115-tomcat/nxserver/web/root.war/modules/org.easysoa.registry.rest.server/
 
