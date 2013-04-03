@@ -59,7 +59,7 @@ Developing a new feature for the Service Registry implies one or more of :
    * External development using them
 
 ## Hot reload (for web development...)
-As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), enable hot deploy & reload (of bundles, Seam & JSF UI, WebEngine...) by setting in nuxeo.conf :
+As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), enable hot deploy & reload (of bundles, Seam & JSF UI, WebEngine...) by setting in nuxeo.conf (or in the Admin center) :
 
       org.nuxeo.dev=true
 
