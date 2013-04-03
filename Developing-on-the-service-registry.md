@@ -57,3 +57,15 @@ Developing a new feature for the Service Registry implies one or more of :
    * Developing new services
    * Exposing them as REST using the Nuxeo Web Engine
    * External development using them
+
+## Hot reload (for web development...)
+As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), enable hot deploy & reload (of bundles, Seam & JSF UI, WebEngine...) by setting in nuxeo.conf :
+
+      org.nuxeo.dev=true
+
+Otherwise, also possible :
+* to reload WebEngine templates, copy their sources in your deployed Nuxeo server, ex. :
+
+      cp -rf easysoa-registry-rest-server/src/main/resources/skin easysoa-registry-marketplace/target/nuxeo-cap-5.7-I20130111_0115-tomcat/nxserver/web/root.war/modules/org.easysoa.registry.rest.server/
+
+then go to the [Nuxeo site Admin page](http://localhost:8080/nuxeo/site/admin/engine) and hit "reload"
