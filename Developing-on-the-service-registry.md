@@ -58,6 +58,11 @@ Developing a new feature for the Service Registry implies one or more of :
    * Exposing them as REST using the Nuxeo Web Engine
    * External development using them
 
+### Developing custom UI's with web engine
+
+   * There is a problem with Nuxeo 5.7 (maybe with earlier versions, not tested ..) and js files. When a script tag is included in a freemarker template in the web engine, Nuxeo returns the the path of the script instead of the script itself when the script name finish with '.js'. A solution, waiting for correction, is to rename the script with the extension '._js'.
+   * To use [Bootstrap](http://twitter.github.io/bootstrap/), you have to add a script tag referencing JQuery before referencing the bootstrap.js file. Bootstrap is dependent of JQuery and if the JQuery script is not loaded before the bootstrap script, the bootstrap stuff will not work properly.
+
 ## Hot reload (for web development...)
 As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), enable hot deploy & reload (of bundles, Seam & JSF UI, WebEngine...) by setting in nuxeo.conf (or in the Admin center) :
 
