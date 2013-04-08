@@ -65,8 +65,8 @@ Developing a new feature for the Service Registry implies one or more of :
    * To use [Bootstrap](http://twitter.github.io/bootstrap/), you have to add a script tag referencing JQuery before referencing the bootstrap.js file. Bootstrap is dependent of JQuery and if the JQuery script is not loaded before the bootstrap script, the bootstrap stuff will not work properly.
 
 #### Freemarker FAQ:
+   * to get a DocumentModel from a Nuxeo ID : see "how to create new objects" below and do ``service['session'].getDocument(new_f('org.nuxeo.ecm.core.api.IdRef', providerActor))``. A better way would be to use customs methods on business adapters (InformationServiceAdapter...).
    * to create new objects (from [there](http://freemarker.624813.n4.nabble.com/best-practice-to-create-a-java-object-instance-td626021.html)) : ``new_f('org.nuxeo.ecm.core.api.IdRef', providerActor)`` after having put in the freemarker context "new_f" as ``new freemarker.template.utility.ObjectConstructor()``
-   * to get a DocumentModel from a Nuxeo ID : see "how to create new objects" above and do ``service['session'].getDocument(new_f('org.nuxeo.ecm.core.api.IdRef', providerActor))``
 
 ## Hot reload (for web development...)
 As said in [Hot reload doc](doc.nuxeo.com/display/CORG/Supporting+Hot+Reload), enable hot deploy & reload (of bundles, Seam & JSF UI, WebEngine...) by setting in nuxeo.conf (or in the Admin center) :
