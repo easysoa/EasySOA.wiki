@@ -207,3 +207,4 @@
   * [[Talend service activity monitoring]]
   * [[Frascati internal components migration (tinfi, juliac, fractal ...)]]
   * [[Resource Download Architecture]]
+  * [[Long running tasks & workflows in Nuxeo]]
