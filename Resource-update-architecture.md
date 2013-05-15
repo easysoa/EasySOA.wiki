@@ -1,15 +1,15 @@
 ## global web disco archi
 Bookmarklet :
-* TODO v1 Phase in UI (display & choose) & discovery.js sendWSDL() (lookup "TODO v1 Phase")
-* TODO p1,5 list environments but still allow to write a non existing one
+* v1 Phase in UI (display & choose) & discovery.js sendWSDL() (lookup "TODO v1 Phase")
+* p1,5 list environments but still allow to write a non existing one
 
 dbb (any) :
-* TODO v1 Phase & env in UI (display only) & browser + node js (lookup "TODO v1 Phase")
-* TODO LATER unify bookmarklet & proxy dbb at least on the side of node js, if possible on the side of browser js (jsonp vs json methods...) ; put jsonp version rather on the node side...
+* v1 Phase & env in UI (display only) & browser + node js (lookup "TODO v1 Phase")
+* LATER unify bookmarklet & proxy dbb at least on the side of node js, if possible on the side of browser js (jsonp vs json methods...) ; put jsonp version rather on the node side...
 
-MatchingDashboard :
-* TODO LATER allow to create service from endpoint
-* TODO LATER allow to set "dontMatch" so it can be unmatched without auto rematch until explicit matching
+MatchingDashboard (see below) :
+* LATER allow to create service from endpoint
+* LATER allow to set "dontMatch" so it can be unmatched without auto rematch until explicit matching
 
 
 OPT unify matching with discovery
@@ -33,6 +33,41 @@ i.e. allow to create new SOA iserv & impl or match existing ones at will :
  * how : like MatchingDashboard.fetchSuggestions() but remotely (WebEngine) & using temp endpoint or else impl documentModel (like in DiscoveryService matchFirst), then MatchingDashboard's component & platform refining
  * alt 1 : TODO adapt MatchingDashboard to for temp documentModel : GET takes an optional "iservs" query param,  dbb ui ?!? (to adjust component & platform...), dbb builds SoaNodeInformation json model BUT TODO PB misses WSDL extracted info
  * alt 2 : TODO create a disco session-specific subproject, from which it is later copied in actual subproject HOWEVER TODO not OK for matching existing service YES IT IS BY CREATING FAKE ENDPOINT THAT IS NOT COPIED AND THEN CLEANED UP
+
+
+## update archi - questions
+dl wsdl before or after node disco ?? BOTH cached
+
+WebResourceDownloader (for pull) :
+* see [[Resource Download Architecture]]
+* TODO May be cached with timestamp (client-side, HTTP style)
+* TODO with source probe id
+
+OPT async Work tasks :
+* impl alts : see https://github.com/easysoa/EasySOA/wiki/Long-running-tasks-&-workflows-in-nuxeo
+* own itf, specific (updateWSDL(s)) or generic (executeTask()) ? remote, using WebEngine or Automation ??
+* other tasks(-like) : ValidationTask...
+
+TODO deployment :
+* put WebResourceDownloader in HTTP Proxy ?
+* put HTTP Proxy default instance in FStudio, rather than in standalone war ?
+* TODO use alias conf'd in prop file to conf remote injection & addresses
+
+TODO rest core outside nuxeo deps & pom
+
+TODO LATER2 allow to create new auth domain in (registry and) WRDS by recording & registering (previous) login request(s) to allow replay
+
+how is update triggered :
+* most resources (records (samples...) by monit / driver, resource files by source disco) can't be updated by themselves => updating is a feature of the probe,
+* each probe has its own update policy (auto schedule possibly according to registry conf, manual operation...)
+* BUT NOT USING AUTOMATION (or other Nuxeo generic way) else no specific knowledge of update, OR automation then notify that it's been udpated by the probe (using metadata OR OPT WebEngine or automation also, possibly by throwing custom event triggering update, which is done using OPT Work)
+* TODO wsdl auto update also provides endpoint availability ?!! though disco metas are on the doc, while state meta are in SQLDirectory
+* TODO update endpoints, but not services because they are user-defined expectations => different update policies for both
+
+TODO how to make it all scalable ?? ex. :
+* rather pull (than push) or else SQL Directory (instead of doc metas) NOT FOR SOURCE DISCO
+* async Work
+* CEP/esper & disco aggregation...
 
 
 ## web disco - wsdl archi alts
@@ -90,7 +125,13 @@ dependencies of probes now :
 
 ## disco beyond web wsdl
 WSDL web resource download by (monit) disco :
-* TODO same as web disco (with the more important case of on demand probes)
+* on server-side, same as web disco (with the more important case of on demand probes)
+* use HTTP Proxy conf "projectId" as Phase id, possibly rename it to "subprojectId" or "phaseId"
+* inject RegistryApi in FraSCAti, like in integration-base test
+* update to new model :
+ * Service : put callcount (& participants ?) out OPT to state notif
+ * remove others (Api & Appli => conf'd LATER Component, abstract Node, unused WSDLService), inject & use RegistryApi instead
+ * LATER update fct callcount & participants
 
 resource files by source disco :
 * a resource file (ex. wsdl, service/impl/endpoint conf / policy) is sent by (source) disco probe, TODO through Disco, WebEngine, Automation ??
