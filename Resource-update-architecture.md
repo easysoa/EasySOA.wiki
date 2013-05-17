@@ -154,6 +154,14 @@ records (samples...) by monit / driver :
 
 
 ## web disco - new wsdl archi
+summary (from xls) - Resource Update framework & for web disco :
+* Define resource-update-info schema (RDI)
+* Define & conf (Sync/AsyncWork)ResourceUpdateService, (Wsdl)ResourceParsingService
+* Code SyncResourceUpdateService according to RDI, put probe conf in ProbeConfUtil (LATER Probe(Conf)Service)
+* Copy WsdlParsingListener to ResourceParsingListener to do the start of the job (& same event hookup conf)
+* refactor the next part of WsdlParsingListener to WsdlResourceParsingService and call it in ResourceParsingListener
+* make it all async : end of ResourceUpdateService triggers resourceUpdatedEvent
+
 resource download info schema :
 * "actual" url, valid from download probe (instance) context (which includes network, auth i.e. WRDS...). May also be a file URL.
 * OPT downloadable url, where download probe provides the resource. Optional because may stay hidden in probe's ResourceUpdater. Null if it doesn't. Null until inited by probe, which may be ex. WSDLParsingListener using the (OPT probe's) configured WebResourceDownloadService.
@@ -183,10 +191,14 @@ new WSDL disco & parsing archi :
 * then OR on lower priority event OR OPT async on onWebResourceUpdated event, parse WSDL using WsdlParsingService, OPT triggering onWebResourceUpdated
 * then OR on lower priority event OR OPT async on onWebResourceUpdated event, do matching
 
+new WSDL monit disco :
+* send also rdi:url to WSDL in monit disco, which triggers ResourceListener download, parsing (OPT & matching)
+* Use global WRDS if any needed (made available in Fstudio, or else in ES Proxy if packaged in it)
+
 new WSDL source disco archi :
-* RDI info is also sent in disco (triggers WSDL listener but won't do anything)
+* RDI info is also sent in disco (triggers ResourceListener but won't do anything because no URL)
 * WSDL is sent using automation OR OPT custom WebEngine
-* which triggers WSDL listener which does (OR triggers) parsing & matching
+* which triggers WSDL listener which does (OR triggers) parsing (OPT & matching)
 
 new WSDL auto update archi :
 * WebResourceUpdateJob (?) triggers refreshWebResources event with params (Phase(s) OR OPT (param'd) query) TODO see study
