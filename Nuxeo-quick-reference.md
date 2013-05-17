@@ -17,6 +17,7 @@
 * [Nuxeo online documentation about layouts and widgets](http://doc.nuxeo.com/pages/viewpage.action?pageId=950330)
 * [Layout widget complete list](http://localhost:8080/nuxeo/site/layout-manager/widget-types?language=fr), avaible on your local Nuxeo.
 * [Online Nuxeo showcase for layout widgets](http://showcase.nuxeo.com/nuxeo/layoutDemo/)
+* [An article explaining](http://doc.nuxeo.com/display/Studio/Use+a+generic+widget+in+layouts) how to use generic widgets in layout.
 
 ## Nuxeo WebEngine Freemarker templates quick reference :
 
