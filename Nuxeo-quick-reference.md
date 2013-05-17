@@ -1,9 +1,45 @@
 # Nuxeo quick reference
-* document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
-* [query reference & examples (NXQL)] (https://doc.nuxeo.com/display/NXDOC/NXQL)
-* bundles, components, extension points & contributions : see [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current)
-* [how to get the Nuxeo source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code#GettingtheNuxeosourcecode-Gettingthedevelopmentbranch), to be able to target it when your IDE wants to open the source of Java code being executed
+
+## Code & configuration
+* [source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code)
 * [javadoc](http://community.nuxeo.com/api/nuxeo/5.4/javadoc)
+* [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current) for bundles, components (and services), extension points & contributions (configuration), automation operations
+* see [Developing on the service registry] for debugging, testing & more development reference
+
+
+## Nuxeo Document Model
+* document types : see in [OSGI-INF/CoreExtensions.xml] (http://explorer.nuxeo.org/nuxeo/site/distribution/current/viewComponent/org.nuxeo.ecm.core.CoreExtensions) in nuxeo-core-xxx.jar in $NUXEO_HOME/nxserver/bundles
+* document metadata schemas : see in source TODO
+* [query reference & examples (NXQL)] (https://doc.nuxeo.com/display/NXDOC/NXQL)
+* [how to get the Nuxeo source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code#GettingtheNuxeosourcecode-Gettingthedevelopmentbranch), to be able to target it when your IDE wants to open the source of Java code being executed
+
+
+## Nuxeo JSF (Document) Layout
+TODO
+
+## Nuxeo WebEngine Freemarker templates quick reference :
+
+Available context variables are :
+(as seen in AbstractWebContext and at http://doc.nuxeo.com/pages/viewpage.action?pageId=11044493 )
+
+* Context : the View extending AbstractWebContext, which provides :
+   i18n (module's messages) & locale, logging, cookies, principal (user),
+   properties (context variables shared among scripts),
+   user session, running scripts, loginPath, headers, request, form
+   and everything below (path /url...)
+* Module : NOT your own module Class. Provides class loading, adapters & resources, validators.
+* Engine : WebEngine
+* Runtime : Framework.getRuntime()
+* basePath : /nuxeo/site
+* skinPath : /nuxeo/site/skin/easysoa
+* contextPath : /nuxeo
+* Root : the controller. So you can put there (or in the ModuleRoot class it extends)
+   code available here that requires the request.
+* This : the Web Object if any
+* Document : its (adapted) DocumentModel if any
+* Adapter : the adapter of the first WebEngine resource having one, starting from the controller
+* Session : CoreSession
+* & what's put by controller
 
 
 # FAQ
