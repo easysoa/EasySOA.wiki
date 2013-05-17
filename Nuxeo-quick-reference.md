@@ -13,9 +13,10 @@
 * [query reference & examples (NXQL)] (https://doc.nuxeo.com/display/NXDOC/NXQL)
 * [how to get the Nuxeo source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code#GettingtheNuxeosourcecode-Gettingthedevelopmentbranch), to be able to target it when your IDE wants to open the source of Java code being executed
 
-
 ## Nuxeo JSF (Document) Layout
-TODO
+* [Nuxeo online documentation about layouts and widgets](http://doc.nuxeo.com/pages/viewpage.action?pageId=950330)
+* [Layout widget complete list](http://localhost:8080/nuxeo/site/layout-manager/widget-types?language=fr), avaible on your local Nuxeo.
+* [Online Nuxeo showcase for layout widgets](http://showcase.nuxeo.com/nuxeo/layoutDemo/)
 
 ## Nuxeo WebEngine Freemarker templates quick reference :
 
