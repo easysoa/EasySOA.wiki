@@ -13,11 +13,13 @@
 * [query reference & examples (NXQL)] (https://doc.nuxeo.com/display/NXDOC/NXQL)
 * [how to get the Nuxeo source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code#GettingtheNuxeosourcecode-Gettingthedevelopmentbranch), to be able to target it when your IDE wants to open the source of Java code being executed
 
+
 ## Nuxeo JSF (Document) Layout
 * [Nuxeo online documentation about layouts and widgets](http://doc.nuxeo.com/pages/viewpage.action?pageId=950330)
 * [Layout widget complete list](http://localhost:8080/nuxeo/site/layout-manager/widget-types?language=fr), avaible on your local Nuxeo.
 * [Online Nuxeo showcase for layout widgets](http://showcase.nuxeo.com/nuxeo/layoutDemo/)
 * [An article explaining](http://doc.nuxeo.com/display/Studio/Use+a+generic+widget+in+layouts) how to use generic widgets in layout.
+
 
 ## Nuxeo WebEngine Freemarker templates quick reference :
 
@@ -29,14 +31,14 @@ Available context variables are :
    properties (context variables shared among scripts),
    user session, running scripts, loginPath, headers, request, form
    and everything below (path /url...)
+* Root : the controller. So you can put there (or in the ModuleRoot class it extends)
+   code available here that requires the request.
 * Module : NOT your own module Class. Provides class loading, adapters & resources, validators.
-* Engine : WebEngine
 * Runtime : Framework.getRuntime()
+* Engine : WebEngine
 * basePath : /nuxeo/site
 * skinPath : /nuxeo/site/skin/easysoa
 * contextPath : /nuxeo
-* Root : the controller. So you can put there (or in the ModuleRoot class it extends)
-   code available here that requires the request.
 * This : the Web Object if any
 * Document : its (adapted) DocumentModel if any
 * Adapter : the adapter of the first WebEngine resource having one, starting from the controller
