@@ -209,3 +209,4 @@
   * [[Resource Download Architecture]]
   * [[Long running tasks & workflows in Nuxeo]]
   * [[Resource Update Architecture]]
+  * [[Migrating from 0.4 to EasySOA v1.0]]
