@@ -124,14 +124,14 @@ dependencies of probes now :
 
 
 ## disco beyond web wsdl
-WSDL web resource download by (monit) disco :
+WSDL web resource download by monit disco :
 * on server-side, same as web disco (with the more important case of on demand probes)
 * use HTTP Proxy conf "projectId" as Phase id, possibly rename it to "subprojectId" or "phaseId"
 * inject RegistryApi in FraSCAti, like in integration-base test
 * update to new model :
- * Service : put callcount (& participants ?) out OPT to state notif
- * remove others (Api & Appli => conf'd LATER Component, abstract Node, unused WSDLService), inject & use RegistryApi instead
- * LATER update fct callcount & participants
+ * Service : put callcount (& participants ?) out OPT to state notif, LATER update these features
+ * remove others (Api & Appli => conf'd LATER Component, abstract Node, unused WSDLService), use RegistryApi instead
+* remove now useless NuxeoRegistrationService and its org.easysoa.proxy.core.api.nuxeo.registration (which should have been migrated to easysoa-api-registry-remote but was not) (TODO OR put it in its own package or even module)
 
 resource files by source disco :
 * a resource file (ex. wsdl, service/impl/endpoint conf / policy) is sent by (source) disco probe, TODO through Disco, WebEngine, Automation ??
