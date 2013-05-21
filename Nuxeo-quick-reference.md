@@ -88,6 +88,10 @@ In your test annotations, change cleanup to Granularity.CLASS in
 #### String concatenation in EL (Expression Language) ####
 It is not done by "+" but by either by putting them along each other in an EL expression, [using `<c:set var="s" value="${s1} ${s2}"/>` beforehand] (http://stackoverflow.com/questions/296398/concatenate-strings-in-jsp-el), or defining a [custom concat() function] (http://stackoverflow.com/questions/2192759/concatenate-strings-in-jsf-jsp-el-and-javascript).
 
+#### Overriding
+* overriding default templates (& TODO actions) : copy to another name, modify them and register them the same way but later (TODO)
+* overriding default Seam beans : create an inheriting class and @Install it using a higher precedence, see http://answers.nuxeo.com/questions/411/how-configuring-the-default-page-after-the-user-connexion
+
 ## JAX RS
 
 ### REST HOWTO
