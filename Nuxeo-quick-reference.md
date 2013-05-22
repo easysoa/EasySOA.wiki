@@ -64,6 +64,10 @@ Open `bin/nuxeo.conf` and uncomment the "DEBUGGING" options line:
 
 You can switch `suspend=n` to `suspend=y` if you want to monitor Nuxeo right from the start (Java will wait for you to connect with Eclipse before to start Nuxeo).
 
+### Connecting to Nuxeo CMIS
+
+You can use a special software like (CMIS Workbench)[http://chemistry.apache.org/java/developing/tools/dev-tools-workbench.html]. The address where the Nuxeo CMIS is published is : [http://localhost:8080/nuxeo/atom/cmis]
+
 ## Junit test FAQ
 
 ### Guice provision errors (CoreSession)
