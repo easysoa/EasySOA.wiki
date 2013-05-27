@@ -17,7 +17,7 @@
 * sourceUrl => LATER add an OperationNode to structure iserv:operations
 * application => if it's the same as AppliImpl then see there, else LATER as a Component gathering several services
 
-### old [AppliImpl][(https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-api/src/main/java/org/easysoa/proxy/core/api/monitoring/soa/AppliImpl.java) to new [SoaNodeInformation]() of type [component]() with [component:category]() = "application"
+### old [AppliImpl](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-api/src/main/java/org/easysoa/proxy/core/api/monitoring/soa/AppliImpl.java) to new [SoaNodeInformation]() of type [component]() with [component:category]() = "application"
 * url => nothing more than an extracted URL that should be common to its services.
 * appliName => also build SOA name out of it.
 * uiUrl => was merely extracted out of URL. LATER maybe add a FunctionalInterface doctype or meta to the model.
