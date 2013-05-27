@@ -4,14 +4,20 @@
 * title => also build soaname out of it
 * description => description IF USEFUL ONLY
 
+Other infos may come from :
+* GLOBAL to service/impl/endpoint : ex. name, endpoint & wsdl URLs...
+* STRUCTURE within service/impl/endpoint i.e. operations (and their methods / in & out messages & content types). Defining structure may be guided by extracting it from live or recorded exchanges, but it's truly a service definition job that is separate from mere monit disco, where the endpoint's service is not necessarily known yet. Therefore it's a separate feature that the user has to use explicitly & supervise, and will be added LATER.
+* AGGREGATION of message info along this structure, ex. callcount (possibly per operation). OPT interesting message info is extracted and recorded as SQLDirectories (like EndpointState), and aggregated on queries TODO POSSIBLE ?? or LATER in a cached/stored (on service/... ?) manner that is refreshed on service/... change.
+* PROBE configuration ex. user of the probe, process/component...
+
 ### old [Service](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-api/src/main/java/org/easysoa/proxy/core/api/monitoring/soa/Service.java) to new [SoaNodeInformation](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-rest-core/src/main/java/org/easysoa/registry/rest/marshalling/SoaNodeInformation.java) of type [endpoint](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/main/resources/schemas/endpoint.xsd)
-* fileUrl => rdi:url for the WSDL URL, endp:url for the endpoint URL
-* contentTypeIn/Out => iserv:operationIn/outContentType for each operation (TODO define them for endpoint & refactor ? or even impl ??) and REST ONLY restinfo:accepts/contentType
-* httpMethod => for now within serviceimpl:operations/operationName for JAXRS impls, LATER better for iserv (& endpoint)
-* - parentUrl (used for structuring a REST service, which is not supported anymore since rarely useful, but would now go with iserv:operations)
-* - callcount (& participants ?) => out OPT to state notif, their aggregation can also be copied on endpoint ; participants was filled from web disco only, now it could also come from the "user" monit disco probe configuration parameter
-* + rdi:timestamp/probe
-* + OPT probe component(s)
+* GLOBAL fileUrl => rdi:url for the WSDL URL, endp:url for the endpoint URL
+* STRUCTURE contentTypeIn/Out => iserv:operationIn/outContentType for each operation (TODO define them for endpoint & refactor ? or even impl ??) and REST ONLY restinfo:accepts/contentType
+* STRUCTURE httpMethod => for now within serviceimpl:operations/operationName for JAXRS impls, LATER better for iserv (& endpoint)
+* STRUCTURE - parentUrl (used for structuring a REST service, which is not supported anymore since rarely useful, but would now go with iserv:operations)
+* AGGREGATION - callcount (& PROBE participants ?) => out OPT to state notif, their aggregation can also be copied on endpoint ; participants was filled from web disco only, now it could also come from the "user" monit disco probe configuration parameter
+* PROBE + rdi:timestamp/probe
+* PROBE + OPT probe component(s)
 
 ### old [Api](https://github.com/easysoa/EasySOA/blob/master/easysoa-proxy/easysoa-proxy-core/easysoa-proxy-core-api/src/main/java/org/easysoa/proxy/core/api/monitoring/soa/Api.java) has been removed. It was used for structuring a REST service, which is not supported anymore since rarely useful. To support its features :
 * sourceUrl => LATER add an OperationNode to structure iserv:operations
