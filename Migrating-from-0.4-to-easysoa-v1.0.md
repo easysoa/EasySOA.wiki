@@ -9,7 +9,7 @@
 * contentTypeIn/Out => iserv:operationIn/outContentType for each operation (TODO define them for endpoint & refactor ? or even impl ??) and REST ONLY * restinfo:accepts/contentType
 * httpMethod => for now within serviceimpl:operations/operationName for JAXRS impls, LATER better for iserv (& endpoint)
 * - parentUrl (used for structuring a REST service, which is not supported anymore since rarely useful, but would now go with iserv:operations)
-* - callcount (& participants ?) out OPT to state notif
+* - callcount (& participants ?) => out OPT to state notif, their aggregation can also be copied on endpoint ; participants was filled from web disco only, now it could also come from the "user" monit disco probe configuration parameter
 * + rdi:timestamp/probe
 * + OPT probe component(s)
 
@@ -37,11 +37,11 @@
 
 ### old [Service](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-core/src/main/java/org/easysoa/doctypes/Service.java) to new InformationService and Endpoint :
 * see above mapping
-* wsdlNamespace/ServiceName => wsdlinfo:wsdlServiceName, but even more important is wsdlinfo:wsdlPortTypeName
+* wsdlNamespace/ServiceName => wsdlinfo:wsdlServiceName, but even more important is wsdlinfo:wsdlPortTypeName (extracted from WSDL by Resource Update framework)
 * referenceService(Origin) => split now among an impl/endpoint's expected InformationService, iserv/impl/endpoint versioning + diff and LATER to be updated global comparison between environments
-* isValidated/validationState(validatorName, validationLog) => split now among an impl/endpoint's matchinf (or not) InformationService, iserv/impl/endpoint diff between versions and LATER to be updated global comparison/validation between environments
+* isValidated/validationState(validatorName, validationLog) => split now among an impl/endpoint's matching (or not) InformationService, iserv/impl/endpoint diff between versions and LATER to be updated global comparison/validation between environments
 * lightUrl => LATER URL to scaffolder, built from (ExchangeRecordSet)Samples registered on the iserv/endpoint
-* fileUrl => rdi:url on iserv/endoint, LATER on all (WsdlInterface/Policy)Resources
+* fileUrl => split now among endp:url & rdi:url (usually endp:url + "?wsdl") on iserv/endoint, LATER on all (WsdlInterface/Policy)Resources
 
 ### old [ServiceReference](https://github.com/easysoa/EasySOA/blob/master/easysoa-registry/easysoa-registry-api/easysoa-registry-api-core/src/main/java/org/easysoa/doctypes/ServiceReference.java) to new (Java)Service/EndpointConsumption :
 * refId/Url => consumedClass/Interface(Location), LATER also on endpoint
