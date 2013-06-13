@@ -96,6 +96,9 @@ It is not done by "+" but by either by putting them along each other in an EL ex
 * overriding default templates (& TODO actions) : copy to another name, modify them and register them the same way but later (TODO)
 * overriding default Seam beans : create an inheriting class and @Install it using a higher precedence, see http://answers.nuxeo.com/questions/411/how-configuring-the-default-page-after-the-user-connexion
 
+#### What nxd:xxx JSF functions are available ?
+See nxweb document [tld](http://community.nuxeo.com/api/nuxeo/5.6/tlddoc/nxd/tld-summary.html) or [javadoc](http://community.nuxeo.com/api/nuxeo/release-5.6/javadoc/org/nuxeo/ecm/platform/ui/web/tag/fn/DocumentModelFunctions.html).
+
 ## JAX RS
 
 ### REST HOWTO
