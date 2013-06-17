@@ -11,7 +11,9 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 * **8081**: Discovery by browsing proxy
 * **8082**: Monitoring proxy (Esper)
 * **8083**: Web server
-* **8084**: Esper proxy controller
+* **8084**: Run manager driver (http://localhost:8084/SubscriptionWebService/) Rest interface for proxy run manager (start, stop, delete and save a run)
+* **8086**: Replay manager driver (http://localhost:8086/) Rest interface for Replay manager
+* **8089**: Proxy managment service (http://localhost:8089/httpProxyManagementService/) REST interface to instanciate and configurate on demand proxy's
 * **8090**: Service UI Scaffolder
 * **9000**: Travel demo - GalaxyTrip service
 * **9010**: Pure Air Flowers demo - Orders service
