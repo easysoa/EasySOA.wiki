@@ -11,8 +11,8 @@ See [coded port constants](https://github.com/easysoa/EasySOA/blob/master/easyso
 * **8081**: Discovery by browsing proxy
 * **8082**: Monitoring proxy (Esper)
 * **8083**: Web server
-* **8084**: Run manager driver (http://localhost:8084/SubscriptionWebService/) Rest interface for proxy run manager (start, stop, delete and save a run). GUI : yes
-* **8086**: Replay manager driver (http://localhost:8086/). Interface : OUI mais texte brut
+* **8084**: Run manager driver (http://localhost:8084/) Rest interface for proxy run manager (start, stop, delete and save a run). GUI : yes (based on web page with ajax calls, served by a velocity engine : see src/main/resources/webContent/index.html in project Easysoa-procy-core-api). Css style file is served by Nuxeo registry server.
+* **8086**: Replay manager driver (http://localhost:8086/). GUI : No => Only a text page to explain the REST commands.
 * **8089**: Proxy managment service (http://localhost:8089/httpProxyManagementService/) REST interface to instanciate and configurate on demand proxy's. GUI : No, just REST service.
 * **8090**: Service UI Scaffolder
 * **9000**: Travel demo - GalaxyTrip service
