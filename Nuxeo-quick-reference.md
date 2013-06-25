@@ -133,3 +133,41 @@ public class StoreCollection {
     }
 }
 ```
+### How to build a mock server with Nuxeo Web Engine ?
+
+Simply create a class that extends ModuleRoot class. Then add JAX-RS annotations to publish the service and at least one method to generate the response. You have to create a contrib file in OSGI-INF folder to start the mock in Nuxeo.
+
+For a complete example see the [MockServer](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/test/java/org/easysoa/registry/mock) class and the [contrib file](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/test/resources/OSGI-INF/mock-wsdl-server-contrib.xml).
+
+Source code for the mock class
+```
+@Path("/mock")
+@Produces("text/xml;charset=UTF-8")
+@WebObject(type = "MockServer")
+public class MockServer extends ModuleRoot {
+
+    @GET
+    @Path("wsdl/{wsdlResource}")
+    public Object doGet(@PathParam("wsdlResource") String wsdlResource) throws Exception {
+        ...
+        // Get the wsdl file list
+        ....
+        for(File file : fileList){
+            // If the requested file is in the list return it
+            if(file.getName().toLowerCase().contains(wsdlResource.toLowerCase())){
+                return FileUtils.readFileToString(file);
+            }
+        }
+        throw new Exception("Resource '" + wsdlResource + "' not found");
+     }
+    
+}
+```
+
+Source code for the contrib file
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="org.easysoa.registry.doctypes.core.mock.wsdlMockServer" version="1.0">
+    <implementation class="org.easysoa.registry.mock.MockServer" />
+</component>
+```
