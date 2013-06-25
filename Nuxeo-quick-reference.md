@@ -139,7 +139,7 @@ Simply create a class that extends ModuleRoot class. Then add JAX-RS annotations
 
 For a complete example see the [MockServer](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/test/java/org/easysoa/registry/mock) class and the [contrib file](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/test/resources/OSGI-INF/mock-wsdl-server-contrib.xml).
 
-Source code for the mock class
+Source code for the mock class. in this sample, we create a mock server exposed on path "/mock" with one operation "wsdl". This operation needs a String parameter "wsdlResource" and produces a text/xml result.
 ```
 @Path("/mock")
 @Produces("text/xml;charset=UTF-8")
