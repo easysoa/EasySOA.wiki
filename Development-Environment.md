@@ -44,8 +44,7 @@ More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 Detailed information on installing Java :
 * [on Ubuntu](http://askubuntu.com/questions/55848/how-do-i-install-oracle-java-jdk-7)
 
-**OBSOLETE**
-Install JDK 6 : either
+**OBSOLETE** Install JDK 6 on Ubuntu Lucid :
 
     sudo add-apt-repository "deb http://archive.canonical.com/ lucid partner"
     sudo apt-get update
