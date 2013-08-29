@@ -5,7 +5,7 @@ The current page gives details about how to set up your development environment.
 ## System dependencies
 In short (details below) :
 
-* **Required** : Oracle's [JDK 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Maven](http://maven.apache.org/docs/2.2.1/release-notes.html), [node.js](http://nodejs.org), [git](http://help.github.com/set-up-git-redirect), openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
+* **Required** : Oracle's [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Maven](http://maven.apache.org/docs/2.2.1/release-notes.html), [node.js](http://nodejs.org) _(provided)_, [git](http://help.github.com/set-up-git-redirect), openssh _(for git)_, ruby _(for buildr, only required to distribute EasySOA)_
 * **Optional** : vim _(for conf files, or any other shell editor)_, wget _(for HTTP tests)_, gcc/make/automake/autoconf/python _(if you choose to build node.js)_
 
 ### How to get them
@@ -37,7 +37,12 @@ More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 * **See also [[Git quickstart]]**
 
 ## Java
-Install JDK 7 : TODO
+* download it [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html),
+* setup the JAVA_HOME environment variable
+* and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
+
+Detailed information on installing Java :
+* [on Ubuntu](http://askubuntu.com/questions/55848/how-do-i-install-oracle-java-jdk-7)
 
 **OBSOLETE**
 Install JDK 6 : either
@@ -46,10 +51,6 @@ Install JDK 6 : either
     sudo apt-get update
     sudo apt-get install sun-java6-jdk
     sudo update-alternatives --config java
-
-* or download it [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html),
-* setup the JAVA_HOME environment
-* and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
 
 ## node.js
 Node.js 0.8.3 is already provided within EasySOA Discovery by Browsing, which needs it.
