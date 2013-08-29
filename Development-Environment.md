@@ -54,7 +54,7 @@ Install JDK 6 : either
 ## node.js
 Node.js 0.8.3 is already provided within EasySOA Discovery by Browsing, which needs it.
 
-However, you can install your own node.js 0.8.3 : [for Linux](http://www.nodejs.org/download/) 0.8.3 ([for Windows](http://nodejs.org/dist/v0.8.3/node-v0.8.3-x86.msi), [for Mac]](http://nodejs.org/dist/v0.8.3/node-v0.8.3.pkg), [source code](http://nodejs.org/dist/v0.8.3/node-v0.8.3.tar.gz))
+However, you can install your own node.js 0.8.3 : [for Linux](http://www.nodejs.org/download/), [for Windows](http://nodejs.org/dist/v0.8.3/node-v0.8.3-x86.msi), [for Mac]](http://nodejs.org/dist/v0.8.3/node-v0.8.3.pkg), [source code](http://nodejs.org/dist/v0.8.3/node-v0.8.3.tar.gz)
 
 Or even compile it from source :
 
