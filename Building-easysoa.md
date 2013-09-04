@@ -151,4 +151,4 @@ there are two different versions of FraSCAti in the same webapp. This probably
 happened because you tried to update the webapp to a newer version. In this case,
 before updating it remove the older one :
 
-   rm -rf [TOMCAT_HOME]/webapps/ROOT/*
+	rm -rf [TOMCAT_HOME]/webapps/ROOT/*
