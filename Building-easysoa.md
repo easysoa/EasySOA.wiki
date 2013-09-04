@@ -126,3 +126,29 @@ Detailed error :
     ATTENTION: Errors when compiling generated Java membrane source
 
 Solution : if you're using openjdk, try rather Oracle / Sun's jdk.
+
+### FraSCAti startup error in app server - "component XXX is already defined"
+In log file (apache-tomcat7/logs/catalina.out etc.), a lot of errors such as :
+
+	sept. 04, 2013 5:20:38 PM org.ow2.frascati.parser.core.ParsingContextImpl error
+	SEVERE: jar:file:/home/mdutoo/dev/easysoa/apache-tomcat7/webapps/ROOT/WEB-INF/lib/frascati-assembly-factory-1.6-20130820.132037-101.jar!/org/ow2/frascati/assembly/factory/AssemblyFactory.composite: <sca:composite name="org.ow2.frascati.assembly.factory.AssemblyFactory"> - <component name='sca-component-property'> is already defined
+
+going after :
+
+	sept. 04, 2013 5:23:47 PM org.ow2.frascati.util.AbstractLoggeable warning
+	WARNING: 172 errors detected during the checking phase of composite 'org/ow2/frascati/FraSCAti'
+	sept. 04, 2013 5:23:47 PM org.ow2.frascati.util.AbstractLoggeable severe
+	SEVERE: Cannot load the OW2 FraSCAti composite
+	org.ow2.frascati.util.FrascatiException: Cannot load the OW2 FraSCAti composite
+		at org.ow2.frascati.FraSCAti.initFrascatiComposite(FraSCAti.java:191)
+		at org.ow2.frascati.FraSCAti.newFraSCAti(FraSCAti.java:246)
+		at org.ow2.frascati.FraSCAti.newFraSCAti(FraSCAti.java:222)
+		at org.ow2.frascati.servlet.FraSCAtiServlet.init(FraSCAtiServlet.java:150)
+
+Solution :
+
+there are two different versions of FraSCAti in the same webapp. This probably
+happened because you tried to update the webapp to a newer version. In this case,
+before updating it remove the older one :
+
+   rm -rf [TOMCAT_HOME]/webapps/ROOT/*
