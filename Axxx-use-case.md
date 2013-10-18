@@ -1,3 +1,5 @@
+## Description
+
 AXXX sells to employees entreprise-sponsored holiday vouchers.
 AXXX uses the benefits to fulfill its social misssion as a public service, by allowing underpriviledged people to go on holidays.
 
@@ -5,11 +7,16 @@ This is done by two separate departments (respectively, DCV and DPS) with each t
 At first, DPS worked mainly with paper and Excel forms, but DPS IT is now going towards providing complete solutions to DPS business employees within a fully architectured information system.
 This entails (subcontracted) development of dedicated business applications, as well as integrating them together and above all with DCV IT data and applications, all according to SOA principles.
 
+See current version of the use case in the [[source code|https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/]], along with scenario and deployment documentation.
+
+
 ## Existing applications (DCV only) :
 
 ### Pivotal CRM :
 This web application manages all company contacts, including social partners.
 It is a market solution developed in .NET that has been customized.
+
+See [[documentation of Pivotal CRM's current version|https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/axxx-dcv-pivotal]].
 
 ### SIREPA :
 This backend manages holiday voucher orders.
@@ -34,6 +41,8 @@ It mainly allows AXXX's social partners (mainly NGOs) to fill forms to request h
 Integration :
 * with the DCV's Pivotal CRM application to initialize and update administrative information about social partners and update funding request indicators. For this, Pivotal CRM is exposed as SOAP ContactService through custom development, and APV Web as SOAP TdrService.
 * with Uniserv to check adresses, using its SOAP web service.
+
+See [[documentation of Pivotal CRM's current version|https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/axxx-dps-apv]].
 
 ### BSV Web :
 This web application supports the BSV social program of the DPS.
