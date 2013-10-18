@@ -8,6 +8,7 @@ This page displays, for each service and at all three levels of definition, deve
 * and links to available tools ([[SOAPUI Integration]], [[Discovery by Browsing]], [[Discovery by monitoring]], [[Endpoint state indicators]]...)
 
 
+### Screenshots
 (for 1.0) Service browsing main screen : 
 
 [[/img/serviceRegistry/service_registry_service_documentation.png]]
