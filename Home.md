@@ -65,7 +65,7 @@
 <th>Integration extensions</th>
 <td>[[Business Process design and export to EasySOA using Eclipse JWT ECM export]]</td>
 <td>[[Scarbo 2|http://scarbo.ow2.org]]</td>
-<td>Business monitoring using EasiFab, OW2 Jasmine and Talend SAM</td>
+<td>[[Business monitoring using EasiFab, OW2 Jasmine and Talend SAM]]</td>
 </tr>
 </table>
 
