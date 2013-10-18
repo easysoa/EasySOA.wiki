@@ -1,4 +1,4 @@
-# Setting up the service registry
+# (for 0.4) Setting up the service registry
 
 This article explains how to set up a service registry instance without using the full release.
 
