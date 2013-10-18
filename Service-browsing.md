@@ -1,6 +1,10 @@
 EasySOA provides an example of a simple "service portal" web user interface. It lists all services, allows to browse them by tags (a.k.a. TaggingFolder) and also to tag them. For each service, an example of a dedicated "service usage" documentation page can be displayed.
 
-**UPDATE** it also
+**2.0 UPDATE** it also displays, for each service and at all three levels of definition, development and deployment :
+* all available documentation (including related SOA concepts and document files, but also mashupping documentation provided in formal design & development source definitions)
+* indicators (e.g. "tested", "deployed", but also impact analysis)
+* and links to available tools ([[SOAPUI Integration]], [[Discovery by Browsing]], [[Discovery by monitoring]], [[Endpoint state indicators]]...)
+
 
 Service browsing main screen : 
 
