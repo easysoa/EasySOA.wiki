@@ -32,7 +32,7 @@
 <tr>
 <th></th>
 <td>[[Service browsing]]</td>
-<td>[[Setting up the service registry outside of a release|Setting up the service registry]]</td>
+<td>[[(for 0.4) Setting up the service registry outside of a release|Setting up the service registry]]</td>
 <td>[[Collaborative features]]</td>
 </tr>
 <tr>
@@ -40,6 +40,13 @@
 <td>[[Overview|The Service Registry]] (OBSOLETE for 0.4)</td>
 <td>[[Services monitoring dashboard]] (in 0.4)</td>
 <td>[[Runtime management]] (in 0.4)</td>
+<td></td>
+</tr>
+<tr>
+<th></th>
+<td>[[Overview|The Service Registry]] (OBSOLETE for 0.4)</td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 <tr>
