@@ -1,0 +1,1 @@
+The [[AXXX use case|https://github.com/easysoa/EasySOA/wiki/Axxx-use-case]] showcases how to fill EasySOA Registry business-oriented Service Level indicators by computing them according to [[EasiFab|http://www.easifab.com/]] business rules in [[OW2 Jasmine|http://jasmine.ow2.org]] out of [[Talend SAM|http://www.talend.com]] (Service Activity Monitoring)'s technical logs database.
