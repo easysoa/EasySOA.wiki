@@ -109,15 +109,23 @@ or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.o
 * _More at https://github.com/joyent/node/wiki/Installation_
 
 ## Maven
-(to build frascati and nuxeo)
-
 (requires Java)
 
-get and install the [latest Maven 2.x](http://maven.apache.org/docs/2.2.1/release-notes.html)
+* get and install the [latest Maven 3.0.x](http://maven.apache.org/docs/3.0.5/release-notes.html). For instance on Linux :
 
-* including setup of MAVEN_HOME and PATH
+    wget http://apache.crihan.fr/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz -O /tmp/apache-maven-3.0.5-bin.tar.gz
+    tar xfz /tmp/apache-maven-3.0.5-bin.tar.gz -C /home/oasis/dev
+
+* including setup of its environment variables : MAVEN_HOME, PATH but also MAVEN_OPTS (to increase memory, which is required ; or to setup debugging). For instance on Linux, edit your ~/.bashrc :
+
+    export MAVEN_HOME=~/dev/apache-maven-3.0.5
+    export PATH=$MAVEN_HOME/bin:$PATH
+    export MAVEN_OPTS="-XX:MaxPermSize=128m $MAVEN_OPTS"
+    #export MAVEN_OPTS="-Xmx512m $MAVEN_OPTS"
+    #export MAVEN_OPTS="-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8002,server=y,suspend=n"
+
 * if running it from Eclipse, configure it in Eclipse as an "external installation" of Maven
-* tested on maven 2.2.1
+* tested on maven 3.0.4
 
 
 ## buildr
