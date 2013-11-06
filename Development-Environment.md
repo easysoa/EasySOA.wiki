@@ -37,12 +37,37 @@ More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 * **See also [[Git quickstart]]**
 
 ## Java
-* download it [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html),
-* setup the JAVA_HOME environment variable
+* download Java JDK 7 [from Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html), unpack and install it
+* setup the JAVA_HOME environment variable to target it (on Linux, in ~/.bashrc or on Ubuntu & Debian using alternatives)
 * and twice in Eclipse : Preferences > default JDK, AND in Eclipse Maven : default
+
+Or from command line only :
+
+* on Debian Wheezy do
+
+    # Oracle java 7 install (64 bits for Linux), see
+    # https://d.stavrovski.net/blog/installing-oracle-java7-on-debian-wheezy/
+    # http://blog.mbentley.net/2013/08/installing-oracle-java-7-jre-jdk-on-debian-wheezy/
+    wget --no-cookies \
+    --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com" \
+    "http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-x64.tar.gz" \
+    -O /tmp/jdk-7-linux-x64.tar.gz --no-check-certificate
+    mkdir /usr/lib/jvm
+    tar xfz /tmp/jdk-7-linux-x64.tar.gz -C /usr/lib/jvm
+    # lists alternative priorities (if any ex. 1066, make sure the priority number at the end of the following commands is higher ex. 1067)
+    update-alternatives --display java
+    update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0/bin/java 2000
+    update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.7.0/bin/javac 2000
+    update-alternatives --install /usr/bin/javaws javaws /usr/lib/jvm/jdk1.7.0/bin/javaws 2000
+    # to verify or configure alternatives
+    #update-alternatives --config java
+    # test
+    java -version
 
 Detailed information on installing Java :
 * [on Ubuntu](http://askubuntu.com/questions/55848/how-do-i-install-oracle-java-jdk-7)
+* on Debian Wheezy ([1](https://d.stavrovski.net/blog/installing-oracle-java7-on-debian-wheezy/), [2](http://blog.mbentley.net/2013/08/installing-oracle-java-7-jre-jdk-on-debian-wheezy/))
+
 
 **OBSOLETE** Install JDK 6 on Ubuntu Lucid :
 
