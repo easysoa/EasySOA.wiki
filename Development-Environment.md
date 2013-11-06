@@ -114,7 +114,7 @@ or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.o
 * get and install the [latest Maven 3.0.x](http://maven.apache.org/docs/3.0.5/release-notes.html). For instance on Linux :
 
     wget http://apache.crihan.fr/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz -O /tmp/apache-maven-3.0.5-bin.tar.gz
-    tar xfz /tmp/apache-maven-3.0.5-bin.tar.gz -C /home/oasis/dev
+    tar xfz /tmp/apache-maven-3.0.5-bin.tar.gz -C ~/.
 
 * including setup of its environment variables : MAVEN_HOME, PATH but also MAVEN_OPTS (to increase memory, which is required ; or to setup debugging). For instance on Linux, edit your ~/.bashrc :
 
