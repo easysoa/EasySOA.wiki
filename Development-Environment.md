@@ -43,7 +43,7 @@ More at http://inside.mines.edu/~gmurray/HowTo/sshNotes.html
 
 Or from command line only :
 
-* on Debian Wheezy do
+on Debian Wheezy do
 
     # Oracle java 7 install (64 bits for Linux), see
     # https://d.stavrovski.net/blog/installing-oracle-java7-on-debian-wheezy/
@@ -111,12 +111,12 @@ or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.o
 ## Maven
 (requires Java)
 
-* get and install the [latest Maven 3.0.x](http://maven.apache.org/docs/3.0.5/release-notes.html). For instance on Linux :
+Get and install the [latest Maven 3.0.x](http://maven.apache.org/docs/3.0.5/release-notes.html). For instance on Linux :
 
     wget http://apache.crihan.fr/dist/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz -O /tmp/apache-maven-3.0.5-bin.tar.gz
     tar xfz /tmp/apache-maven-3.0.5-bin.tar.gz -C ~/.
 
-* including setup of its environment variables : MAVEN_HOME, PATH but also MAVEN_OPTS (to increase memory, which is required ; or to setup debugging). For instance on Linux, edit your ~/.bashrc :
+including setup of its environment variables : MAVEN_HOME, PATH but also MAVEN_OPTS (to increase memory, which is required ; or to setup debugging). For instance on Linux, edit your ~/.bashrc :
 
     export MAVEN_HOME=~/dev/apache-maven-3.0.5
     export PATH=$MAVEN_HOME/bin:$PATH
@@ -124,8 +124,9 @@ or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.o
     #export MAVEN_OPTS="-Xmx512m $MAVEN_OPTS"
     #export MAVEN_OPTS="-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8002,server=y,suspend=n"
 
-* if running it from Eclipse, configure it in Eclipse as an "external installation" of Maven
-* tested on maven 3.0.4
+If running it from Eclipse, configure it in Eclipse as an "external installation" of Maven.
+
+Tested on maven 3.0.4.
 
 
 ## buildr
