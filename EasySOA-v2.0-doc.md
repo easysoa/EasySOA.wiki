@@ -12,8 +12,8 @@
 
 The EasySOA Registry 2.0 release comprises the core collaborative SOA - Business registry, with its four feature categories : Cartography, Compliance, Monitoring and Governance. This includes user interfaces for
 * [[browsing|Service browsing]] (including service / implementation / endpoint documentation and tools portal),
-* [[matching|Matching dashboard]],
-* [[business monitoring|Endpoint state indicators]],
+* [[matching|Matching dashboard]] implemented and deployed services to their expected definitions,
+* [[business service level monitoring|Endpoint state indicators]],
 * [[indicators|Service indicators]] (including aggregated completion and governance indicators),
 * collaborative documentation and edition of the SOA model,
 * as well as help pages and links to other features : REST API, SOAPUI tool, as well as those listed below, but also those released independently such as OW2 FraSCAti Studio and OW2 Jasmine.
