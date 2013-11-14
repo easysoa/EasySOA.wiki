@@ -1,11 +1,25 @@
 ## Summary
 
+0. [Contents](#wiki-0)
 1. [Prerequisites](#wiki-1)
 2. [Setup](#wiki-2)
   1. [Installing it](#wiki-21)
   2. [Browser configuration](#wiki-22)
 3. [Running it](#wiki-3)
 4. [Troubleshooting](#wiki-4)
+
+## <a name="0" />Contents
+
+Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "EasySOA portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]), as well as "collaborative documentation", user interfaces for collaborative documentation. Its release also provides the [[Discovery by Browsing]] web proxy and user interface, the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface, and the [[Java source code Discovery plugin|Parsing Java source code]].
+
+Other EasySOA 2.0 components are released independently and are available :
+* EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
+* EasySOA Light - EasySOA Proxy's HTTP Mining features from the [[demo 0.4|Demo-v0.4-doc]]
+* EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](http://www.eclipse.org/jwt), [documentation](http://wiki.eclipse.org/JWT_ECM_Sync), [source](http://dev.eclipse.org/svnroot/soa/org.eclipse.jwt/branches/ecm_support/)) and the [Scarbo 2](http://scarbo.ow2.org) SOA-consistent BPM solution
+* EasySOA Integration - [Talend ESB](http://www.talend.com/resource/esb.html) and notably [Talend Service Activity Monitoring (SAM)](https://help.talend.com/pages/viewpage.action?pageId=9316433) component
+* EasySOA Integration - [OW2 Jasmine](http://jasmine.ow2.org) monitoring solution (and the [EasySOA Jasmine adapter](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/adapter-prototype) for the AXXX Use Case)
+* samples - [[AXXX Use Case]] ([source](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/))
+* samples - PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[demo 0.4|Demo-v0.4-doc]]
 
 ## <a name="1" />Prerequisites
 
@@ -18,17 +32,6 @@
 Get the EasySOA Registry 2.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
 
 If you're a developer and want to use the [[Java source code Discovery Maven plugin|Parsing Java source code]], copy the contents of the *easysoa-discovery-code-mavenplugin/m2_repo* in your local Maven repository (usually below your home directory in .m2/repository ).
-
-Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and "portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]) user interfaces for collaborative documentation. Its release also provides the [[Discovery by Browsing]] web proxy and user interface, the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface, and the [[Java source code Discovery plugin|Parsing Java source code]].
-
-Other EasySOA 2.0 components are released independently and are available :
-* EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
-* EasySOA Light - EasySOA Proxy's HTTP Mining features from the [[demo 0.4|Demo-v0.4-doc]]
-* EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](http://www.eclipse.org/jwt), [documentation](http://wiki.eclipse.org/JWT_ECM_Sync), [source](http://dev.eclipse.org/svnroot/soa/org.eclipse.jwt/branches/ecm_support/)) and the [Scarbo 2](http://scarbo.ow2.org) SOA-consistent BPM solution
-* EasySOA Integration - [Talend ESB](http://www.talend.com/resource/esb.html) and notably [Talend Service Activity Monitoring (SAM)](https://help.talend.com/pages/viewpage.action?pageId=9316433) component
-* EasySOA Integration - [OW2 Jasmine](http://jasmine.ow2.org) monitoring solution (and the [EasySOA Jasmine adapter](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/adapter-prototype) for the AXXX Use Case)
-* samples - [[AXXX Use Case]] ([source](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/))
-* samples - PureAirFlowers, SmartTravel, Airport and EventPAFGlue samples from the [[demo 0.4|Demo-v0.4-doc]]
 
 ### <a name="22" />Browser configuration
 
