@@ -11,6 +11,10 @@ It takes the form of a 'browser in the browser'. It automatically finds WSDL fil
 <img src="easysoa_discovery_browsing.png" width="80%" />
 -->
 
+Here's another example using the linked CheBi sample :
+
+<img src="img/20131112_release/easysoa_fct_disco_web_proxy_chebi.png" width="80%" />
+
 ### Limitations
 
 * For now, the parser mainly looks for links whose URL ends with "wsdl", but we consider supporting several other ways to find services (from trying common URL patterns of services frameworks -"/cxf", etc. -, to custom scripts or application-specific URL patterns).
