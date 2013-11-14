@@ -70,14 +70,18 @@ Check your browser configuration for proxy exclusions, ex. 'localhost, 127.0.0.1
 
 If you are using the Chrome browser, you can also try to run : `chromium-browser --proxy-server="127.0.0.1:8081" --proxy-bypass-list=""`. It will launch the browser with the right configuration.
 
+##### The browser tries to go to pages but ends in timeouts
+
+Check in your browser configuration that you didn't put your computer's network IP (ex. 192.168.0.134 in a LAN) as proxy address. It should rather be 127.0.0.1 or localhost, because by default the proxy server binds only to this address (of course, in actual production deployment, the proxy server must be configured to its actual network address).
+
 ### Service registry
 
 ##### Nuxeo doesn't restart at the end of the wizard
 
 Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
-### EasySOA Light
+### Samples
 
 ##### When using a service, I get an "Error code 0"
 
-Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it manually (each server has a `start-xxx.sh` and `.bat` script).
+Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it again in the right order.
