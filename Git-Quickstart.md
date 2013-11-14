@@ -14,6 +14,28 @@ So to work on EasySOA, [set up git](http://help.github.com/set-up-git-redirect) 
     git push
 
 
+
+## Good practices
+
+### Solving merge conflicts
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved as shown above by doing a merge and committing it. But there are often better alternatives, especially when it gets complex.
+
+To avoid merges as much as possible, use [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull, in order to remove your commits since your last update (but keep your changes in files !) : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
+
+    branch.autosetuprebase = always
+
+This also keeps the commit history simple. It is almost mandatory when working less often than other committers in order to avoid big merges for few & small commits. However, you may want to avoid it unless necessary if you're the main committer or you're working temporarily on a big set of consistent commits, such as when doing a comprehensive refactoring.
+
+This being said that in praise of rebase, here is the full list of alternatives to solve merge conflicts :
+
+* if you've not committed yet, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
+* if you've committed but not pushed yet, use a rebase as said above, or delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`.
+* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
+
+### Visual tools
+You can get visual help for merging by using : `git mergetool` and installing one of the visual tools it lists, such as [Meld](http://meldmerge.org/).
+
+
 ## The real deal : the peer-to-peer way
 When at some point you want to get more benefits from git, you have to understand how it works - that's peer-to-peer. So let's throw clone & pull out of the window from now, and do it back again from the start by rather managing "remote" repository references by hand.
 
@@ -63,27 +85,6 @@ or by adding in your .git/config
     [branch "master"]
         remote = origin
         merge = refs/heads/master
-
-
-## Good practices
-
-### Solving merge conflicts
-A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved as shown above by doing a merge and committing it. But there are often better alternatives, especially when it gets complex.
-
-To avoid merges as much as possible, use [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull, in order to remove your commits since your last update (but keep your changes in files !) : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
-
-    branch.autosetuprebase = always
-
-This also keeps the commit history simple. It is almost mandatory when working less often than other committers in order to avoid big merges for few & small commits. However, you may want to avoid it unless necessary if you're the main committer or you're working temporarily on a big set of consistent commits, such as when doing a comprehensive refactoring.
-
-This being said that in praise of rebase, here is the full list of alternatives to solve merge conflicts :
-
-* if you've not committed yet, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
-* if you've committed but not pushed yet, use a rebase as said above, or delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`.
-* if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
-
-### Visual tools
-You can get visual help for merging by using : `git mergetool` and installing one of the visual tools it lists, such as [Meld](http://meldmerge.org/).
 
 
 ## Repo refactoring

@@ -9,21 +9,21 @@
 
 ## <a name="1" />Prerequisites
 
-* **Java JDK 7** ([download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)). Make sure the **JAVA_HOME** variable is set to your Java install directory. Note : EasySOA components other than EasySOA Registry (because of Nuxeo) should work also on Java 6.
+* **Java JDK 7** ([download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)). Make sure the **JAVA_HOME** variable is set to your Java install directory.
 
 ## <a name="2" />Setup
 
 ### <a name="21" />Installing it
 
-Get the EasySOA Registry 1.1 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
+Get the EasySOA Registry 2.0 archive on [the official website](http://www.easysoa.org/welcome/download/), then unzip it anywhere.
 
 If you're a developer and want to use the [[Java source code Discovery Maven plugin|Parsing Java source code]], copy the contents of the *easysoa-discovery-code-mavenplugin/m2_repo* in your local Maven repository (usually below your home directory in .m2/repository ).
 
-Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and "portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]) user interfaces for collaborative documentation. Its release also provides [[Discovery by Browsing]] and the [[Java source code Discovery plugin|Parsing Java source code]].
+Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "collaborative documentation" and "portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]) user interfaces for collaborative documentation. Its release also provides the [[Discovery by Browsing]] web proxy and user interface, the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface, and the [[Java source code Discovery plugin|Parsing Java source code]].
 
-Other EasySOA 1.1 components are released independently and are available :
+Other EasySOA 2.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
-* EasySOA Light - EasySOA Proxy (HTTP Mining features) from the [[demo 0.4|Demo-v0.4-doc]]
+* EasySOA Light - EasySOA Proxy's HTTP Mining features from the [[demo 0.4|Demo-v0.4-doc]]
 * EasySOA Integration - Eclipse JWT export to EasySOA (and EMF to CMIS export framework) from Eclipse JWT ([website](http://www.eclipse.org/jwt), [documentation](http://wiki.eclipse.org/JWT_ECM_Sync), [source](http://dev.eclipse.org/svnroot/soa/org.eclipse.jwt/branches/ecm_support/)) and the [Scarbo 2](http://scarbo.ow2.org) SOA-consistent BPM solution
 * EasySOA Integration - [Talend ESB](http://www.talend.com/resource/esb.html) and notably [Talend Service Activity Monitoring (SAM)](https://help.talend.com/pages/viewpage.action?pageId=9316433) component
 * EasySOA Integration - [OW2 Jasmine](http://jasmine.ow2.org) monitoring solution (and the [EasySOA Jasmine adapter](https://github.com/easysoa/EasySOA-Incubation/tree/master/easysoa-samples/easysoa-samples-axxx/adapter-prototype) for the AXXX Use Case)
@@ -38,11 +38,11 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 ## <a name="3" />Running it
 
-* **Start** EasySOA Registry by going in the *nuxeo-cap-5.7-1-tomcat/bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl start` on Linux. Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Its dedicated "service portal" user interfaces are at http://127.0.0.1:8080/nuxeo/site/easysoa . Default user/password is Administrator/Administrator.
-* **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
-* **Start** EasySOA Proxy (provides Runtime Discovery, which requires EasySOA Registry) by going in the *apache-tomcat-6.0.36-proxy/bin* directory and running `startup.bat` on Windows, `./startup.sh` on Linux. Its user interface is at http://127.0.0.1:8083 .
+* **Start** EasySOA Registry by going in the *nuxeo-cap-5.7.1-tomcat/bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl start` on Linux . Its home (including "service portal" user interfaces) is at http://127.0.0.1:8080 . Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Default user/password is Administrator/Administrator.
+* **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 (it is also linked from the EasySOA Registry UI).
+* **Start** EasySOA Proxy (provides Runtime Discovery, which requires EasySOA Registry) by going in the *apache-tomcat7-proxy/bin* directory and running `startup.bat` on Windows, `./startup.sh` on Linux. Its user interface is at http://localhost:9080/easysoa-proxy-web (it is also linked from the EasySOA Registry UI).
 
-If you want to **Reset** all data, delete the *nuxeo-cap-5.7-1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
+If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
 
 ## <a name="troubleshooting"></a>Troubleshooting
 
