@@ -11,7 +11,7 @@
 ## <a name="0" />Contents
 
 The EasySOA Registry 2.0 release comprises the core collaborative SOA - Business registry, with its four feature categories : Cartography, Compliance, Monitoring and Governance. This includes user interfaces for
-* [[browsing|Service browsing]] (including service / implementation / endpoint documentation and tools portal),
+* [[service browsing|Service browsing]] (including service / implementation / endpoint documentation and tools portal),
 * [[matching|Matching dashboard]] implemented and deployed services to their expected definitions,
 * [[business service level monitoring|Endpoint state indicators]],
 * [[indicators|Service indicators]] (including aggregated completion and governance indicators),
