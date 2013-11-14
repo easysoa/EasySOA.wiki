@@ -10,7 +10,12 @@
 
 ## <a name="0" />Contents
 
-Note that EasySOA Registry comprises the core collaborative SOA - Business registry, with "EasySOA portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]), as well as "collaborative documentation", user interfaces for collaborative documentation. Its release also provides the [[Discovery by Browsing]] web proxy and user interface, the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface, and the [[Java source code Discovery plugin|Parsing Java source code]].
+The EasySOA Registry 2.0 release comprises
+
+- the core collaborative SOA - Business registry, with "EasySOA portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]), as well as "collaborative documentation", user interfaces for collaborative documentation.
+- the [[Discovery by Browsing]] web proxy and user interface,
+- the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface,
+- and the [[Java source code Discovery plugin|Parsing Java source code]].
 
 Other EasySOA 2.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
