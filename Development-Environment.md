@@ -108,6 +108,9 @@ or (preferably) get the latest release tarball from [nodejs.org](http://nodejs.o
 
 * _More at https://github.com/joyent/node/wiki/Installation_
 
+To debug node.js applications, see below in Tools how to use Chrome-based node-inspector or Eclipse-based Chrome Developer Tools.
+
+
 ## Maven
 (requires Java)
 
@@ -157,7 +160,7 @@ Get Eclipse for Java, Classic or EE (at least check you have the XML editors) an
 * **Maven** (Maven to Eclipse, m2e):  To configure it, in Window > Preferences, add under Java > Build Path > Classpath Variables a new one named M2_REPO and pointing at your maven repository (typically $HOME/.m2/reository). FAQ : for Frascati, remember to configure it to use your external Maven 2 installation.
 * **EGit**: great for visual comparison, BUT more complicated to use than the shell (especially with github upstreams), and not as stable (UI bugs). More at http://www.vogella.de/articles/EGit/article.html
 * **SVN** (to work with the development version of Frascati)
-* **Node**: The "Chrome Developer Tools" provides useful debugging features for Node. A full setup tutorial is available [on the node wiki](https://github.com/joyent/node/wiki/using-eclipse-as-node-applications-debugger).
+* **Node**: The [Chrome Developer Tools](http://code.google.com/p/chromedevtools/) provides useful debugging features for Node (instead of debugging using node-inspector). A full setup tutorial is available [on the node wiki](https://github.com/joyent/node/wiki/using-eclipse-as-node-applications-debugger).
 
 To import EasySOA's projects in Eclipse after a checkout, just use "File > Import... > Existing Maven Projects" (requires m2e) and select the EasySOA root directory.
 Other projects may have no associated POM, and in these cases explicit import is required. The following projects are concerned (as of 28/03/2012):
@@ -186,6 +189,17 @@ with a few useful plugins :
 
 
 ![fff](poster_content.png)
+
+#### Chrome (or other Webkit-based browsers)
+allows to use [node-inspector](https://github.com/dannycoates/node-inspector), which is a useful debugging tool for Node.js, with the same look-and-feel as Chrome's web debugging interface.
+
+1. Install with `$ npm install -g node-inspector`
+2. Start a node.js server, such as the one in `easysoa-web/js`, with `node --debug easysoa.js`
+3. Launch node-inspector `node-inspector --web-port=8881` (or any other port, just be careful as _the default one is Nuxeo's 8080_)
+4. Browse to [http://0.0.0.0:8881/debug?port=5858](http://0.0.0.0:8881/debug?port=5858) *with a WebKit-based browser* (such as Chrome) and start debugging.
+
+However node-inspector [doesn't work with newer node.js & browser releases](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications). If this limitation happens, switch to its repackaging in [StrongLoopSuite](http://strongloop.com/strongblog/announcing-a-new-and-improved-node-js-debugger/), which has to be started this ways : ```node-inspector --web-port=8881```.
+
 ### Others
 
 To help test services :
