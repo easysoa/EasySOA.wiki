@@ -12,10 +12,10 @@
 
 The EasySOA Registry 2.0 release comprises
 
-- the core collaborative SOA - Business registry, with "EasySOA portal" ([[indicators|Service indicators]], [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[browsing|Service browsing]]), as well as "collaborative documentation", user interfaces for collaborative documentation.
-- the [[Discovery by Browsing]] web proxy and user interface,
-- the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface,
-- and the [[Java source code Discovery plugin|Parsing Java source code]].
+* the core collaborative SOA - Business registry, with its four feature categories : Cartography, Compliance, Monitoring and Governance. This includes user interfaces for [[browsing|Service browsing]] (including service / implementation / endpoint documentation and tools portal), [[matching|Matching dashboard]], [[business monitoring|Endpoint state indicators]], [[indicators|Service indicators]] (including aggregated completion and governance indicators), collaborative documentation and edition of the SOA model, as well as help pages and links to other features (REST API, SOAPUI tool, as well as those listed below, but also those released independently such as OW2 FraSCAti Studio and OW2 Jasmine).
+* the [[Discovery by Browsing]] web proxy and user interface,
+* the [[Discovery by Monitoring]] HTTP Proxy probe and its management user interface,
+* and the [[Java source code Discovery plugin|Parsing Java source code]].
 
 Other EasySOA 2.0 components are released independently and are available :
 * EasySOA Light - FraSCAti Studio (script & deploy service orchestrations fully in the Cloud) from *OW2 FraSCAti* ([website](http://frascati.ow2.org), [source](websvn.ow2.org/listing.php?repname=frascati&path=%2Ftrunk%2Ffrascati%2Ffrascati-studio))
