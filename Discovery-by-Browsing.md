@@ -6,7 +6,10 @@ The goal is to help business users find and tag services that are interesting to
 ## How it works
 It takes the form of a 'browser in the browser'. It automatically finds WSDL files while the user navigates, extracts business information about it such as the business application where it was found (taken from the title of the browsed page), then makes him check all of it before sending the files to the Nuxeo repository.
 
+<img src="img/20130702_presentation/easysoa_fct_disco_web.png" width="80%" />
+<!-- OBSOLETE for 1.0
 <img src="easysoa_discovery_browsing.png" width="80%" />
+-->
 
 ### Limitations
 
@@ -19,7 +22,10 @@ It takes the form of a 'browser in the browser'. It automatically finds WSDL fil
 
 In order to allow to explore secured environments, the discovery by browsing tool is also available in the form of a [bookmarklet](http://en.wikipedia.org/wiki/Bookmarklet). In order to install it, just drag the link from the DBB welcome page to your favorites:
 
+<img src="img/20131112_release/dragAndDropNotificationButton.png" />
+<!-- OBSOLETE for 1.0
 <img src="img/web/bookmarklet-install.png" />
+-->
 
 You can then start to use it by browsing to any page of interest, then clicking on the "Find WSDLs" bookmark. You'll need to launch the bookmarklet on each page you want EasySOA to explore.
 
