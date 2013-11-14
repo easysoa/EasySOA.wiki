@@ -10,13 +10,23 @@ This page displays, for each service and at all three levels of definition, deve
 ### (for 2.0) Screenshots
 Service browsing main screen : 
 
-[[/img/serviceRegistry/service_registry_service_documentation.png]]
+[[/img/20131112_release/easysoa_fct_services.png]]
+
+[[/img/20131112_release/easysoa_fct_services_tags.png]]
 
 Service browsing details :
 
-[[/img/serviceRegistry/service_registry_service_documentation_details.png]]
+[[/img/20131112_release/easysoa_fct_outils_metier.png]]
 
-[[/img/serviceRegistry/service_registry_service_documentation_service_details.png]]
+[[/img/20131112_release/easysoa_fct_outils_service.png]]
+
+[[/img/20131112_release/easysoa_fct_documentation.png]]
+
+[[/img/20131112_release/easysoa_fct_outils_implementation.png]]
+
+[[/img/20131112_release/easysoa_fct_outils_deploiement.png]]
+
+[[/img/20131112_release/easysoa_fct_service_tag.png]]
 
 <!--
 ### OBSOLETE (for 1.0) Screenshots
