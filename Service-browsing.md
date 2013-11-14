@@ -7,6 +7,19 @@ This page displays, for each service and at all three levels of definition, deve
 * indicators (e.g. "tested", "deployed", but also impact analysis)
 * and links to available tools ([[SOAPUI Integration]], [[Discovery by Browsing]], [[Discovery by monitoring]], [[Endpoint state indicators]]...)
 
+<!-- a -->
+
+### (for 1.0) Screenshots
+Service browsing main screen : 
+
+[[/img/serviceRegistry/service_registry_service_documentation.png]]
+
+Service browsing details :
+
+[[/img/serviceRegistry/service_registry_service_documentation_details.png]]
+
+[[/img/serviceRegistry/service_registry_service_documentation_service_details.png]]
+
 
 ### (for 1.0) Screenshots
 Service browsing main screen : 
