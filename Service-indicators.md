@@ -23,3 +23,7 @@ Context change screen allow to focus on a given version (and phase) of the SOA p
 -->
 
 Finally, in the Governance Category, the SOA Project Phase Completion Overview provides a graph that allows to visually track completion of SOA Project Phases. Each of its graph bars is driven by a high-level SOA Project Phase completion indicator that is computed out of other indicators.
+
+Overview Graph Example :
+
+[[img/20130702_presentation/easysoa_fct_avancement.png]]
