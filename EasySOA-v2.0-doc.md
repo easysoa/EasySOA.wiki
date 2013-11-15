@@ -80,8 +80,20 @@ Check in your browser configuration that you didn't put your computer's network 
 
 Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
+### HTTP Proxy
+
+##### Its web UI says "No services have been found."
+
+This happens when browsing to the http://127.0.0.1:9080/ page instead of the right http://127.0.0.1:9080/easysoa-proxy-web one.
+
 ### Samples
 
 ##### When using a service, I get an "Error code 0"
 
 Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it again in the right order.
+
+### FraSCAti Studio
+
+##### Its web UI says "Available SOAP services: ..."
+
+This happens when browsing to the http://127.0.0.1:7080/ page instead of the right http://127.0.0.1:7080/easySoa one.
