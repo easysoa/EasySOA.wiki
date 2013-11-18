@@ -100,6 +100,10 @@ This happens when browsing to the http://127.0.0.1:9080/ page instead of the rig
 
 ### Samples
 
+##### There is nothing to see in EasySOA Registry
+By default, EasySOA Registry is empty. To fill it with samples, you can either go to the Compliance (Conformité > Réconciliation) feature page and click on "fill samples" at the top right part of the screen, or use the Service discovery by Browsing to browse WSDL-linking sample pages provided from its default page, or install and initialize the AXXX use case and use service discovery (by Browsing, by parsing Source code, by Monitoring...) to discovery its services, or use said service discovery to discover some of your own.
+
+
 ##### When using a service, I get an "Error code 0"
 
 Something has not been properly launched, probably because a server wasn't ready yet before to start the next one (your computer was slower than expected!). Take a look at the log files to see which server failed, and launch it again in the right order.
