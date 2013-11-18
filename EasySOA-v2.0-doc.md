@@ -58,6 +58,10 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
 
+By default, EasySOA Registry is empty. **To fill it**, use Service Discovery features ([[by Browsing|Discovery by Browsing]], [[by parsing Source code|Parsing Java source code]], [[by Monitoring|Discovery by Monitoring]]...) to discover services in your Information System. To fill it with **samples**, you can either go to the Compliance (Conformité > Réconciliation) feature page and click on "fill samples" at the top right part of the screen, or use the Service discovery by Browsing to browse WSDL-linking sample pages provided from its default page, or install and initialize the [AXXX use case](https://github.com/easysoa/EasySOA/wiki/Axxx-use-case) and use service discovery to discovery its services.
+
+
+
 ## <a name="troubleshooting"></a>Troubleshooting
 
 Here are the most frequent problems you can get while using EasySOA. If your problem is not here, feel free to [create an issue](https://github.com/easysoa/EasySOA/issues).
@@ -99,10 +103,6 @@ To solve it, add the following entry to your hosts file (to be found at C:\WINDO
 This happens when browsing to the http://127.0.0.1:9080/ page instead of the right http://127.0.0.1:9080/easysoa-proxy-web one.
 
 ### Samples
-
-##### There is nothing to see in EasySOA Registry
-By default, EasySOA Registry is empty. To fill it with samples, you can either go to the Compliance (Conformité > Réconciliation) feature page and click on "fill samples" at the top right part of the screen, or use the Service discovery by Browsing to browse WSDL-linking sample pages provided from its default page, or install and initialize the AXXX use case and use service discovery (by Browsing, by parsing Source code, by Monitoring...) to discovery its services, or use said service discovery to discover some of your own.
-
 
 ##### When using a service, I get an "Error code 0"
 
