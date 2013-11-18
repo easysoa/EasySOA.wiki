@@ -58,9 +58,9 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
     ```127.0.0.1       vmregistry```
 
-If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
+By default, EasySOA Registry is empty. **To fill it**, use Service Discovery features ([[by Browsing|Discovery by Browsing]], [[by parsing Source code|Parsing Java source code]], [[by Monitoring|Discovery by Monitoring]]...) to discover services in your Information System. To fill it with **samples**, you can either use the Service discovery by Browsing to browse WSDL-linking sample pages provided from its default page, or install and initialize the [AXXX use case](https://github.com/easysoa/EasySOA/wiki/Axxx-use-case) and use service discovery to extract its services, or go to the Compliance > Matching Dashboard (Conformité > Réconciliation) feature page and click on "fill samples" at the top right part of the screen (BUT be warned they are not supported by all features, see Troubleshooting below).
 
-By default, EasySOA Registry is empty. **To fill it**, use Service Discovery features ([[by Browsing|Discovery by Browsing]], [[by parsing Source code|Parsing Java source code]], [[by Monitoring|Discovery by Monitoring]]...) to discover services in your Information System. To fill it with **samples**, you can either go to the Compliance (Conformité > Réconciliation) feature page and click on "fill samples" at the top right part of the screen, or use the Service discovery by Browsing to browse WSDL-linking sample pages provided from its default page, or install and initialize the [AXXX use case](https://github.com/easysoa/EasySOA/wiki/Axxx-use-case) and use service discovery to discovery its services.
+If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
 
 
 
@@ -88,6 +88,12 @@ Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.don
 
 ##### Weird Governance indicators
 Some indicators (serviceWithoutComponent, serviceWithDocumentation) have a -1 percentage, which actually means N/A. Others (BusinessServices sans interface, Composant sans contrainte de Plateforme) are not implemented yet and have dummy values.
+
+##### Error while using Service Browsing UI (Fiche Service) on a service implementation
+Check that it has a matched service (definition), and if not add one (even a dummy one) using the Collaborative UI and match the service implementation to it using the Matching Dashboard (Réconciliation) UI.
+
+##### Clicking on SOAPUI tool button displays "Can't find..."
+Check that service implementation(s) have WSDLs.
 
 ### HTTP Proxy
 
