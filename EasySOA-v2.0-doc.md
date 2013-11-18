@@ -56,7 +56,7 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 * **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 (it is also linked from the EasySOA Registry UI).
 * **Start** EasySOA Proxy (provides Runtime Discovery, which requires EasySOA Registry) by going in the *apache-tomcat7-proxy/bin* directory and running `startup.bat` on Windows, `./startup.sh` on Linux. Its user interface is at http://127.0.0.1:9080/easysoa-proxy-web (it is also linked from the EasySOA Registry UI). Before going there, add the following entry to your hosts file (to be found at C:\WINDOWS\system32\drivers\etc\hosts on Windows and at /etc/hosts on Linux) :
 
-    127.0.0.1       vmregistry
+    ```127.0.0.1       vmregistry```
 
 If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
 
