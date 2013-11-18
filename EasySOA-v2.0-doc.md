@@ -80,7 +80,19 @@ Check in your browser configuration that you didn't put your computer's network 
 
 Restart manually after setting in bin/nuxeo.conf the property: *nuxeo.wizard.done=true*
 
+##### Weird Governance indicators
+Some indicators (serviceWithoutComponent, serviceWithDocumentation) have a -1 percentage, which actually means N/A. Others (BusinessServices sans interface, Composant sans contrainte de Plateforme) are not implemented yet and have dummy values.
+
 ### HTTP Proxy
+
+##### Its web UI fails on "UnknownHostException" error
+HTTP Proxy's web UI fails with the following error :
+
+    java.net.UnknownHostException: UnknownHostException invoking http://vmregistry:9089/easysoa-proxy/HttpProxyManagementService/getHttpProxy
+
+To solve it, add the following entry to your hosts file (to be found at C:\WINDOWS\system32\drivers\etc\hosts on Windows and at /etc/hosts on Linux) :
+
+    127.0.0.1       vmregistry
 
 ##### Its web UI says "No services have been found."
 
