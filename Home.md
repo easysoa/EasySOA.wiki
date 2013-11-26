@@ -1,4 +1,13 @@
 [[/logo.png|height=75px]]
+EasySOA Registry is an open, agile and non-instrusive governance solution for service-oriented Information Systems.
+
+EasySOA Light helps testing new things out, and EasySOA Integration makes it all fit in your Information System. Together, they  build on the web and Open Source technologies to make Service Oriented Architectures (SOA) simpler to use.
+
+* [Download](http://www.easysoa.org/welcome/download/)
+* [Website](http://www.easysoa.org/)
+* [Support](http://technologies.openwide.fr/Solutions/Easy-SOA)
+* Documentation below
+
 
 ## Use EasySOA
 
