@@ -15,6 +15,15 @@ Here's another example using the linked CheBi sample :
 
 <img src="img/20131112_release/easysoa_fct_disco_web_proxy_chebi.png" width="80%" />
 
+If you need to use your company's proxy to access the web, replace it by the EasySOA DBB Proxy in your web browser, but configure it in the EasySOA DBB Proxy's in js/settings.js :
+
+    // to enable forward proxying to your company's proxy, uncomment and adapt :
+    exports.FORWARD_PROXY_HOST = 'myCompanyProxy.com'
+    exports.FORWARD_PROXY_PORT = 80
+
+If your company's proxy uses Proxy Auto Configuration URL & file (.pac), download it and open it (it's mere Javascript) to know which are the actual company proxy host & port forwarded to, and configure them in js/settings.js as said above.
+
+
 ### Limitations
 
 * For now, the parser mainly looks for links whose URL ends with "wsdl", but we consider supporting several other ways to find services (from trying common URL patterns of services frameworks -"/cxf", etc. -, to custom scripts or application-specific URL patterns).
