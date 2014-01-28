@@ -65,17 +65,24 @@ See "debug forked tests" in the FAQ below.
 
 ## Build FAQ
 
+#### Fast build
+To build without downloading artifacts nor executing tests, do :
+    mvn clean install -o -Dmaven.test.skip=true
+
 #### Get all sources
-mvn dependency:sources
+In Eclipse, in Windows > Preferences > Maven, check "Download Artifact sources".
+
+Or using Maven command line :
+    mvn dependency:sources
 
 #### Launch a single test
-mvn -Dtest=*MyClassName install
+    mvn -Dtest=*MyClassName install
 
 #### Debug tests
-add ```-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8002,server=y,suspend=y``` in the MAVEN_OPTS environment variable (```export MAVEN_OPTS="..."``` in command line shell or in your $HOME/.bashrc )
+Add ```-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=8002,server=y,suspend=y``` in the MAVEN_OPTS environment variable (```export MAVEN_OPTS="..."``` in command line shell or in your $HOME/.bashrc )
 
 #### Debug forked tests
-In the surefire plugin conf, set forkMode to "always". To debug forked tests, add -Dmaven.surefire.debug="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000 -Xnoagent" to the mvn command line.
+In the surefire plugin conf, set forkMode to "always". To debug forked tests, add ```-Dmaven.surefire.debug="-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000 -Xnoagent"``` to the mvn command line.
 
 #### Maven OutOfMemory errors
 Increase maven's memory limits (Heap and / or PermGen space)
