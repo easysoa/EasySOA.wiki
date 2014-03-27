@@ -1,6 +1,14 @@
 # Editing this wiki locally
 
-In order to easily work on this wiki with the editor of your choice, you can install locally the engine behind Github's wiki system.
+To edit this wiki locally (and upload files such as images...), merely use git :
+
+    git clone git@github.com:easysoa/EasySOA.wiki
+    # then edit / add / remove files, commit and push
+    
+
+# Deploying this wiki locally
+
+In order to more easily work on this wiki with the editor of your choice, you can install locally the engine behind Github's wiki system.
 
 ## Requirements
 
