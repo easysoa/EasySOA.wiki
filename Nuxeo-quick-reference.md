@@ -1,6 +1,6 @@
 # Nuxeo quick reference
 
-NB. see also [[Developing on the service registry]] for debugging, testing & more development reference, and [[Using-Nuxeo-IDE]] for using Nuxeo IDE (not mandatory).
+NB. see also [[Developing on the service registry]] for debugging, testing & more development reference, and [[Using Nuxeo IDE]] for using Nuxeo IDE (not mandatory).
 
 ## Code & configuration
 * [source root](https://github.com/nuxeo) and [how to get it](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code)
