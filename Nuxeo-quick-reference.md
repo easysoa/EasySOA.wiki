@@ -1,9 +1,11 @@
 # Nuxeo quick reference
 
 ## Code & configuration
-* [source](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code)
-* [javadoc](http://community.nuxeo.com/api/nuxeo/5.6/javadoc)
+* [source root](https://github.com/nuxeo) and [how to get it](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code)
+* [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc)
 * [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current) for bundles, components (and services), extension points & contributions (configuration), automation operations
+* to override a part of it, create a new component ("component" XML file) and register it in OSGI-INF/MANIFEST.MF (in "Nuxeo-Component:"), copy in it all extension definitions you wish to override and patch them, and "require" each of their original components at the beginning of this one (so that this one will come after).
+* TODO for assembly and (marketplace) packaging
 * see [Developing on the service registry] for debugging, testing & more development reference
 
 
@@ -19,6 +21,18 @@
 * [Layout widget complete list](http://localhost:8080/nuxeo/site/layout-manager/widget-types?language=fr), avaible on your local Nuxeo.
 * [Online Nuxeo showcase for layout widgets](http://showcase.nuxeo.com/nuxeo/layoutDemo/)
 * [An article explaining](http://doc.nuxeo.com/display/Studio/Use+a+generic+widget+in+layouts) how to use generic widgets in layout.
+
+### Overriding
+* overriding default templates : copy to another file name, modify them and refer to their file name in a "template" widget
+* overriding default Seam beans : create an inheriting class and @Install it using a higher precedence, see http://answers.nuxeo.com/questions/411/how-configuring-the-default-page-after-the-user-connexion
+* overriding other stuff (actions, layouts, widgets) : override them like you would any extension (see above)
+
+### Available JSF functions and tags
+* for document : see [nxd tld](http://community.nuxeo.com/api/nuxeo/5.7/tlddoc/nxd/tld-summary.html), or source of DocumentModelFunctions [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc/org/nuxeo/ecm/platform/ui/web/tag/fn/DocumentModelFunctions.html) and some tag handlers [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc/org/nuxeo/ecm/platform/ui/web/tag/handler/package-summary.html).
+* for util (base tags) : see [nxu tld](http://community.nuxeo.com/api/nuxeo/5.7/tlddoc/nxu/tld-summary.html), or source of Functions [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc/org/nuxeo/ecm/platform/ui/web/tag/fn/Functions.html) and some tag handlers [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc/org/nuxeo/ecm/platform/ui/web/tag/handler/package-summary.html).
+* for layout : see [nxl tld](http://community.nuxeo.com/api/nuxeo/5.7/tlddoc/nxl/tld-summary.html)
+* for directory : see [nxdir tld](http://community.nuxeo.com/api/nuxeo/5.7/tlddoc/nxdir/tld-summary.html)
+* for html, ajax, theme : see [full tld](http://community.nuxeo.com/api/nuxeo/5.7/tlddoc/) of "nxweb" prefixed URIs
 
 
 ## Nuxeo WebEngine Freemarker templates quick reference :
@@ -99,15 +113,11 @@ In your test annotations, change cleanup to Granularity.CLASS in
 
 ## JSF FAQ
 
+#### Iteration ####
+In iteration, "c:" tags (ex. "c:if") and those derived from them (ex. "nxu:set") can't be used. Rather, replace "c:if" by "h:panelGroup rendered=test" and set cache="false" on "nxu:set".
+
 #### String concatenation in EL (Expression Language) ####
 It is not done by "+" but by either by putting them along each other in an EL expression, [using `<c:set var="s" value="${s1} ${s2}"/>` beforehand] (http://stackoverflow.com/questions/296398/concatenate-strings-in-jsp-el), or defining a [custom concat() function] (http://stackoverflow.com/questions/2192759/concatenate-strings-in-jsf-jsp-el-and-javascript).
-
-#### Overriding
-* overriding default templates (& TODO actions) : copy to another name, modify them and register them the same way but later (TODO)
-* overriding default Seam beans : create an inheriting class and @Install it using a higher precedence, see http://answers.nuxeo.com/questions/411/how-configuring-the-default-page-after-the-user-connexion
-
-#### What nxd:xxx JSF functions are available ?
-See nxweb document [tld](http://community.nuxeo.com/api/nuxeo/5.6/tlddoc/nxd/tld-summary.html) or [javadoc](http://community.nuxeo.com/api/nuxeo/release-5.6/javadoc/org/nuxeo/ecm/platform/ui/web/tag/fn/DocumentModelFunctions.html).
 
 ## JAX RS
 
