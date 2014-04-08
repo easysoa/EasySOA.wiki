@@ -6,7 +6,7 @@ NB. see also [[Developing on the service registry]] for debugging, testing & mor
 * [source root](https://github.com/nuxeo) and [how to get it](http://doc.nuxeo.com/display/CORG/Getting+the+Nuxeo+source+code)
 * [javadoc](http://community.nuxeo.com/api/nuxeo/5.7/javadoc)
 * [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current) for bundles, components (and services), extension points & contributions (configuration), automation operations
-* to override a part of it, create a new component ("component" XML file) and register it in OSGI-INF/MANIFEST.MF (in "Nuxeo-Component:"), copy in it all extension definitions you wish to override and patch them, and "require" each of their original components at the beginning of this one (so that this one will come after).
+* to **override** configuration (extension definitions) : create a new component ("component" XML file) and register it in OSGI-INF/MANIFEST.MF (in "Nuxeo-Component:"), copy in it all extension definitions you wish to override and patch them, and "require" each of their original components at the beginning of this one (so that this one will come after).
 * TODO for assembly and (marketplace) packaging
 
 
