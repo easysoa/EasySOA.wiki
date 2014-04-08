@@ -6,7 +6,7 @@
 * [Nuxeo Explorer] (http://explorer.nuxeo.org/nuxeo/site/distribution/current) for bundles, components (and services), extension points & contributions (configuration), automation operations
 * to override a part of it, create a new component ("component" XML file) and register it in OSGI-INF/MANIFEST.MF (in "Nuxeo-Component:"), copy in it all extension definitions you wish to override and patch them, and "require" each of their original components at the beginning of this one (so that this one will come after).
 * TODO for assembly and (marketplace) packaging
-* see [[Developing on the service registry]] for debugging, testing & more development reference
+* see also [[Developing on the service registry]] for debugging, testing & more development reference, and [[Using-Nuxeo-IDE][Using Nuxeo IDE]]
 
 
 ## Nuxeo Document Model
