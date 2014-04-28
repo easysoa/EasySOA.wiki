@@ -5,7 +5,8 @@ what : http://www.liquid-reality.de/display/liquid/2011/05/25/Monitoring+your+CX
 service : MonitoringService.putEvents() https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-common/src/main/java/org/talend/esb/sam/common/service
 
 agent :
-* monitoring events produced by interceptor https://github.com/Talend/tesb-rt-se/tree/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent
+* source https://github.com/Talend/tesb-rt-se/tree/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent
+* monitoring events produced by interceptor https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/eventproducer/EventProducerInterceptor.java
 * with the following info : https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/eventproducer/MessageToEventMapper.java
 * then collected at bus level and sent to remote (central) sam service https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/java/org/talend/esb/sam/agent/collector/EventCollector.java
 * by spring scheduler (by default 500 ms) https://github.com/Talend/tesb-rt-se/blob/master/sam/sam-agent/src/main/resources/META-INF/tesb/agent-context.xml
