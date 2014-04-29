@@ -1,5 +1,7 @@
 ## Getting a CoreSession in nuxeo
 
+> See also [Nuxeo's more recent post](http://www.nuxeo.com/blog/development/2014/04/ways-nuxeo-platform-coresession/) about the topic.
+
 * <a href="#el">Through an event listener's context</a>
 * <a href="#seam">Through a Seam context</a>
 * <a href="#restlet">Through a Restlet context</a>
