@@ -23,6 +23,12 @@ NB. see also [[Developing on the service registry]] for debugging, testing & mor
 * [Online Nuxeo showcase for layout widgets](http://showcase.nuxeo.com/nuxeo/layoutDemo/)
 * [An article explaining](http://doc.nuxeo.com/display/Studio/Use+a+generic+widget+in+layouts) how to use generic widgets in layout.
 
+In the end, the best reference is Nuxeo's own source code. So get it (see above) and search in it to find useful examples, using for instance "find" command lines such as:
+* **find . -name "*xml" -exec grep "id=\"newDocument" {} \; -print** for configuration (XML contributions).
+* **find . -name "*java" -exec grep "selectionActions\"" {} \; -print** for java class.
+* **find . -name "*xhtml" -exec grep "f:param" {} \; -print** for xhtml templates.
+
+
 ### Overriding
 * overriding default templates : copy to another file name, modify them and refer to their file name in a "template" widget
 * overriding default Seam beans : create an inheriting class and @Install it using a higher precedence, see http://answers.nuxeo.com/questions/411/how-configuring-the-default-page-after-the-user-connexion
