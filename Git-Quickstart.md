@@ -18,7 +18,7 @@ So to work on EasySOA, [set up git](http://help.github.com/set-up-git-redirect) 
 ## Good practices
 
 ### Solving merge conflicts
-A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved as shown above by doing a merge and committing it. But there are often better alternatives, especially when it gets complex.
+A conflict happens when the same file has seen different commits in parallel on its local and remote repository. Sure, it can be solved by doing a merge and committing it, as shown further below. But the better alternative is to avoid merges as much as possible.
 
 To avoid merges as much as possible, use [rebase](http://gitready.com/intermediate/2009/01/31/intro-to-rebase.html) instead of pull, in order to remove your commits since your last update (but keep your changes in files !) : `git rebase origin`. This is so useful that some are [talking about making it the default behaviour](http://lwn.net/Articles/487131/). You can already make it your default by adding in your .git/config :
 
@@ -29,6 +29,7 @@ This also keeps the commit history simple. It is almost mandatory when working l
 This being said that in praise of rebase, here is the full list of alternatives to solve merge conflicts :
 
 * if you've not committed yet, put uncommitted work temporarily aside, and "pop" it back once (auto)merge is done : [stash](http://dlinsin.blogspot.com/2009/07/git-stash.html) - `git stash save`, `git stash pop`
+* if you've not committed yet but have a non-empty staging area (ex. because of a merge), you can empty it by doing a [reset](http://www.tigraine.at/2010/09/15/git-unstaging-all-changes-and-reset-the-working-tree/) : `git reset`. **BEWARE** you'll have to ex. merge again.
 * if you've committed but not pushed yet, use a rebase as said above, or delete your last commit(s): [soft reset](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git reset --soft HEAD~1`.
 * if you've already pushed, add another commit that reverts changes back : [revert](http://nakkaya.com/2009/09/24/git-delete-last-commit/) - `git revert HEAD`
 
