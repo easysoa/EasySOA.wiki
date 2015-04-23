@@ -82,7 +82,7 @@ Check in your browser configuration that you didn't put your computer's network 
 
 ##### The bookmarklet fails to load
 
-As said in the tool's online documentation:
+Check that CSPs allow it to load, as said in the tool's online documentation:
 
 Warning, this bookmarklet also downloads and embeds javascript code within the page (like a lot of bookmarklets do), which must therefore be allowed by CSPs (Content Security Policy) configured on the page and in the browser. If the browser's CSPs are blocking, change its configuration while using the bookmarklet. For instance with Firefox (which starting from version 23 blocks it by default), a quick solution is (with due caution) to enter "about:config" in the URL address bar and change the value of "security.mixed_content.block_active_content" and an even simpler one is to [install a dedicated add-on](https://addons.mozilla.org/en-uS/firefox/addon/toggle-mixed-active-content/).
 
