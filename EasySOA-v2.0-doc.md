@@ -80,13 +80,17 @@ If you are using the Chrome browser, you can also try to run : `chromium-browser
 
 Check in your browser configuration that you didn't put your computer's network IP (ex. 192.168.0.134 in a LAN) as proxy address. It should rather be 127.0.0.1 or localhost, because by default the proxy server binds only to this address (of course, in actual production deployment, the proxy server must be configured to its actual network address).
 
-##### The bookmarklet fails to load
+##### The bookmarklet fails to load and the javascript console says that Content Security Policy has prevented it
 
 Check that CSPs allow it to load, as said in the tool's online documentation:
 
 Warning, this bookmarklet also downloads and embeds javascript code within the page (like a lot of bookmarklets do), which must therefore be allowed by CSPs (Content Security Policy) configured on the page and in the browser. If the browser's CSPs are blocking, change its configuration while using the bookmarklet. For instance with Firefox (which starting from version 23 blocks it by default), a quick solution is (with due caution) to enter "about:config" in the URL address bar and change the value of "security.mixed_content.block_active_content" and an even simpler one is to [install a dedicated add-on](https://addons.mozilla.org/en-uS/firefox/addon/toggle-mixed-active-content/).
 
 Finally, if a visited page's CSPs are blocking, if it's served by your own servers, configure their CSPs (Content-Security-Policy HTTP header) so it's allowed. And if it's served by outside servers, it is probably not useful (let's remember that EasySOA Discovery By Browsing is first and foremost a tool for discovering your OWN services and those of your applications), but if required you can configure its own CSPs on client side by using a developer tool such as [the UserCSP add-on](https://blog.mozilla.org/tanvi/2012/09/18/user-specified-content-security-policy/).
+
+##### There are javascript errors while loading the bookmarklet
+
+The page's libraries are probably interferring with the script's. Try opening the page in a new browser tab.
 
 ### Service registry
 
