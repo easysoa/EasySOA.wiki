@@ -64,9 +64,9 @@ If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/d
 
 
 ## <a name="4" />Configuration in production
-To install it in production (or in another server than your own computer), you will also have to configure:
+To install it in production, you may also have to configure:
 
-- [easysoa-discovery-browsing/js/settings.js](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-discovery-browsing/js/settings.js) and notably NUXEO_URL
+- [easysoa-discovery-browsing/js/settings.js](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-discovery-browsing/js/settings.js). Note that NUXEO_URL should already be set at the right one if you access the Discovery by Browsing UI from a link from the Nuxeo server.
 - [nuxeo-cap-5.7.1-tomcat/nxserver/config/easysoa.properties](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/main/resources/config/easysoa.properties) (take the default one [here](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/main/resources/config/easysoa.properties))
 
 
