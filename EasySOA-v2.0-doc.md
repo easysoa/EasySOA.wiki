@@ -50,7 +50,7 @@ You have to set a specific HTTP proxy for your browser if you want to use Discov
 
 [[FirefoxProxy.png]]
 
-## <a name="3" />Running it
+## <a name="3" />Running it (on your own computer)
 
 * **Start** EasySOA Registry by going in the *nuxeo-cap-5.7.1-tomcat/bin* directory and running `Start Nuxeo.bat` on Windows, `./nuxeoctl start` on Linux . Its home (including "service portal" user interfaces) is at http://127.0.0.1:8080 . Its collaborative documentation user interface is at http://127.0.0.1:8080/nuxeo . Default user/password is Administrator/Administrator.
 * **Start** Discovery by Browsing (requires EasySOA Registry) by going in the *easysoa-discovery-browsing* directory and running `start-web.bat` on Windows, `./start-web.sh` on Linux. Its user interface is at http://127.0.0.1:8083 (it is also linked from the EasySOA Registry UI).
@@ -62,6 +62,12 @@ By default, EasySOA Registry is empty. **To fill it**, use Service Discovery fea
 
 If you want to **Reset** all data, delete the *nuxeo-cap-5.7.1-tomcat/nxserver/data* folder once EasySOA Registry is stopped.
 
+
+## <a name="4" />Configuration in production
+To install it in production (or in another server than your own computer), you will also have to configure:
+
+- [easysoa-discovery-browsing/js/settings.js](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-discovery-browsing/js/settings.js) and notably NUXEO_URL
+- [nuxeo-cap-5.7.1-tomcat/nxserver/config/easysoa.properties](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/main/resources/config/easysoa.properties) (take the default one [here](https://github.com/easysoa/EasySOA-Incubation/blob/master/easysoa-registry-v1/easysoa-registry-doctypes-core/src/main/resources/config/easysoa.properties))
 
 
 ## <a name="troubleshooting"></a>Troubleshooting
